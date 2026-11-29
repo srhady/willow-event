@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "02:32 PM 29-11-2026",
+    "LastUpdate": "03:02 PM 29-11-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 5,
-    "UpcomingCount": 1
+    "LiveCount": 4,
+    "UpcomingCount": 0
   },
   "Matches": [
     {
@@ -28,21 +28,18 @@
       "drm_key": "f0bce3c51ad31363f1da724db1735f6d:eaf88e8f6db5f7de84ef388339fcbf30"
     },
     {
-      "match_id": "B0HQPBK18F",
-      "title": "Indian Racing Festival Round 5",
-      "synopsis": "Indian Racing Festival Round 5",
+      "match_id": "B0HR57WYPK",
+      "title": "MotoGP-Valencia Grand Prix: MotoGP Race",
+      "synopsis": "MotoGP-Valencia Grand Prix: MotoGP Race",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.17a67743-671f-4888-8829-e7e493fbdb94/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQPBK18F",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c9f1f425-8d9c-4e38-aad8-82464e05e904/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HR57WYPK",
       "is_free": false,
       "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
+        "Original Server": "https://a139live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprH6meBhprC-MeA2Zha2FtYWkCeChmaWQ6MDFhMjI2NmYtMmYzNC03N2EwLWIwZTktYmFjMTU2ZWUyZGY2GQE4oQWhAngzLzhxeGNsdWZmdG8vb3V0L3YxLzgxOTdjOGUwNTVjOTRhODY4NjIzNjUzYWM1NWMxMGJmWCAZ7CxtZxi1Mk1i3EMJjcVjmudqsqQYsg02tnccPbV-Rg/CMH/c1018b7fd2574de2b5dbed71665bc922/v1/dash/590183725645/imdb_amagi_amzn1_dv_live_csid_5357cf2a-51c8-4fa5-b996-cd307e0b7edc_us-east-1_cmh_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/8qxcluffto/out/v1/8197c8e055c94a868623653ac55c10bf/541343f2-01ca-4b6d-87ad-4d0f64d8b6d4-cenc.mpd?aws.sessionId=8e600368-f043-4178-842c-31b776520f46"
       },
-      "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+      "drm_key": "e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de"
     },
     {
       "match_id": "B0HPKXDZ62",
@@ -71,37 +68,6 @@
         "Original Server": "https://a84live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprH6KaBhprC9waA2Zha2FtYWkCeChmaWQ6MDFhMjI2NTMtYzdiMS03M2ZkLTgzYTktZWIxNTIyNTBhMWIwGQE4oQWhAngzL2xnZnViazNtZ3Uvb3V0L3YxL2Q2Zjk1ZTczMDcxMDQ0NjRiZDgxNGM3MTIyNmJmNTdlWCBMgeLbu4ObG13yKgKGsLBkJLm7zzJTATTFSMdd8bZlmA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/lgfubk3mgu/out/v1/d6f95e7307104464bd814c71226bf57e/835b52f9-fdee-4d8e-b9f6-f6db870d8558-cenc.mpd"
       },
       "drm_key": "e6d13bbe57845d3f5592bacd92cfc778:746876eccd99b2b0b71ac7736235df1c"
-    },
-    {
-      "match_id": "B0HLQSG12S",
-      "title": "Womens Big Bash League 2026 - 40th Match - Adelaide Strikers Women vs Hobart Hurricanes Women",
-      "synopsis": "Womens Big Bash League 2026 - 40th Match - Adelaide Strikers Women vs Hobart Hurricanes Women",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.17a48099-fad1-4798-bda0-53022bb57acb/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HLQSG12S",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p9aocbchp4/out/v1/8ff5ca92b95549368c43a03b0bd79504/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p9aocbchp4/out/v1/8ff5ca92b95549368c43a03b0bd79504/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/p9aocbchp4/out/v1/8ff5ca92b95549368c43a03b0bd79504/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/p9aocbchp4/out/v1/8ff5ca92b95549368c43a03b0bd79504/cenc.mpd"
-      },
-      "drm_key": "5529556916ecaacca4fc0be87c6fb2e6:8426e4dba52832a2ef3072e8ec743f37"
-    },
-    {
-      "match_id": "B0HR57WYPK",
-      "title": "MotoGP-Valencia Grand Prix: MotoGP Race",
-      "synopsis": "MotoGP-Valencia Grand Prix: MotoGP Race",
-      "status": "UPCOMING",
-      "time": "Live at 2:35 PM BDT",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c9f1f425-8d9c-4e38-aad8-82464e05e904/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HR57WYPK",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://a139live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprH6meBhprC-MeA2Zha2FtYWkCeChmaWQ6MDFhMjI2NmYtMmYzNC03N2EwLWIwZTktYmFjMTU2ZWUyZGY2GQE4oQWhAngzLzhxeGNsdWZmdG8vb3V0L3YxLzgxOTdjOGUwNTVjOTRhODY4NjIzNjUzYWM1NWMxMGJmWCAZ7CxtZxi1Mk1i3EMJjcVjmudqsqQYsg02tnccPbV-Rg/CMH/c1018b7fd2574de2b5dbed71665bc922/v1/dash/590183725645/imdb_amagi_amzn1_dv_live_csid_5357cf2a-51c8-4fa5-b996-cd307e0b7edc_us-east-1_cmh_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/8qxcluffto/out/v1/8197c8e055c94a868623653ac55c10bf/541343f2-01ca-4b6d-87ad-4d0f64d8b6d4-cenc.mpd?aws.sessionId=8e600368-f043-4178-842c-31b776520f46"
-      },
-      "drm_key": "e03f302ec4dabcccca82cc9f76731ec9:53ea1027d2bf2893a552cf15bc0366de"
     }
   ]
 }
