@@ -1,32 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "01:32 PM 29-11-2026",
+    "LastUpdate": "02:02 PM 29-11-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 8,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HQCFL4P7",
-      "title": "LIVE: BMW Australian PGA Championship Day 4",
-      "synopsis": "LIVE: BMW Australian PGA Championship Day 4",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bac16860-9428-4be7-8ff3-84735dc309c5/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQCFL4P7",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd"
-      },
-      "drm_key": "9590ea43d0f770c24205e23440d8af8c:b127454380d8fffc3acd12575b2b4adb"
-    },
     {
       "match_id": "B0HS7Q28R3",
       "title": "Hong Kong, Finals",
@@ -45,6 +28,40 @@
       "drm_key": "5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b"
     },
     {
+      "match_id": "B0HQCFL4P7",
+      "title": "LIVE: BMW Australian PGA Championship Day 4",
+      "synopsis": "LIVE: BMW Australian PGA Championship Day 4",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bac16860-9428-4be7-8ff3-84735dc309c5/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQCFL4P7",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/yoaryfkyeh/out/v1/63e8364f9ad047a7bb1c4a9a8d754f42/cenc.mpd"
+      },
+      "drm_key": "9590ea43d0f770c24205e23440d8af8c:b127454380d8fffc3acd12575b2b4adb"
+    },
+    {
+      "match_id": "B0HQP2FZQN",
+      "title": "England tour of Australia 2026 - 4th T20I - Australia vs England",
+      "synopsis": "England tour of Australia 2026 - 4th T20I - Australia vs England",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5d15b766-dd8d-489e-a00b-c9501ff25c0b/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQP2FZQN",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tpzkpamepv/out/v1/8d3f27b29c74424380591354d7826e51/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tpzkpamepv/out/v1/8d3f27b29c74424380591354d7826e51/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tpzkpamepv/out/v1/8d3f27b29c74424380591354d7826e51/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tpzkpamepv/out/v1/8d3f27b29c74424380591354d7826e51/cenc.mpd"
+      },
+      "drm_key": "f0bce3c51ad31363f1da724db1735f6d:eaf88e8f6db5f7de84ef388339fcbf30"
+    },
+    {
       "match_id": "B0HMC669H2",
       "title": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India",
       "synopsis": "India tour of New Zealand 2026 - 2nd Test - New Zealand vs India",
@@ -60,6 +77,34 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd"
       },
       "drm_key": "28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124"
+    },
+    {
+      "match_id": "B0HR52SG5Z",
+      "title": "Nov 29 - PTT Barcelona",
+      "synopsis": "Nov 29 - PTT Barcelona",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79af83ea-f1c9-4faa-b361-b1dd2f49412d/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HR52SG5Z",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a84live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprH6KaBhprC9waA2Zha2FtYWkCeChmaWQ6MDFhMjI2NTMtYzdiMS03M2ZkLTgzYTktZWIxNTIyNTBhMWIwGQE4oQWhAngzL2xnZnViazNtZ3Uvb3V0L3YxL2Q2Zjk1ZTczMDcxMDQ0NjRiZDgxNGM3MTIyNmJmNTdlWCBMgeLbu4ObG13yKgKGsLBkJLm7zzJTATTFSMdd8bZlmA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/lgfubk3mgu/out/v1/d6f95e7307104464bd814c71226bf57e/835b52f9-fdee-4d8e-b9f6-f6db870d8558-cenc.mpd"
+      },
+      "drm_key": "e6d13bbe57845d3f5592bacd92cfc778:746876eccd99b2b0b71ac7736235df1c"
+    },
+    {
+      "match_id": "B0HPKXDZ62",
+      "title": "Nov 29 - PTT Gyor",
+      "synopsis": "Nov 29 - PTT Gyor",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12c4ce4-14bd-4f39-b2e0-c2dc4105fef3/6/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HPKXDZ62",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABDJIJ4AAAAAAAAMHVOHQ4CMGH7PW.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprH5uQBhprC9UQA2pjbG91ZGZyb250AngoZmlkOjAxYTIyNjM4LTQ3YTYtNzJmNC05OGI1LWYxMmIyODI3ZjM2YxkBOKEFoQJ4My9iZGJmbTJiZGk1L291dC92MS9lMzQzYmQ5MzU5Y2Q0YWU0OGI1YmNlYmE3MzU1OWJlMFggos2spUqYbIJNMk7xsNYl87oRV7C7oWTO2NRZpaJFnlE/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/bdbfm2bdi5/out/v1/e343bd9359cd4ae48b5bceba73559be0/c4176c06-dcb6-44b2-9308-478749f0d91a-cenc.mpd"
+      },
+      "drm_key": "dac6fa52e89392dda2ca8436d2fe139a:63a17bb50c758dada2c78f3abfd21a14"
     },
     {
       "match_id": "B0HRSJK2B6",
@@ -94,20 +139,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/p9aocbchp4/out/v1/8ff5ca92b95549368c43a03b0bd79504/cenc.mpd"
       },
       "drm_key": "5529556916ecaacca4fc0be87c6fb2e6:8426e4dba52832a2ef3072e8ec743f37"
-    },
-    {
-      "match_id": "B0HPKXDZ62",
-      "title": "Nov 29 - PTT Gyor",
-      "synopsis": "Nov 29 - PTT Gyor",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f12c4ce4-14bd-4f39-b2e0-c2dc4105fef3/6/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HPKXDZ62",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABDJIJ4AAAAAAAAMHVOHQ4CMGH7PW.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprH5uQBhprC9UQA2pjbG91ZGZyb250AngoZmlkOjAxYTIyNjM4LTQ3YTYtNzJmNC05OGI1LWYxMmIyODI3ZjM2YxkBOKEFoQJ4My9iZGJmbTJiZGk1L291dC92MS9lMzQzYmQ5MzU5Y2Q0YWU0OGI1YmNlYmE3MzU1OWJlMFggos2spUqYbIJNMk7xsNYl87oRV7C7oWTO2NRZpaJFnlE/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/bdbfm2bdi5/out/v1/e343bd9359cd4ae48b5bceba73559be0/c4176c06-dcb6-44b2-9308-478749f0d91a-cenc.mpd"
-      },
-      "drm_key": "dac6fa52e89392dda2ca8436d2fe139a:63a17bb50c758dada2c78f3abfd21a14"
     }
   ]
 }
