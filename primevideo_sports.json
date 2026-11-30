@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "01:32 AM 01-12-2026",
+    "LastUpdate": "02:02 AM 01-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
@@ -10,23 +10,6 @@
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HQ16B76J",
-      "title": "Lecce vs. Atalanta",
-      "synopsis": "Lecce vs. Atalanta",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76ff676f-9598-405c-8b03-5bb193e0dd19/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQ16B76J",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
-      },
-      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-    },
     {
       "match_id": "B0HK7K354H",
       "title": "Triton Poker Series Cyprus-$75K PLO 6-Handed",
@@ -45,18 +28,35 @@
       "drm_key": "0bd0136d2728be3d6506cfe054a3fd59:27ae4995704be63440c0dcb001b2abbd"
     },
     {
-      "match_id": "B0HSLD1B77",
-      "title": "Nov 30 - UTR Pro Fall Slam Champs Miami",
-      "synopsis": "Nov 30 - UTR Pro Fall Slam Champs Miami",
+      "match_id": "B0HQ16B76J",
+      "title": "Lecce vs. Atalanta",
+      "synopsis": "Lecce vs. Atalanta",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8bf42eb3-967d-496a-a2ad-0435181463e0/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HSLD1B77",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76ff676f-9598-405c-8b03-5bb193e0dd19/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQ16B76J",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprIUh2BhprDYH2A2ZmYXN0bHkCeChmaWQ6MDFhMjJjYzMtYWM2OS03NDAwLWE0NjktMjk2ODg5YjFhMTgyGQE4oQWhAngzL2NtajhyODN3dGIvb3V0L3YxL2E0MzNkYmYwMTliMDRkM2NhYmFmZWMyNmNlMzk4ZDg1WCApFlzI_0OVWi4A11OOTQOJGF8G-d_K_h_QwOuhcWPDMw/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cmj8r83wtb/out/v1/a433dbf019b04d3cabafec26ce398d85/f7e87a5c-fe67-4769-8e35-d78ca0c57e89-cenc.mpd"
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
       },
-      "drm_key": "8e7d14f99bd791a86e89684d3a42c9c9:5f0e6fce6d1ca06cd6a864858fff4572"
+      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+    },
+    {
+      "match_id": "B0HQJPGPT2",
+      "title": "Nov 30 - PTT Newport Beach",
+      "synopsis": "Nov 30 - PTT Newport Beach",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f3e1e9db-cc54-456f-a284-8f8ba8cdc91d/7/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQJPGPT2",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a193live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprIYC5BhprDbo5A2Zha2FtYWkCeChmaWQ6MDFhMjJkOWYtNmY3OC03MTdiLTk4ZWEtY2M3NzJkMzM1MWMxGQE4oQWhAngzLzhkNGVna29wZnAvb3V0L3YxLzUyNWNkNGNhNWQwYjRmNjU5OGVkYjdjNGViZjdmMDI0WCB8SUvhVBHOCg5M1SlT2UA24HkDxGUQM04CE1gOwo9dfA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/8d4egkopfp/out/v1/525cd4ca5d0b4f6598edb7c4ebf7f024/a26e59df-5514-4a0a-b947-812a1c54fd0f-cenc.mpd"
+      },
+      "drm_key": "30e1f92284053e2aa77d5baa3d380cb6:68ab3814fd6397e064f4823e94ee59ae"
     },
     {
       "match_id": "B0HFKHK73R",
@@ -73,18 +73,18 @@
       "drm_key": "e06945ddb16f3e5b863175f85aff27ee:a7ea6bfb73e20eaee66b4855317de4b6"
     },
     {
-      "match_id": "B0HQJPGPT2",
-      "title": "Nov 30 - PTT Newport Beach",
-      "synopsis": "Nov 30 - PTT Newport Beach",
+      "match_id": "B0HSLD1B77",
+      "title": "Nov 30 - UTR Pro Fall Slam Champs Miami",
+      "synopsis": "Nov 30 - UTR Pro Fall Slam Champs Miami",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f3e1e9db-cc54-456f-a284-8f8ba8cdc91d/7/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQJPGPT2",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8bf42eb3-967d-496a-a2ad-0435181463e0/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSLD1B77",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://a193live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprIYC5BhprDbo5A2Zha2FtYWkCeChmaWQ6MDFhMjJkOWYtNmY3OC03MTdiLTk4ZWEtY2M3NzJkMzM1MWMxGQE4oQWhAngzLzhkNGVna29wZnAvb3V0L3YxLzUyNWNkNGNhNWQwYjRmNjU5OGVkYjdjNGViZjdmMDI0WCB8SUvhVBHOCg5M1SlT2UA24HkDxGUQM04CE1gOwo9dfA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/8d4egkopfp/out/v1/525cd4ca5d0b4f6598edb7c4ebf7f024/a26e59df-5514-4a0a-b947-812a1c54fd0f-cenc.mpd"
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprIUh2BhprDYH2A2ZmYXN0bHkCeChmaWQ6MDFhMjJjYzMtYWM2OS03NDAwLWE0NjktMjk2ODg5YjFhMTgyGQE4oQWhAngzL2NtajhyODN3dGIvb3V0L3YxL2E0MzNkYmYwMTliMDRkM2NhYmFmZWMyNmNlMzk4ZDg1WCApFlzI_0OVWi4A11OOTQOJGF8G-d_K_h_QwOuhcWPDMw/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cmj8r83wtb/out/v1/a433dbf019b04d3cabafec26ce398d85/f7e87a5c-fe67-4769-8e35-d78ca0c57e89-cenc.mpd"
       },
-      "drm_key": "30e1f92284053e2aa77d5baa3d380cb6:68ab3814fd6397e064f4823e94ee59ae"
+      "drm_key": "8e7d14f99bd791a86e89684d3a42c9c9:5f0e6fce6d1ca06cd6a864858fff4572"
     }
   ]
 }
