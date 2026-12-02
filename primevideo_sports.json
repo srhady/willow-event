@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "10:32 PM 02-12-2026",
+    "LastUpdate": "11:02 PM 02-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 6,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -28,23 +28,6 @@
       "drm_key": "b74568d74a6d7f5d2a07d903f820cdb1:ea92e2f4ec746aa5e64fd9c4fc6ed3e9"
     },
     {
-      "match_id": "B0HSBCC3QL",
-      "title": "International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers",
-      "synopsis": "International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b9269c96-c92b-4e9d-aa89-9897b3df6885/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HSBCC3QL",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ju2v3ihrsw/out/v1/146cc3ea614b404f8061ab164606061f/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ju2v3ihrsw/out/v1/146cc3ea614b404f8061ab164606061f/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ju2v3ihrsw/out/v1/146cc3ea614b404f8061ab164606061f/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ju2v3ihrsw/out/v1/146cc3ea614b404f8061ab164606061f/cenc.mpd"
-      },
-      "drm_key": "6bc8a80011521a1fc49d2aa25be34b59:6d333f4a84766ce420e0cc83a5796d47"
-    },
-    {
       "match_id": "B0HR9CGKJQ",
       "title": "Dec 2 - UTR Pro Fall Slam Champs Miami",
       "synopsis": "Dec 2 - UTR Pro Fall Slam Champs Miami",
@@ -57,6 +40,20 @@
         "Original Server": "https://ABDJJP3AAAAAAAAMPQ6EJRLZUZZSO.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprI-uDBhprECUDA2pjbG91ZGZyb250AngoZmlkOjAxYTIzNzEwLTk2MzctNzIzNy04YzBjLWZkNjM4ZmQ5N2I5ORkBOKEFoQJ4My9wYnZxcGtqd3Y2L291dC92MS80YzE1NzM5MjlhY2I0Mjg3YWM5ZTc5ZjE1M2Q3MzM5Mlgg3Vlmh_RCkvC0cTHDDXz9e_hh1QnT7wxmUeeOUuLrqFw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/pbvqpkjwv6/out/v1/4c1573929acb4287ac9e79f153d73392/f67061bb-34e9-4517-8fc6-5f688470feb0-cenc.mpd"
       },
       "drm_key": "8ea49553527802184eafc36108698542:dd2f478495e672678fc5c91b34027f7a"
+    },
+    {
+      "match_id": "B0HSW51G69",
+      "title": "Dec 2 - PTT Newport Beach",
+      "synopsis": "Dec 2 - PTT Newport Beach",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.274b8ec5-3053-46ff-97ca-bd4d662f37b0/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSW51G69",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABGRUIFAAAAAAAAMAH7VRJ4EEMIBY.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprJBWoBhprEE8oA2pjbG91ZGZyb250AngoZmlkOjAxYTIzN2I1LTM3YjAtNzA5OS04ZDA0LWQyOGQxOGNhMjU2YhkBOKEFoQJ4My9xaTJoZW96ZWVvL291dC92MS9jY2IxYzk3MWYwMjg0ZmZhYTA4OWFlMDA5ZjYwNzYwNFggb1MncvVxH6yo6fvZJedcjeQqyMZRZ6oRHa2FWNScK-I/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/qi2heozeeo/out/v1/ccb1c971f0284ffaa089ae009f607604/c471dadf-6bad-4190-a72b-191197354bc7-cenc.mpd"
+      },
+      "drm_key": "78130ad5d3f12e5806e7f717ab92f119:f4c544efc03829c627fc6cb443bceadf"
     },
     {
       "match_id": "B0HS5BF4D6",
@@ -74,6 +71,37 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8qpifeo4zx/out/v1/0f29ba6499a04b2485906b30030006f7/cenc.mpd"
       },
       "drm_key": "b896deb7a65f3e9cbc7a970d631577dd:8194b28ec81d4c75f95c74076c9e7b6a"
+    },
+    {
+      "match_id": "B0HGDZ59T2",
+      "title": "Dec 2 - PTT Winston Salem",
+      "synopsis": "Dec 2 - PTT Winston Salem",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3e02762d-d6ce-4970-8c05-3270aee0c4a2/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HGDZ59T2",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprJBWpBhprEE8pA2ZmYXN0bHkCeChmaWQ6MDFhMjM3YjUtM2E4Ny03MTY2LWFhNTItNDE3ZDFlYjJjZjI5GQE4oQWhAngzL25tam5teXh6Zmcvb3V0L3YxL2FhYTJjYThhYTIxZjRkZjE5MzU2YTUwZjliYjRiMTU2WCCS8nhnrD07zb7GR8loB9F1bwtLBJyOMTvHGHotjixyYw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/nmjnmyxzfg/out/v1/aaa2ca8aa21f4df19356a50f9bb4b156/c91d17bd-ffaa-4c6a-a1f3-ea20f6e24fad-cenc.mpd"
+      },
+      "drm_key": "3631535a59b7f8004bfa09df9db28e08:3f629736b49c5a9863a9bb05db78fe70"
+    },
+    {
+      "match_id": "B0HSBCC3QL",
+      "title": "International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers",
+      "synopsis": "International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b9269c96-c92b-4e9d-aa89-9897b3df6885/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSBCC3QL",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ju2v3ihrsw/out/v1/146cc3ea614b404f8061ab164606061f/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ju2v3ihrsw/out/v1/146cc3ea614b404f8061ab164606061f/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ju2v3ihrsw/out/v1/146cc3ea614b404f8061ab164606061f/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ju2v3ihrsw/out/v1/146cc3ea614b404f8061ab164606061f/cenc.mpd"
+      },
+      "drm_key": "6bc8a80011521a1fc49d2aa25be34b59:6d333f4a84766ce420e0cc83a5796d47"
     }
   ]
 }
