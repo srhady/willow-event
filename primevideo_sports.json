@@ -1,15 +1,32 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "04:32 AM 03-12-2026",
+    "LastUpdate": "05:02 AM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 4,
     "UpcomingCount": 0
   },
   "Matches": [
+    {
+      "match_id": "B0HPTP9DZD",
+      "title": "Western Kentucky vs. Campbell",
+      "synopsis": "Western Kentucky vs. Campbell",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1990282a-6cd3-4f8d-bc96-1672c9c7f7e8/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HPTP9DZD",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd"
+      },
+      "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
+    },
     {
       "match_id": "B0HRY699FF",
       "title": "LIVE: Capitol.com Australian Open, Day 1",
@@ -28,20 +45,6 @@
       "drm_key": "9590ea43d0f770c24205e23440d8af8c:b127454380d8fffc3acd12575b2b4adb"
     },
     {
-      "match_id": "B0HGDZ59T2",
-      "title": "Dec 2 - PTT Winston Salem",
-      "synopsis": "Dec 2 - PTT Winston Salem",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3e02762d-d6ce-4970-8c05-3270aee0c4a2/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HGDZ59T2",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprJBWpBhprEE8pA2ZmYXN0bHkCeChmaWQ6MDFhMjM3YjUtM2E4Ny03MTY2LWFhNTItNDE3ZDFlYjJjZjI5GQE4oQWhAngzL25tam5teXh6Zmcvb3V0L3YxL2FhYTJjYThhYTIxZjRkZjE5MzU2YTUwZjliYjRiMTU2WCCS8nhnrD07zb7GR8loB9F1bwtLBJyOMTvHGHotjixyYw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/nmjnmyxzfg/out/v1/aaa2ca8aa21f4df19356a50f9bb4b156/c91d17bd-ffaa-4c6a-a1f3-ea20f6e24fad-cenc.mpd"
-      },
-      "drm_key": "3631535a59b7f8004bfa09df9db28e08:3f629736b49c5a9863a9bb05db78fe70"
-    },
-    {
       "match_id": "B0HSW51G69",
       "title": "Dec 2 - PTT Newport Beach",
       "synopsis": "Dec 2 - PTT Newport Beach",
@@ -54,6 +57,20 @@
         "Original Server": "https://ABGRUIFAAAAAAAAMAH7VRJ4EEMIBY.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprJBWoBhprEE8oA2pjbG91ZGZyb250AngoZmlkOjAxYTIzN2I1LTM3YjAtNzA5OS04ZDA0LWQyOGQxOGNhMjU2YhkBOKEFoQJ4My9xaTJoZW96ZWVvL291dC92MS9jY2IxYzk3MWYwMjg0ZmZhYTA4OWFlMDA5ZjYwNzYwNFggb1MncvVxH6yo6fvZJedcjeQqyMZRZ6oRHa2FWNScK-I/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/qi2heozeeo/out/v1/ccb1c971f0284ffaa089ae009f607604/c471dadf-6bad-4190-a72b-191197354bc7-cenc.mpd"
       },
       "drm_key": "78130ad5d3f12e5806e7f717ab92f119:f4c544efc03829c627fc6cb443bceadf"
+    },
+    {
+      "match_id": "B0HGDZ59T2",
+      "title": "Dec 2 - PTT Winston Salem",
+      "synopsis": "Dec 2 - PTT Winston Salem",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3e02762d-d6ce-4970-8c05-3270aee0c4a2/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HGDZ59T2",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprJBWpBhprEE8pA2ZmYXN0bHkCeChmaWQ6MDFhMjM3YjUtM2E4Ny03MTY2LWFhNTItNDE3ZDFlYjJjZjI5GQE4oQWhAngzL25tam5teXh6Zmcvb3V0L3YxL2FhYTJjYThhYTIxZjRkZjE5MzU2YTUwZjliYjRiMTU2WCCS8nhnrD07zb7GR8loB9F1bwtLBJyOMTvHGHotjixyYw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/nmjnmyxzfg/out/v1/aaa2ca8aa21f4df19356a50f9bb4b156/c91d17bd-ffaa-4c6a-a1f3-ea20f6e24fad-cenc.mpd"
+      },
+      "drm_key": "3631535a59b7f8004bfa09df9db28e08:3f629736b49c5a9863a9bb05db78fe70"
     }
   ]
 }
