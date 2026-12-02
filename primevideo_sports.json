@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "07:32 PM 02-12-2026",
+    "LastUpdate": "08:02 PM 02-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 2,
+    "LiveCount": 6,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -28,6 +28,40 @@
       "drm_key": "e14535ab02e4065cc846047f1feee48d:a51c5c164f9a6b0ae751afeec7f85052"
     },
     {
+      "match_id": "B0HR6GSZFC",
+      "title": "ICC Women's T20 Champions Trophy 2027 - Schedule Launch Show",
+      "synopsis": "ICC Women's T20 Champions Trophy 2027 - Schedule Launch Show",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.e48b5e3d-f7cc-42ff-a3fd-e95ac0132678/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HR6GSZFC",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
+      },
+      "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+    },
+    {
+      "match_id": "B0HSLGBR66",
+      "title": "ICC Women's Champions Trophy  - ICC Women's Champions Trophy - Schedule Launch Show",
+      "synopsis": "ICC Women's Champions Trophy  - ICC Women's Champions Trophy - Schedule Launch Show",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5eb15da4-9104-492a-8f34-d6bff79dac0f/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSLGBR66",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhupfukr5o/out/v1/8011848e95c24bae99b5fc8d215779ad/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhupfukr5o/out/v1/8011848e95c24bae99b5fc8d215779ad/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rhupfukr5o/out/v1/8011848e95c24bae99b5fc8d215779ad/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rhupfukr5o/out/v1/8011848e95c24bae99b5fc8d215779ad/cenc.mpd"
+      },
+      "drm_key": "688e05e28c6ff0086071d7cbe06706bf:01c33a5127829c7277e5e157a6249476"
+    },
+    {
       "match_id": "B0HSBCC3QL",
       "title": "International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers",
       "synopsis": "International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers",
@@ -43,6 +77,37 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ju2v3ihrsw/out/v1/146cc3ea614b404f8061ab164606061f/cenc.mpd"
       },
       "drm_key": "6bc8a80011521a1fc49d2aa25be34b59:6d333f4a84766ce420e0cc83a5796d47"
+    },
+    {
+      "match_id": "B0HS5BF4D6",
+      "title": "International League T20 2026 - 16th Match - Dubai Capitals vs Mi Emirates",
+      "synopsis": "International League T20 2026 - 16th Match - Dubai Capitals vs Mi Emirates",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a339e479-c4e5-4964-83bb-57d750b7b6ee/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HS5BF4D6",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8qpifeo4zx/out/v1/0f29ba6499a04b2485906b30030006f7/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8qpifeo4zx/out/v1/0f29ba6499a04b2485906b30030006f7/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8qpifeo4zx/out/v1/0f29ba6499a04b2485906b30030006f7/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8qpifeo4zx/out/v1/0f29ba6499a04b2485906b30030006f7/cenc.mpd"
+      },
+      "drm_key": "b896deb7a65f3e9cbc7a970d631577dd:8194b28ec81d4c75f95c74076c9e7b6a"
+    },
+    {
+      "match_id": "B0HR9CGKJQ",
+      "title": "Dec 2 - UTR Pro Fall Slam Champs Miami",
+      "synopsis": "Dec 2 - UTR Pro Fall Slam Champs Miami",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.0f312502-0c29-4a76-bd42-7c1acbf18b96/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HR9CGKJQ",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABDJJP3AAAAAAAAMPQ6EJRLZUZZSO.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprI-uDBhprECUDA2pjbG91ZGZyb250AngoZmlkOjAxYTIzNzEwLTk2MzctNzIzNy04YzBjLWZkNjM4ZmQ5N2I5ORkBOKEFoQJ4My9wYnZxcGtqd3Y2L291dC92MS80YzE1NzM5MjlhY2I0Mjg3YWM5ZTc5ZjE1M2Q3MzM5Mlgg3Vlmh_RCkvC0cTHDDXz9e_hh1QnT7wxmUeeOUuLrqFw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/pbvqpkjwv6/out/v1/4c1573929acb4287ac9e79f153d73392/f67061bb-34e9-4517-8fc6-5f688470feb0-cenc.mpd"
+      },
+      "drm_key": "8ea49553527802184eafc36108698542:dd2f478495e672678fc5c91b34027f7a"
     }
   ]
 }
