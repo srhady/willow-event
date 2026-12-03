@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "07:02 PM 03-12-2026",
+    "LastUpdate": "08:02 PM 03-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 5,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -60,6 +60,37 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd"
       },
       "drm_key": "5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b"
+    },
+    {
+      "match_id": "B0HRRTGVVN",
+      "title": "International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders",
+      "synopsis": "International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.9cd5ddee-c5c0-478c-ae6e-e6f6c0af4d08/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HRRTGVVN",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd"
+      },
+      "drm_key": "1543886211c5b937ae3ab6d8b76d312f:9376e065f14fada72557838d5cbb7002"
+    },
+    {
+      "match_id": "B0HRJXYTF9",
+      "title": "Dec 3 - UTR Pro Fall Slam Champs Miami",
+      "synopsis": "Dec 3 - UTR Pro Fall Slam Champs Miami",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.015bae7f-51db-45cb-99ae-25fc3f48d38d/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HRJXYTF9",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a186live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprJTz9BhprEXZ9A2Zha2FtYWkCeChmaWQ6MDFhMjNjMzYtZDhhYS03NjQ0LThjMWUtYWZhYjJiZTI2ZTgzGQE4oQWhAngzL2RrYmtiYm10dWEvb3V0L3YxLzM2MTEyMmI0ZmRjNTQyNDM5MDhhZTVjMWIxZmZlYzJjWCCb6VdvKQTAtR3tc9PZpK0fZcAwHJwSbVjYdtevn5BckA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/dkbkbbmtua/out/v1/361122b4fdc54243908ae5c1b1ffec2c/99f633d9-0eca-4635-a902-95441cf31fb9-cenc.mpd"
+      },
+      "drm_key": "98aa787d1f43827332942a9f8e348b59:4272a607fcf691910355562a4d8c4de4"
     }
   ]
 }
