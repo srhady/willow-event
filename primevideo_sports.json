@@ -1,29 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "04:32 PM 04-12-2026",
+    "LastUpdate": "05:02 PM 04-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 3,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HLTVGHHT",
-      "title": "Abu Dhabi: Practice 1 (Sky Sports)",
-      "synopsis": "Abu Dhabi: Practice 1 (Sky Sports)",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f011fd7e-8df3-4366-98bc-6be7b38f42ce/9/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/appletvus/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1607,885,234,117_kv6e4ed7a60d36179896a92487d4bec652_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HLTVGHHT",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABDTGQEAAAAAAAAMIQSASRUKKQD72.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprJkgqBhprEoGqA2pjbG91ZGZyb250AngoZmlkOjAxYTI0MDRhLTgyNzctNzJkZS04OThkLWY2ZGM4OTZiZTI1MBkBOKEFoQJ4My9xMnd6Z2VrcWxkL291dC92MS9lOTA5ZmU1YjIzMTI0YjAwODVkMTI3NWE3MWJiZjAyN1gglA-4sgXQHbhGNKMe7rk47ClYefOMmgT2cvSRq53gch0/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/q2wzgekqld/out/v1/e909fe5b23124b0085d1275a71bbf027/89579584-4907-4fc2-8f88-d35c9141109d-cenc.mpd"
-      },
-      "drm_key": "4388454317fd3f27f86d80b7cbbbea87:0174cd3522c2d215ead8700055c37dde"
-    },
     {
       "match_id": "B0HSFH21KZ",
       "title": "Day 2",
@@ -59,18 +45,21 @@
       "drm_key": "9590ea43d0f770c24205e23440d8af8c:b127454380d8fffc3acd12575b2b4adb"
     },
     {
-      "match_id": "B0HLT1D8YM",
-      "title": "Abu Dhabi: Practice 1",
-      "synopsis": "Abu Dhabi: Practice 1",
+      "match_id": "B0HR9Z19YK",
+      "title": "South Africa vs. Bangladesh",
+      "synopsis": "South Africa vs. Bangladesh",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.64cd9188-82ba-4b4d-9bc4-a3c18599cfc1/10/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/appletvus/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1607,885,234,117_kv6e4ed7a60d36179896a92487d4bec652_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HLT1D8YM",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.373c15a7-8824-4a64-a4bc-c84c6a09a2a3/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HR9Z19YK",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprJk8uBhprEoiuA2ZmYXN0bHkCeChmaWQ6MDFhMjQwNjUtZTk1Zi03MjFmLTgyZGUtOGI1MWIyMGYzMWNmGQE4oQWhAngzLzN1dHJocWFvengvb3V0L3YxLzA5MjI5NjVmYmU0MDQ5NjJhYzU0NTU2OWU2MmE5YTUzWCBVtrD9YXN4I2-qo5jewaZhoI2j82mRCRJ4fmv-WUKyzA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/3utrhqaozx/out/v1/0922965fbe404962ac545569e62a9a53/613c8ac5-3b91-4e42-ba79-95f55613ffad-cenc.mpd"
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd"
       },
-      "drm_key": "277d513cbbcd495cf57fd0c10a723291:d30eb5dcaf7b2083009328ca557d92fb"
+      "drm_key": "18923ed9e05486fd7eb501f0e549031f:0f6df1d7484875048f2b1f94cb42d15a"
     }
   ]
 }
