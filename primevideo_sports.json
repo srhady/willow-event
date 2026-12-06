@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "01:02 AM 07-12-2026",
+    "LastUpdate": "01:32 AM 07-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 8,
+    "LiveCount": 4,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -62,23 +62,6 @@
       "drm_key": "b74568d74a6d7f5d2a07d903f820cdb1:ea92e2f4ec746aa5e64fd9c4fc6ed3e9"
     },
     {
-      "match_id": "B0HRYZF6RC",
-      "title": "Juventus vs. Udinese",
-      "synopsis": "Juventus vs. Udinese",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e58fc9b8-1958-47ee-9fc0-a12b7d85f950/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HRYZF6RC",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd"
-      },
-      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-    },
-    {
       "match_id": "B0HSV2H5WL",
       "title": "DII Championship Game",
       "synopsis": "DII Championship Game",
@@ -94,51 +77,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nl9acyq8n3/out/v1/5dc4b6dd4c094ccb8c3c92e03e87cda7/cenc.mpd"
       },
       "drm_key": "6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221"
-    },
-    {
-      "match_id": "B0HT3RVC3V",
-      "title": "DIII Championship Game",
-      "synopsis": "DIII Championship Game",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.97947a6e-fcf2-4e54-a8af-3719a15f2f38/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HT3RVC3V",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd"
-      },
-      "drm_key": "6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221"
-    },
-    {
-      "match_id": "B0HSY3VCR3",
-      "title": "Dec 6 - UTR Pro Fall Slam Champs Miami",
-      "synopsis": "Dec 6 - UTR Pro Fall Slam Champs Miami",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e133d574-4ad8-4cf7-907d-2324ec1b01a7/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HSY3VCR3",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprKTF1BhprFWr1A2ZmYXN0bHkCeChmaWQ6MDFhMjRiYTktY2ZhOS03MDQ5LThhY2QtZjNkYTg2MjVhYjJjGQE4oQWhAngzL2tlbDVsYTBmd3Mvb3V0L3YxL2Q5OTYyNDdkMTEwNzQyZTQ4ZGFlYTA1OGY3Y2NmNjIzWCC7gxzzu2BkMLXpnngg5Mr8RCvxt-cisKuFS0TtJFCf2Q/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/kel5la0fws/out/v1/d996247d110742e48daea058f7ccf623/40938f86-4f9f-4004-9750-e6359bf89cca-cenc.mpd"
-      },
-      "drm_key": "bebcbdc4ae9d972c8e26d9b6dd665bd9:a3099fdc51dc5a152e1e1982479a8a80"
-    },
-    {
-      "match_id": "B0HP35MFF4",
-      "title": "Dec 6 - PTT Winston Salem",
-      "synopsis": "Dec 6 - PTT Winston Salem",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f51b3844-ffec-407d-b2aa-e85e78f71cee/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HP35MFF4",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprKTF0BhprFWr0A2ZmYXN0bHkCeChmaWQ6MDFhMjRiYTktY2M4My03MWFmLTlkODItYjZhMDQzNWJiMzUyGQE4oQWhAngzL244ejJpaHppZ28vb3V0L3YxL2VmN2Y2YTc3ZjBkOTQzM2E4NDY2YjgwMzRjNGEwODQ3WCCq0IYOiHmF_fPHtPObTAJHnfFxVdFbwIcnbCHwUj47Jw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/n8z2ihzigo/out/v1/ef7f6a77f0d9433a8466b8034c4a0847/36a4460b-97d2-4542-ac37-4a94e73a9875-cenc.mpd"
-      },
-      "drm_key": "98750e75fdf0e66e1a578923f0de13b8:d0212fa19b51799f74f5b3acb257df89"
     }
   ]
 }
