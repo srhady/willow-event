@@ -1,43 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "04:32 AM 09-12-2026",
+    "LastUpdate": "05:02 AM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 3,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HMQ2688R",
-      "title": "Dec 8 - UTR PTT Fort Worth",
-      "synopsis": "Dec 8 - UTR PTT Fort Worth",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8aaa19b4-f7c5-4bd8-8565-948f6c676104/6/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HMQ2688R",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABDBVUXAAAAAAAAMC7N7NRIJ457E5.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprLBrHBhprGFRHA2pjbG91ZGZyb250AngoZmlkOjAxYTI1NzA5LTM2NDUtNzM4Yy05ODdhLWFhMjAzNzBiNTE5NRkBOKEFoQJ4My8ybWp1YXhmZml4L291dC92MS8xYWQ0NjhiZTdkMTA0NzMzODQ1MWIzN2I3YjBlZDYwNlgglgCGEvQeKZDU9g2vo_4q0Ljf_gZs5ns4JrTYvP4y-xo/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/2mjuaxffix/out/v1/1ad468be7d1047338451b37b7b0ed606/677dab82-9cce-48aa-9eed-e690a1f8725f-cenc.mpd"
-      },
-      "drm_key": "4b10b80ff33e9d618879f8e2bcbf2472:e49eb6101e24e954244bb484983709f0"
-    },
-    {
-      "match_id": "B0HV1VJ1ZX",
-      "title": "Chadron State at Black Hills State",
-      "synopsis": "Chadron State at Black Hills State",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.15192e86-879d-48f7-a064-cd12be08ba28/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HV1VJ1ZX",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLET2BhprGH52A2ZmYXN0bHkCeChmaWQ6MDFhMjU3YWQtZmY5MC03MGQ4LTkwZWEtMWMwMDE1NTM3MDJkGQE4oQWhAnghL3BsYXliYWNrL20vbXQ4OHEwdGlwYS9tdDg4cTB0aXBhWCANwZAz_-em5-eHzfkkROTRT7tlIPttPFSzLqgSLCZNKQ/IAD/e370bd8637be4a7f9f17c342c5128e01/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-east-1_iad_dash_h264/playback/m/mt88q0tipa/mt88q0tipa/cenc.mpd?aws.sessionId=08682628-4e10-43dd-b38c-558f314b614c"
-      },
-      "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
-    },
     {
       "match_id": "B0HQDN7B7P",
       "title": "Dec 8 - UTR PTT Columbus",
@@ -51,6 +23,20 @@
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLAWvBhprGD8vA2ZmYXN0bHkCeChmaWQ6MDFhMjU2YjYtZDE3OC03NDgyLWE2MGMtMjRmZWQ0ODUxMjhlGQE4oQWhAngzL29wcWJ3YmthdHEvb3V0L3YxLzI0N2Y3NTY4ZTc2NTRjOWU4OTk4NjViM2IzM2JmZjJhWCDT8affr5-hyl5pbBYafxOOGquJ1BRZAMYeg21DFcdm4A/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/opqbwbkatq/out/v1/247f7568e7654c9e899865b3b33bff2a/a910d576-573f-4571-bae6-cf25059b4387-cenc.mpd"
       },
       "drm_key": "0a7b9621c0c71f773463c2d8dd8317cc:b3d0c96365f173a20a195034fda7dba0"
+    },
+    {
+      "match_id": "B0HMQ2688R",
+      "title": "Dec 8 - UTR PTT Fort Worth",
+      "synopsis": "Dec 8 - UTR PTT Fort Worth",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8aaa19b4-f7c5-4bd8-8565-948f6c676104/6/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HMQ2688R",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABDBVUXAAAAAAAAMC7N7NRIJ457E5.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprLBrHBhprGFRHA2pjbG91ZGZyb250AngoZmlkOjAxYTI1NzA5LTM2NDUtNzM4Yy05ODdhLWFhMjAzNzBiNTE5NRkBOKEFoQJ4My8ybWp1YXhmZml4L291dC92MS8xYWQ0NjhiZTdkMTA0NzMzODQ1MWIzN2I3YjBlZDYwNlgglgCGEvQeKZDU9g2vo_4q0Ljf_gZs5ns4JrTYvP4y-xo/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/2mjuaxffix/out/v1/1ad468be7d1047338451b37b7b0ed606/677dab82-9cce-48aa-9eed-e690a1f8725f-cenc.mpd"
+      },
+      "drm_key": "4b10b80ff33e9d618879f8e2bcbf2472:e49eb6101e24e954244bb484983709f0"
     },
     {
       "match_id": "B0HPG4989F",
