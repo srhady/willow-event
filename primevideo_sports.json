@@ -1,28 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "10:32 AM 08-12-2026",
+    "LastUpdate": "11:02 AM 08-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 1,
+    "LiveCount": 0,
     "UpcomingCount": 0
   },
-  "Matches": [
-    {
-      "match_id": "B0HNWN5P9G",
-      "title": "Dec 7 - UTR PTT Newport Beach",
-      "synopsis": "Dec 7 - UTR PTT Newport Beach",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ae15ed3f-a921-4e70-9247-ea8e26ac4e37/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HNWN5P9G",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprKySyBhprF14yA2ZmYXN0bHkCeChmaWQ6MDFhMjUzNDctZjZlMi03MGRiLTlhYTAtYjMwZTNmNmIyNmI2GQE4oQWhAngzL2k1eW5uenh1dXUvb3V0L3YxLzQ3NGZjOTE5NGYzMTQyNGY4NzlhMGQzZGFiODg1NDRhWCBWKRgDNpQQLYxa0MCrDNlL-b2CfSLst0_O82tFhFR9FQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/i5ynnzxuuu/out/v1/474fc9194f31424f879a0d3dab88544a/79163490-64d0-4f40-8ff6-14a04370cec6-cenc.mpd"
-      },
-      "drm_key": "7bd83e293471e5ac70a14d792eedf87b:7635ee0fc5fe49c6b9f301a36b6d3452"
-    }
-  ]
+  "Matches": []
 }
