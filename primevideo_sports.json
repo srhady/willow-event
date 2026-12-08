@@ -1,39 +1,22 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "02:02 AM 09-12-2026",
+    "LastUpdate": "02:32 AM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 7,
+    "LiveCount": 5,
     "UpcomingCount": 0
   },
   "Matches": [
     {
-      "match_id": "B0HTGMXXW8",
-      "title": "Viking FK vs. Feyenoord",
-      "synopsis": "Viking FK vs. Feyenoord",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dea85a20-8221-434c-8857-b0ea48c11dd6/11/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTGMXXW8",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
-      },
-      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-    },
-    {
       "match_id": "B0HS1P1GTZ",
-      "title": "Napoli vs. Club Brugge",
-      "synopsis": "Napoli vs. Club Brugge",
+      "title": "Unknown Match",
+      "synopsis": "Unknown Match",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e14fe62-a551-4217-807d-59612cbd01a4/5/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e14fe62-a551-4217-807d-59612cbd01a4/5/CAROUSEL-BACKGROUND-8X3/en-US/3840x1440._UR3840,1440_SX2160_FMpng_.png",
       "match_url": "https://www.amazon.com/gp/video/detail/B0HS1P1GTZ",
       "is_free": false,
       "stream_url": {
@@ -43,37 +26,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd"
       },
       "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-    },
-    {
-      "match_id": "B0HSS2V22X",
-      "title": "Polish Billiards Championships",
-      "synopsis": "Polish Billiards Championships",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.89dca9f4-814d-4457-ad78-7e71450bea5a/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HSS2V22X",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd"
-      },
-      "drm_key": "18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67"
-    },
-    {
-      "match_id": "B0HQDN7B7P",
-      "title": "Dec 8 - UTR PTT Columbus",
-      "synopsis": "Dec 8 - UTR PTT Columbus",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.695c6a90-0ba1-4eca-9fb8-3d13b836068f/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQDN7B7P",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLAWvBhprGD8vA2ZmYXN0bHkCeChmaWQ6MDFhMjU2YjYtZDE3OC03NDgyLWE2MGMtMjRmZWQ0ODUxMjhlGQE4oQWhAngzL29wcWJ3YmthdHEvb3V0L3YxLzI0N2Y3NTY4ZTc2NTRjOWU4OTk4NjViM2IzM2JmZjJhWCDT8affr5-hyl5pbBYafxOOGquJ1BRZAMYeg21DFcdm4A/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/opqbwbkatq/out/v1/247f7568e7654c9e899865b3b33bff2a/a910d576-573f-4571-bae6-cf25059b4387-cenc.mpd"
-      },
-      "drm_key": "0a7b9621c0c71f773463c2d8dd8317cc:b3d0c96365f173a20a195034fda7dba0"
     },
     {
       "match_id": "B0HPG4989F",
@@ -88,6 +40,20 @@
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLBrGBhprGFRGA2ZmYXN0bHkCeChmaWQ6MDFhMjU3MDktMzMyZi03Mjg0LWFiNWMtMDVjMjE2ZTQ5ZmM2GQE4oQWhAngzLzZhY3N1czQ1djQvb3V0L3YxLzk0N2ZjZjcwNjg4NzRlOTViMjdiZWRiMDhiNTI2ZGNiWCC43o5CIPG1egCxncnzT6jRcm-lGhURQt_GJQBfHKuJGw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/6acsus45v4/out/v1/947fcf7068874e95b27bedb08b526dcb/f6690644-46cf-43f0-b897-77d32ec41e37-cenc.mpd"
       },
       "drm_key": "665e0199f830207f3ed642748609c1df:cb1128379237fffb251be854d8050819"
+    },
+    {
+      "match_id": "B0HQDN7B7P",
+      "title": "Dec 8 - UTR PTT Columbus",
+      "synopsis": "Dec 8 - UTR PTT Columbus",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.695c6a90-0ba1-4eca-9fb8-3d13b836068f/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQDN7B7P",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLAWvBhprGD8vA2ZmYXN0bHkCeChmaWQ6MDFhMjU2YjYtZDE3OC03NDgyLWE2MGMtMjRmZWQ0ODUxMjhlGQE4oQWhAngzL29wcWJ3YmthdHEvb3V0L3YxLzI0N2Y3NTY4ZTc2NTRjOWU4OTk4NjViM2IzM2JmZjJhWCDT8affr5-hyl5pbBYafxOOGquJ1BRZAMYeg21DFcdm4A/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/opqbwbkatq/out/v1/247f7568e7654c9e899865b3b33bff2a/a910d576-573f-4571-bae6-cf25059b4387-cenc.mpd"
+      },
+      "drm_key": "0a7b9621c0c71f773463c2d8dd8317cc:b3d0c96365f173a20a195034fda7dba0"
     },
     {
       "match_id": "B0HMQ2688R",
@@ -109,7 +75,7 @@
       "synopsis": "Polish Billiards Championships",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8ec39441-fa13-4791-aeb1-8b48fa4e0382/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8ec39441-fa13-4791-aeb1-8b48fa4e0382/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
       "match_url": "https://www.amazon.com/gp/video/detail/B0HT5MRZGF",
       "is_free": false,
       "stream_url": {
