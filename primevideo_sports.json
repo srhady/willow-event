@@ -1,28 +1,48 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "01:32 AM 09-12-2026",
+    "LastUpdate": "02:02 AM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 7,
     "UpcomingCount": 0
   },
   "Matches": [
     {
-      "match_id": "B0HQDN7B7P",
-      "title": "Dec 8 - UTR PTT Columbus",
-      "synopsis": "Dec 8 - UTR PTT Columbus",
+      "match_id": "B0HTGMXXW8",
+      "title": "Viking FK vs. Feyenoord",
+      "synopsis": "Viking FK vs. Feyenoord",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.695c6a90-0ba1-4eca-9fb8-3d13b836068f/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQDN7B7P",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dea85a20-8221-434c-8857-b0ea48c11dd6/11/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTGMXXW8",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLAWvBhprGD8vA2ZmYXN0bHkCeChmaWQ6MDFhMjU2YjYtZDE3OC03NDgyLWE2MGMtMjRmZWQ0ODUxMjhlGQE4oQWhAngzL29wcWJ3YmthdHEvb3V0L3YxLzI0N2Y3NTY4ZTc2NTRjOWU4OTk4NjViM2IzM2JmZjJhWCDT8affr5-hyl5pbBYafxOOGquJ1BRZAMYeg21DFcdm4A/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/opqbwbkatq/out/v1/247f7568e7654c9e899865b3b33bff2a/a910d576-573f-4571-bae6-cf25059b4387-cenc.mpd"
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
       },
-      "drm_key": "0a7b9621c0c71f773463c2d8dd8317cc:b3d0c96365f173a20a195034fda7dba0"
+      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+    },
+    {
+      "match_id": "B0HS1P1GTZ",
+      "title": "Napoli vs. Club Brugge",
+      "synopsis": "Napoli vs. Club Brugge",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6e14fe62-a551-4217-807d-59612cbd01a4/5/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HS1P1GTZ",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd"
+      },
+      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
     },
     {
       "match_id": "B0HSS2V22X",
@@ -42,6 +62,20 @@
       "drm_key": "18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67"
     },
     {
+      "match_id": "B0HQDN7B7P",
+      "title": "Dec 8 - UTR PTT Columbus",
+      "synopsis": "Dec 8 - UTR PTT Columbus",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.695c6a90-0ba1-4eca-9fb8-3d13b836068f/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQDN7B7P",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLAWvBhprGD8vA2ZmYXN0bHkCeChmaWQ6MDFhMjU2YjYtZDE3OC03NDgyLWE2MGMtMjRmZWQ0ODUxMjhlGQE4oQWhAngzL29wcWJ3YmthdHEvb3V0L3YxLzI0N2Y3NTY4ZTc2NTRjOWU4OTk4NjViM2IzM2JmZjJhWCDT8affr5-hyl5pbBYafxOOGquJ1BRZAMYeg21DFcdm4A/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/opqbwbkatq/out/v1/247f7568e7654c9e899865b3b33bff2a/a910d576-573f-4571-bae6-cf25059b4387-cenc.mpd"
+      },
+      "drm_key": "0a7b9621c0c71f773463c2d8dd8317cc:b3d0c96365f173a20a195034fda7dba0"
+    },
+    {
       "match_id": "B0HPG4989F",
       "title": "Dec 8 - UTR PTT Newport Beach",
       "synopsis": "Dec 8 - UTR PTT Newport Beach",
@@ -56,23 +90,6 @@
       "drm_key": "665e0199f830207f3ed642748609c1df:cb1128379237fffb251be854d8050819"
     },
     {
-      "match_id": "B0HTGMXXW8",
-      "title": "Viking FK vs. Feyenoord",
-      "synopsis": "Viking FK vs. Feyenoord",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dea85a20-8221-434c-8857-b0ea48c11dd6/10/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTGMXXW8",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
-      },
-      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-    },
-    {
       "match_id": "B0HMQ2688R",
       "title": "Dec 8 - UTR PTT Fort Worth",
       "synopsis": "Dec 8 - UTR PTT Fort Worth",
@@ -85,6 +102,23 @@
         "Original Server": "https://ABDBVUXAAAAAAAAMC7N7NRIJ457E5.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprLBrHBhprGFRHA2pjbG91ZGZyb250AngoZmlkOjAxYTI1NzA5LTM2NDUtNzM4Yy05ODdhLWFhMjAzNzBiNTE5NRkBOKEFoQJ4My8ybWp1YXhmZml4L291dC92MS8xYWQ0NjhiZTdkMTA0NzMzODQ1MWIzN2I3YjBlZDYwNlgglgCGEvQeKZDU9g2vo_4q0Ljf_gZs5ns4JrTYvP4y-xo/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/2mjuaxffix/out/v1/1ad468be7d1047338451b37b7b0ed606/677dab82-9cce-48aa-9eed-e690a1f8725f-cenc.mpd"
       },
       "drm_key": "4b10b80ff33e9d618879f8e2bcbf2472:e49eb6101e24e954244bb484983709f0"
+    },
+    {
+      "match_id": "B0HT5MRZGF",
+      "title": "Polish Billiards Championships",
+      "synopsis": "Polish Billiards Championships",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.8ec39441-fa13-4791-aeb1-8b48fa4e0382/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HT5MRZGF",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/g4ydvmoa9t/out/v1/73c73d5ac64146c2b7b133cac333a24c/cenc.mpd"
+      },
+      "drm_key": "18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67"
     }
   ]
 }
