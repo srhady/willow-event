@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "02:02 AM 10-12-2026",
+    "LastUpdate": "02:32 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 7,
+    "LiveCount": 6,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -28,29 +28,12 @@
       "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
     },
     {
-      "match_id": "B0HT5RBVP6",
-      "title": "Betis vs. Calcio Como 1907",
-      "synopsis": "Betis vs. Calcio Como 1907",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fcc2bf3a-7e03-43b8-8cf4-54e44e5b245f/7/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HT5RBVP6",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd"
-      },
-      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-    },
-    {
       "match_id": "B0HTMG1VPT",
       "title": "DBU vs St. Mary's (TX) - Men's Basketball",
       "synopsis": "DBU vs St. Mary's (TX) - Men's Basketball",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.40cb3b06-5590-4238-9889-815f38be5610/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.40cb3b06-5590-4238-9889-815f38be5610/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
       "match_url": "https://www.amazon.com/gp/video/detail/B0HTMG1VPT",
       "is_free": false,
       "stream_url": {
@@ -60,6 +43,20 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd"
       },
       "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
+    },
+    {
+      "match_id": "B0HQR11Q98",
+      "title": "Dec 9 - UTR PTT Columbus",
+      "synopsis": "Dec 9 - UTR PTT Columbus",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9e4a7517-c235-447a-8c90-fb7f788029f2/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQR11Q98",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a120live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprLVcwBhprGZCwA2Zha2FtYWkCeChmaWQ6MDFhMjViZGQtMzAxOC03NTEyLWI3YTktZmZlNTlmM2FmMTk2GQE4oQWhAngzL3czZ3N0aTVqNjYvb3V0L3YxLzU3YzA3OWRlNjIxOTRkOGE5OTYzMjc4ZmY5NjlhN2NkWCAlAXqboySIheTB-CT3Qlh8saXowmdpW-61YHR_-e2VnQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/w3gsti5j66/out/v1/57c079de62194d8a9963278ff969a7cd/7fbda91e-e320-4abd-bc8a-e089f14379e0-cenc.mpd"
+      },
+      "drm_key": "aced4fb6218920c68cd11dae5dc809d8:6ca22ae91220d6a18e257933eafc36d9"
     },
     {
       "match_id": "B0HSZ4GD4H",
@@ -88,20 +85,6 @@
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLWxDBhprGaXDA2ZmYXN0bHkCeChmaWQ6MDFhMjVjMmYtODQyZC03M2MyLWFjZjktYzFkMzMwNDdjMWIxGQE4oQWhAngzLzVzejcyM21zbmwvb3V0L3YxLzNiNDk0NDA1NWJhYTQ5MjM5MGQyMzkxYzYzOTI2NmI4WCCGtnxxEAL5Ak8aH2GYm906QhUwrxJXgL-JF34_WKmTYg/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/5sz723msnl/out/v1/3b4944055baa492390d2391c639266b8/f2ece100-1ae0-4497-abbe-818f92d2a787-cenc.mpd"
       },
       "drm_key": "8177ecdc14564111c7fa4dfe4e7db310:80e31a5645222082daf2075a001baefc"
-    },
-    {
-      "match_id": "B0HQR11Q98",
-      "title": "Dec 9 - UTR PTT Columbus",
-      "synopsis": "Dec 9 - UTR PTT Columbus",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9e4a7517-c235-447a-8c90-fb7f788029f2/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQR11Q98",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://a120live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprLVcwBhprGZCwA2Zha2FtYWkCeChmaWQ6MDFhMjViZGQtMzAxOC03NTEyLWI3YTktZmZlNTlmM2FmMTk2GQE4oQWhAngzL3czZ3N0aTVqNjYvb3V0L3YxLzU3YzA3OWRlNjIxOTRkOGE5OTYzMjc4ZmY5NjlhN2NkWCAlAXqboySIheTB-CT3Qlh8saXowmdpW-61YHR_-e2VnQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/w3gsti5j66/out/v1/57c079de62194d8a9963278ff969a7cd/7fbda91e-e320-4abd-bc8a-e089f14379e0-cenc.mpd"
-      },
-      "drm_key": "aced4fb6218920c68cd11dae5dc809d8:6ca22ae91220d6a18e257933eafc36d9"
     },
     {
       "match_id": "B0HT5MRZGF",
