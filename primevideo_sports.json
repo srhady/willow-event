@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "05:02 AM 10-12-2026",
+    "LastUpdate": "05:32 AM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
@@ -10,34 +10,6 @@
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HTGQMR5W",
-      "title": "Creator Poker Championship",
-      "synopsis": "Creator Poker Championship",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26472472-44f2-4315-b256-98e4fc340fba/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTGQMR5W",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLaSMBhprGd4MA2ZmYXN0bHkCeChmaWQ6MDFhMjVkMGItNjE1OS03NTc3LTg1OGMtZjM4Y2U4ZjExN2FjGQE4oQWhAngzL2htdWlhaDJ6d3Uvb3V0L3YxL2M2NmYyMzQ3MTU0MTQzNDRhMDUyY2YyOWYzOTAxNmNkWCDELXf3ctfFGt__f4x9xA1xUpNL7FYfjK3gsUEmICaA6g/CMH/f6038b88aa69447da4a3e793b671fb13/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-east-1_cmh_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/hmuiah2zwu/out/v1/c66f234715414344a052cf29f39016cd/585540b9-ebe8-43bf-8932-7f570528ce46-cenc.mpd?aws.sessionId=33827bac-b70b-4480-a756-5ec668dd17d1"
-      },
-      "drm_key": "72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0"
-    },
-    {
-      "match_id": "B0HQR11Q98",
-      "title": "Dec 9 - UTR PTT Columbus",
-      "synopsis": "Dec 9 - UTR PTT Columbus",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9e4a7517-c235-447a-8c90-fb7f788029f2/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQR11Q98",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://a120live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprLVcwBhprGZCwA2Zha2FtYWkCeChmaWQ6MDFhMjViZGQtMzAxOC03NTEyLWI3YTktZmZlNTlmM2FmMTk2GQE4oQWhAngzL3czZ3N0aTVqNjYvb3V0L3YxLzU3YzA3OWRlNjIxOTRkOGE5OTYzMjc4ZmY5NjlhN2NkWCAlAXqboySIheTB-CT3Qlh8saXowmdpW-61YHR_-e2VnQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/w3gsti5j66/out/v1/57c079de62194d8a9963278ff969a7cd/7fbda91e-e320-4abd-bc8a-e089f14379e0-cenc.mpd"
-      },
-      "drm_key": "aced4fb6218920c68cd11dae5dc809d8:6ca22ae91220d6a18e257933eafc36d9"
-    },
     {
       "match_id": "B0HTTDSYM8",
       "title": "Dec 9 - UTR PTT Fort Worth",
@@ -65,6 +37,34 @@
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLWxCBhprGaXCA2ZmYXN0bHkCeChmaWQ6MDFhMjVjMmYtODA3Mi03MTI4LTg2MzMtZGU0Njg0ODkwMGZmGQE4oQWhAngzL3dxeGh2aWxkeWgvb3V0L3YxL2U3YjU1MTBlNDEyOTRkMDhhZWFiNjk1Mjk2MjhmMjllWCDu_Ib6yHJQGmuV_FVMp_qHJUU725prtb--jgdvApCF6A/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/wqxhvildyh/out/v1/e7b5510e41294d08aeab69529628f29e/4b4f6821-c6fe-4e3d-a7b0-ef4e0ceef471-cenc.mpd"
       },
       "drm_key": "f7d0caed69ddb4616225fd904a0982cd:802a2f181f8a948b47159c1219bbe024"
+    },
+    {
+      "match_id": "B0HQR11Q98",
+      "title": "Dec 9 - UTR PTT Columbus",
+      "synopsis": "Dec 9 - UTR PTT Columbus",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9e4a7517-c235-447a-8c90-fb7f788029f2/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQR11Q98",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a120live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprLVcwBhprGZCwA2Zha2FtYWkCeChmaWQ6MDFhMjViZGQtMzAxOC03NTEyLWI3YTktZmZlNTlmM2FmMTk2GQE4oQWhAngzL3czZ3N0aTVqNjYvb3V0L3YxLzU3YzA3OWRlNjIxOTRkOGE5OTYzMjc4ZmY5NjlhN2NkWCAlAXqboySIheTB-CT3Qlh8saXowmdpW-61YHR_-e2VnQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/w3gsti5j66/out/v1/57c079de62194d8a9963278ff969a7cd/7fbda91e-e320-4abd-bc8a-e089f14379e0-cenc.mpd"
+      },
+      "drm_key": "aced4fb6218920c68cd11dae5dc809d8:6ca22ae91220d6a18e257933eafc36d9"
+    },
+    {
+      "match_id": "B0HTGQMR5W",
+      "title": "Creator Poker Championship",
+      "synopsis": "Creator Poker Championship",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26472472-44f2-4315-b256-98e4fc340fba/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTGQMR5W",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLaSMBhprGd4MA2ZmYXN0bHkCeChmaWQ6MDFhMjVkMGItNjE1OS03NTc3LTg1OGMtZjM4Y2U4ZjExN2FjGQE4oQWhAngzL2htdWlhaDJ6d3Uvb3V0L3YxL2M2NmYyMzQ3MTU0MTQzNDRhMDUyY2YyOWYzOTAxNmNkWCDELXf3ctfFGt__f4x9xA1xUpNL7FYfjK3gsUEmICaA6g/CMH/f6038b88aa69447da4a3e793b671fb13/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-east-1_cmh_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/hmuiah2zwu/out/v1/c66f234715414344a052cf29f39016cd/585540b9-ebe8-43bf-8932-7f570528ce46-cenc.mpd?aws.sessionId=33827bac-b70b-4480-a756-5ec668dd17d1"
+      },
+      "drm_key": "72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0"
     }
   ]
 }
