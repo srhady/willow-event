@@ -1,32 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "07:32 AM 09-12-2026",
+    "LastUpdate": "08:02 AM 09-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 5,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HT1GJ571",
-      "title": "Unknown Match",
-      "synopsis": "Unknown Match",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cace5a8f-7a9e-4314-a305-e0282ea992af/3/CAROUSEL-BACKGROUND-8X3/en-US/3840x1440._UR3840,1440_SX2160_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HT1GJ571",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd"
-      },
-      "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
-    },
     {
       "match_id": "B0HRJTMY2P",
       "title": "New York Golf Club vs. Atlanta Drive GC",
@@ -45,18 +28,21 @@
       "drm_key": "96b08d24b0fa4b65fee721844ee216e0:f22e996f6bd18b571e3f9d25167a0526"
     },
     {
-      "match_id": "B0HPG4989F",
-      "title": "Dec 8 - UTR PTT Newport Beach",
-      "synopsis": "Dec 8 - UTR PTT Newport Beach",
+      "match_id": "B0HT1GJ571",
+      "title": "La Salle vs. Monmouth",
+      "synopsis": "La Salle vs. Monmouth",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.155bef74-4bcb-4187-9bbe-94eef03d8f13/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HPG4989F",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cace5a8f-7a9e-4314-a305-e0282ea992af/3/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HT1GJ571",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLBrGBhprGFRGA2ZmYXN0bHkCeChmaWQ6MDFhMjU3MDktMzMyZi03Mjg0LWFiNWMtMDVjMjE2ZTQ5ZmM2GQE4oQWhAngzLzZhY3N1czQ1djQvb3V0L3YxLzk0N2ZjZjcwNjg4NzRlOTViMjdiZWRiMDhiNTI2ZGNiWCC43o5CIPG1egCxncnzT6jRcm-lGhURQt_GJQBfHKuJGw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/6acsus45v4/out/v1/947fcf7068874e95b27bedb08b526dcb/f6690644-46cf-43f0-b897-77d32ec41e37-cenc.mpd"
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd"
       },
-      "drm_key": "665e0199f830207f3ed642748609c1df:cb1128379237fffb251be854d8050819"
+      "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
     },
     {
       "match_id": "B0HMQ2688R",
@@ -73,6 +59,20 @@
       "drm_key": "4b10b80ff33e9d618879f8e2bcbf2472:e49eb6101e24e954244bb484983709f0"
     },
     {
+      "match_id": "B0HPG4989F",
+      "title": "Dec 8 - UTR PTT Newport Beach",
+      "synopsis": "Dec 8 - UTR PTT Newport Beach",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.155bef74-4bcb-4187-9bbe-94eef03d8f13/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HPG4989F",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLBrGBhprGFRGA2ZmYXN0bHkCeChmaWQ6MDFhMjU3MDktMzMyZi03Mjg0LWFiNWMtMDVjMjE2ZTQ5ZmM2GQE4oQWhAngzLzZhY3N1czQ1djQvb3V0L3YxLzk0N2ZjZjcwNjg4NzRlOTViMjdiZWRiMDhiNTI2ZGNiWCC43o5CIPG1egCxncnzT6jRcm-lGhURQt_GJQBfHKuJGw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/6acsus45v4/out/v1/947fcf7068874e95b27bedb08b526dcb/f6690644-46cf-43f0-b897-77d32ec41e37-cenc.mpd"
+      },
+      "drm_key": "665e0199f830207f3ed642748609c1df:cb1128379237fffb251be854d8050819"
+    },
+    {
       "match_id": "B0HQDN7B7P",
       "title": "Dec 8 - UTR PTT Columbus",
       "synopsis": "Dec 8 - UTR PTT Columbus",
@@ -85,20 +85,6 @@
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLAWvBhprGD8vA2ZmYXN0bHkCeChmaWQ6MDFhMjU2YjYtZDE3OC03NDgyLWE2MGMtMjRmZWQ0ODUxMjhlGQE4oQWhAngzL29wcWJ3YmthdHEvb3V0L3YxLzI0N2Y3NTY4ZTc2NTRjOWU4OTk4NjViM2IzM2JmZjJhWCDT8affr5-hyl5pbBYafxOOGquJ1BRZAMYeg21DFcdm4A/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/opqbwbkatq/out/v1/247f7568e7654c9e899865b3b33bff2a/a910d576-573f-4571-bae6-cf25059b4387-cenc.mpd"
       },
       "drm_key": "0a7b9621c0c71f773463c2d8dd8317cc:b3d0c96365f173a20a195034fda7dba0"
-    },
-    {
-      "match_id": "B0HV1VJ1ZX",
-      "title": "Chadron State at Black Hills State",
-      "synopsis": "Chadron State at Black Hills State",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.15192e86-879d-48f7-a064-cd12be08ba28/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HV1VJ1ZX",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABA2WL7AAAAAAAAMBPMWCOYC2WSMZ.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLGgaBhprGKGaA2pjbG91ZGZyb250AngoZmlkOjAxYTI1ODM3LTQyZDctNzM0Yy05M2FjLTE3ODVmMWU4ZDg0NRkBOKEFoQJ4IS9wbGF5YmFjay9tL210ODhxMHRpcGEvbXQ4OHEwdGlwYVgg1C3KV9zPXdyKFZlnYktT_k72pfRdTYNMjVoZpoMS21A/CMH/a683f8bab550429d99d3d74bbbfccf8b/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-east-1_cmh_dash_h264/playback/m/mt88q0tipa/mt88q0tipa/cenc.mpd?aws.sessionId=be38c319-e116-4f29-98d0-0050c9349855"
-      },
-      "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
     }
   ]
 }
