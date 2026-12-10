@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "01:02 PM 10-12-2026",
+    "LastUpdate": "01:32 PM 10-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
@@ -28,18 +28,21 @@
       "drm_key": "78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9"
     },
     {
-      "match_id": "B0HSZ4GD4H",
-      "title": "Dec 9 - UTR PTT Newport Beach",
-      "synopsis": "Dec 9 - UTR PTT Newport Beach",
+      "match_id": "B0HN2TPV9V",
+      "title": "India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women",
+      "synopsis": "India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.4c224109-9fe2-48d9-8b0a-05b056c055cc/4/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HSZ4GD4H",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HN2TPV9V",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLWxCBhprGaXCA2ZmYXN0bHkCeChmaWQ6MDFhMjVjMmYtODA3Mi03MTI4LTg2MzMtZGU0Njg0ODkwMGZmGQE4oQWhAngzL3dxeGh2aWxkeWgvb3V0L3YxL2U3YjU1MTBlNDEyOTRkMDhhZWFiNjk1Mjk2MjhmMjllWCDu_Ib6yHJQGmuV_FVMp_qHJUU725prtb--jgdvApCF6A/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/wqxhvildyh/out/v1/e7b5510e41294d08aeab69529628f29e/4b4f6821-c6fe-4e3d-a7b0-ef4e0ceef471-cenc.mpd"
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd"
       },
-      "drm_key": "f7d0caed69ddb4616225fd904a0982cd:802a2f181f8a948b47159c1219bbe024"
+      "drm_key": "3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c"
     }
   ]
 }
