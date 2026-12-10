@@ -1,32 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "02:02 AM 11-12-2026",
+    "LastUpdate": "02:32 AM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 4,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HRNVJLRX",
-      "title": "Fenerbahçe Tarfin vs. Anadolu Efes",
-      "synopsis": "Fenerbahçe Tarfin vs. Anadolu Efes",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bb2a68e4-1eb7-4884-921e-f9f44ac7e225/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HRNVJLRX",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd"
-      },
-      "drm_key": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20"
-    },
     {
       "match_id": "B0HT5MRZGF",
       "title": "Polish Billiards Championships",
@@ -45,18 +28,18 @@
       "drm_key": "18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67"
     },
     {
-      "match_id": "B0HTT66T84",
-      "title": "Dec 10 - UTR PTT Newport Beach",
-      "synopsis": "Dec 10 - UTR PTT Newport Beach",
+      "match_id": "B0HR2WH7X5",
+      "title": "Dec 10 - UTR PTT Columbus",
+      "synopsis": "Dec 10 - UTR PTT Columbus",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.090f92f2-88e0-4540-9a8d-14e51ac53af8/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTT66T84",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.069f7a1d-a2cb-48a9-b5e1-7ce9c12f9615/8/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HR2WH7X5",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://ABKZUBEAAAAAAAAMPMPGT4UOVO2SA.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprLr3KBhprGvdKA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTU1LWY5MjgtNzA5MS04YTcwLThjZjgwYWNhN2IzMxkBOKEFoQJ4My9zczg2dHptaHgyL291dC92MS85NTUxNWNiMjJlZDE0YmRiYjJiYWNhYTQ5YzY0NTUyMFggyE75x3bHvChmp4mmp4vZosXWnkBj911eGp9QcPQdCUM/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/ss86tzmhx2/out/v1/95515cb22ed14bdbb2bacaa49c645520/78091be4-e7cf-4123-a94d-877810e77ab7-cenc.mpd"
+        "Original Server": "https://a111live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprLqiwBhprGuIwA2Zha2FtYWkCeChmaWQ6MDFhMjYxMDMtOGRkNy03NjQ0LTg2NjEtNGY2NTExOGY5ODFkGQE4oQWhAngzL253MmVkajJwb3Uvb3V0L3YxL2QwYmM0NmE0YTY0ZjRjOThhMDViOGYxYmY0MTNmODhkWCBjy0yiZSvK6kL8zotNcwNnPE3EGfld-jMxRzfV2nBcKw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/nw2edj2pou/out/v1/d0bc46a4a64f4c98a05b8f1bf413f88d/02db8c28-dbaf-428c-aad1-1256ffe64c24-cenc.mpd"
       },
-      "drm_key": "3836e630710705a6ef856756055f6af8:40849d288cd65336e4d8ef71d331867e"
+      "drm_key": "b2f36bec88037f418fe981032f6a8203:28c18f7a575d2bd91152db8c84d9d548"
     },
     {
       "match_id": "B0HSMVBJGX",
@@ -73,18 +56,18 @@
       "drm_key": "8239caff160a6b9b95b38bd8aa54c898:e4cbac419825eea2957d4cabeddf3f98"
     },
     {
-      "match_id": "B0HR2WH7X5",
-      "title": "Dec 10 - UTR PTT Columbus",
-      "synopsis": "Dec 10 - UTR PTT Columbus",
+      "match_id": "B0HTT66T84",
+      "title": "Dec 10 - UTR PTT Newport Beach",
+      "synopsis": "Dec 10 - UTR PTT Newport Beach",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.069f7a1d-a2cb-48a9-b5e1-7ce9c12f9615/8/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HR2WH7X5",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.090f92f2-88e0-4540-9a8d-14e51ac53af8/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTT66T84",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://a111live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprLqiwBhprGuIwA2Zha2FtYWkCeChmaWQ6MDFhMjYxMDMtOGRkNy03NjQ0LTg2NjEtNGY2NTExOGY5ODFkGQE4oQWhAngzL253MmVkajJwb3Uvb3V0L3YxL2QwYmM0NmE0YTY0ZjRjOThhMDViOGYxYmY0MTNmODhkWCBjy0yiZSvK6kL8zotNcwNnPE3EGfld-jMxRzfV2nBcKw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/nw2edj2pou/out/v1/d0bc46a4a64f4c98a05b8f1bf413f88d/02db8c28-dbaf-428c-aad1-1256ffe64c24-cenc.mpd"
+        "Original Server": "https://ABKZUBEAAAAAAAAMPMPGT4UOVO2SA.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprLr3KBhprGvdKA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTU1LWY5MjgtNzA5MS04YTcwLThjZjgwYWNhN2IzMxkBOKEFoQJ4My9zczg2dHptaHgyL291dC92MS85NTUxNWNiMjJlZDE0YmRiYjJiYWNhYTQ5YzY0NTUyMFggyE75x3bHvChmp4mmp4vZosXWnkBj911eGp9QcPQdCUM/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/ss86tzmhx2/out/v1/95515cb22ed14bdbb2bacaa49c645520/78091be4-e7cf-4123-a94d-877810e77ab7-cenc.mpd"
       },
-      "drm_key": "b2f36bec88037f418fe981032f6a8203:28c18f7a575d2bd91152db8c84d9d548"
+      "drm_key": "3836e630710705a6ef856756055f6af8:40849d288cd65336e4d8ef71d331867e"
     }
   ]
 }
