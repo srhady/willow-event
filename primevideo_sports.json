@@ -1,32 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "03:32 AM 12-12-2026",
+    "LastUpdate": "04:02 AM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 5,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HSFCQBQ4",
-      "title": "Panathinaikos Aktor vs. Olympiacos Piraeus",
-      "synopsis": "Panathinaikos Aktor vs. Olympiacos Piraeus",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.54d13731-fade-480b-a81b-062123f5cbf8/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HSFCQBQ4",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd"
-      },
-      "drm_key": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20"
-    },
     {
       "match_id": "B0HT4396QV",
       "title": "Paris FC vs. Olympique de Marseille",
@@ -42,20 +25,6 @@
       "drm_key": "9e8c0305d766c3b85c31755d8683b5b7:eb4cd98d784d22ee6c88f9cf31c4303e"
     },
     {
-      "match_id": "B0HRSJKC17",
-      "title": "Dec 11 - UTR PTT Newport Beach",
-      "synopsis": "Dec 11 - UTR PTT Newport Beach",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.860e31c8-275e-4338-8ef7-656a5f8bb210/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HRSJKC17",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprMA9IBhprHEjIA2ZmYXN0bHkCeChmaWQ6MDFhMjY2N2MtNGU5Yy03NTJhLTljOTItNjZjYTllZGVmYTc2GQE4oQWhAngzL3Izc2QxcDA3eWgvb3V0L3YxL2QyYjhhYzgzNDU2YTRlZmU4NDJiOTVkMjAwZjI0MDU1WCDCyg2cxQDAITmDYLwQpXvmlQsO-R7f6_50UZGw52FobA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/r3sd1p07yh/out/v1/d2b8ac83456a4efe842b95d200f24055/08d9eaee-c5ce-4630-8927-ba1d8b8ba6ca-cenc.mpd"
-      },
-      "drm_key": "8752cc728c02e8daa4e342cc36147242:4adeb63eff812a1020b96e606132de50"
-    },
-    {
       "match_id": "B0HSL3MSBW",
       "title": "Dec 11 - UTR PTT Fort Worth",
       "synopsis": "Dec 11 - UTR PTT Fort Worth",
@@ -68,6 +37,20 @@
         "Original Server": "https://ABDJ4XSAAAAAAAAMCGJCL7OTPQVS5.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprMA9JBhprHEjJA2pjbG91ZGZyb250AngoZmlkOjAxYTI2NjdjLTUxODQtNzVkZC1iYzY5LTA5ZTAwYjk3OGY1OBkBOKEFoQJ4My8yYmlsdGgwZW9nL291dC92MS8zNmFkZGYzN2EzZGM0OTFmYmFmMTU1ZGNiMjAxODNkZFggVQBYeB3M-S3bl2m9v2WNwPZevY8UwFlmkdR1v4jK2xU/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/2bilth0eog/out/v1/36addf37a3dc491fbaf155dcb20183dd/e05c6f55-4621-4bca-9e5d-7fad9bfbc5b0-cenc.mpd"
       },
       "drm_key": "f3c776f8889a210984bc54d8d652afce:53ea8e3bd6cd16e748c558fb7d3db853"
+    },
+    {
+      "match_id": "B0HRSJKC17",
+      "title": "Dec 11 - UTR PTT Newport Beach",
+      "synopsis": "Dec 11 - UTR PTT Newport Beach",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.860e31c8-275e-4338-8ef7-656a5f8bb210/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HRSJKC17",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprMA9IBhprHEjIA2ZmYXN0bHkCeChmaWQ6MDFhMjY2N2MtNGU5Yy03NTJhLTljOTItNjZjYTllZGVmYTc2GQE4oQWhAngzL3Izc2QxcDA3eWgvb3V0L3YxL2QyYjhhYzgzNDU2YTRlZmU4NDJiOTVkMjAwZjI0MDU1WCDCyg2cxQDAITmDYLwQpXvmlQsO-R7f6_50UZGw52FobA/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/r3sd1p07yh/out/v1/d2b8ac83456a4efe842b95d200f24055/08d9eaee-c5ce-4630-8927-ba1d8b8ba6ca-cenc.mpd"
+      },
+      "drm_key": "8752cc728c02e8daa4e342cc36147242:4adeb63eff812a1020b96e606132de50"
     },
     {
       "match_id": "B0HT3SJVWZ",
