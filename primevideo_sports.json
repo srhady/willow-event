@@ -1,32 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "04:32 PM 11-12-2026",
+    "LastUpdate": "05:02 PM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 7,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HRQVQH7S",
-      "title": "South Africa vs. India",
-      "synopsis": "South Africa vs. India",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6da062d8-2a16-4de7-84f6-96f983ad7732/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HRQVQH7S",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
-      },
-      "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
-    },
     {
       "match_id": "B0HT8ZJQ29",
       "title": "ACC Women's U19 Asia Cup 2026 - 2nd Match - India Women U19 vs Indonesia Women U19",
@@ -43,6 +26,20 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/1nfbtm0ryk/out/v1/c071cdb2f73341268292fcd36f0ec9c6/cenc.mpd"
       },
       "drm_key": "35544d33f4281d660fc6e1ba7fec2dc1:e77e078120a78136c0ad34ceb5a3235d"
+    },
+    {
+      "match_id": "B0HRTJ99QH",
+      "title": "Day 4",
+      "synopsis": "Day 4",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.80776c64-84eb-41a8-85e9-b4748ee85612/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HRTJ99QH",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABDIBYLAAAAAAAAMPSN56Z25SZA2L.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprL57IBhprG9hIA2pjbG91ZGZyb250AngoZmlkOjAxYTI2NGM0LWRiYjctNzNlNS1iMzE5LTY2NTg1NzAwOGNmNBkBOKEFoQJ4IS9wbGF5YmFjay9tL201emFkdGpiM2UvbTV6YWR0amIzZVggG9v9_md051fssv4q0yTiIq2QNkhWmc6kWJ_fHRe0bcY/CMH/2386fc3229234e56b77d17303694bdd0/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-east-1_cmh_dash_h264/playback/m/m5zadtjb3e/m5zadtjb3e/cenc.mpd?aws.sessionId=fe705521-041d-4265-8789-066ff1134f6d"
+      },
+      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
     },
     {
       "match_id": "B0HLPZMRSV",
@@ -62,6 +59,23 @@
       "drm_key": "c3b159f13e02f418a94b826ab7c1777a:713b7e644cfc2cc25debf2d34363c0bb"
     },
     {
+      "match_id": "B0HRQVQH7S",
+      "title": "South Africa vs. India",
+      "synopsis": "South Africa vs. India",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6da062d8-2a16-4de7-84f6-96f983ad7732/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HRQVQH7S",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
+      },
+      "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+    },
+    {
       "match_id": "B0HN2TPV9V",
       "title": "India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women",
       "synopsis": "India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women",
@@ -79,20 +93,6 @@
       "drm_key": "5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d"
     },
     {
-      "match_id": "B0HS42NCBM",
-      "title": "LIVE: AfrAsia Bank Mauritius Open Day 2",
-      "synopsis": "LIVE: AfrAsia Bank Mauritius Open Day 2",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.570deea6-6511-43af-a553-5b804369cc14/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HS42NCBM",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprL3unBhprG7UnA2ZmYXN0bHkCeChmaWQ6MDFhMjY0M2ItYTA2OC03MzJhLWFkZWMtY2M0Yjg1OGZkMzA2GQE4oQWhAnghL3BsYXliYWNrL20vMG1tYjJuenhwdy8wbW1iMm56eHB3WCCZpBENSRjefYcXn8qqSgaKtfIeICOxUg-igBBrRdXVxg/PDX/41ea2fa175b342e0a90225b57cf04c28/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_4bee482e-d468-425d-9277-4c589ba6861c_us-west-2_pdx_dash_h264/playback/m/0mmb2nzxpw/0mmb2nzxpw/cenc.mpd?aws.sessionId=c0b4fa4e-fce9-4f21-bea7-23d5c0885b33"
-      },
-      "drm_key": "50167d69dfeaea1b55a22b335989fbb6:e761d3acb4ea6174eeb25065bfa6f4fc"
-    },
-    {
       "match_id": "B0HT5MRZGF",
       "title": "Polish Billiards Championships",
       "synopsis": "Polish Billiards Championships",
@@ -105,6 +105,20 @@
         "Original Server": "https://a166live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprL3SZBhprG64ZA2Zha2FtYWkCeChmaWQ6MDFhMjY0MjAtMTNkMi03MjlmLTk3YjEtZjViMTI4OTZjZDJlGQE4oQWhAnghL3BsYXliYWNrL20veWh3eHd5d3NpZC95aHd4d3l3c2lkWCB77ouYTAlkC9Q2OHa_kJMBJHbPbY9DtYnvS0KU3o1TxQ/CMH/e0367548f6e543da90650e91e95f0980/v1/dash/791992545818/imdb_ottera_amzn1_dv_live_csid_5eedb251-2714-45a7-baf4-ff836e7170e2_us-east-1_cmh_dash_h264_none_stereo/playback/m/yhwxwywsid/yhwxwywsid/cenc.mpd?aws.sessionId=80413d8e-8d71-46c8-9d7c-d28de84f4c00"
       },
       "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
+    },
+    {
+      "match_id": "B0HS42NCBM",
+      "title": "LIVE: AfrAsia Bank Mauritius Open Day 2",
+      "synopsis": "LIVE: AfrAsia Bank Mauritius Open Day 2",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.570deea6-6511-43af-a553-5b804369cc14/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HS42NCBM",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprL3unBhprG7UnA2ZmYXN0bHkCeChmaWQ6MDFhMjY0M2ItYTA2OC03MzJhLWFkZWMtY2M0Yjg1OGZkMzA2GQE4oQWhAnghL3BsYXliYWNrL20vMG1tYjJuenhwdy8wbW1iMm56eHB3WCCZpBENSRjefYcXn8qqSgaKtfIeICOxUg-igBBrRdXVxg/PDX/41ea2fa175b342e0a90225b57cf04c28/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_4bee482e-d468-425d-9277-4c589ba6861c_us-west-2_pdx_dash_h264/playback/m/0mmb2nzxpw/0mmb2nzxpw/cenc.mpd?aws.sessionId=c0b4fa4e-fce9-4f21-bea7-23d5c0885b33"
+      },
+      "drm_key": "50167d69dfeaea1b55a22b335989fbb6:e761d3acb4ea6174eeb25065bfa6f4fc"
     }
   ]
 }
