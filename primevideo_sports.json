@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "09:32 AM 11-12-2026",
+    "LastUpdate": "10:02 AM 11-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 4,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -26,51 +26,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hgubfaitth/out/v1/2b80cc5e1ae5441b93ac707c0f1e2e8b/cenc.mpd"
       },
       "drm_key": "c3b159f13e02f418a94b826ab7c1777a:713b7e644cfc2cc25debf2d34363c0bb"
-    },
-    {
-      "match_id": "B0HQPVZSVL",
-      "title": "CSU Pueblo at Western Colorado",
-      "synopsis": "CSU Pueblo at Western Colorado",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b9a823c4-44c4-43be-b130-6ff9d83f05d4/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQPVZSVL",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLydDBhprG2DDA2ZmYXN0bHkCeChmaWQ6MDFhMjYyZjEtZjlmYy03MTFiLWEwODktODcyMjVmMjg1NTU0GQE4oQWhAnghL3BsYXliYWNrL20vN3pzcXJsd2NpZS83enNxcmx3Y2llWCDts00oWc21g11OgqPtfDqSoxs0L4b786PnxHGv8VX70Q/PDX/9ce3558d3976442bb9a1cf6e9acbb273/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-west-2_pdx_dash_h264/playback/m/7zsqrlwcie/7zsqrlwcie/cenc.mpd?aws.sessionId=c739d958-17c2-457b-9f53-8b68199662c8"
-      },
-      "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
-    },
-    {
-      "match_id": "B0HV46XBQW",
-      "title": "CSU Pueblo at Western Colorado",
-      "synopsis": "CSU Pueblo at Western Colorado",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d05fae20-2d91-448b-921b-7429b0c199c9/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HV46XBQW",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABIMIKRAAAAAAAAMIXHSNT7D3SUQN.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLwsfBhprG0SfA2pjbG91ZGZyb250AngoZmlkOjAxYTI2Mjg0LTBkMDQtNzdiOC05YjYxLWE4NDE2ZmUzZWI5NhkBOKEFoQJ4IS9wbGF5YmFjay9tLzd6c3FybHdjaWUvN3pzcXJsd2NpZVggH2CZgXIZd74Z24T0VSFszV69IJHjYPjYKp27N1sQclk/PDX/9ce3558d3976442bb9a1cf6e9acbb273/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-west-2_pdx_dash_h264/playback/m/7zsqrlwcie/7zsqrlwcie/cenc.mpd?aws.sessionId=0e805894-d485-4c08-8ea4-cb06541f0d97"
-      },
-      "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
-    },
-    {
-      "match_id": "B0HRYXTYZV",
-      "title": "Cameron vs Lubbock Christian - Men's Basketball",
-      "synopsis": "Cameron vs Lubbock Christian - Men's Basketball",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c25c7bee-5ce9-4298-981f-62bba4856782/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HRYXTYZV",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd"
-      },
-      "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
     },
     {
       "match_id": "B0HNPK82QS",
@@ -102,6 +57,20 @@
         "Original Server": "https://ABKZUBEAAAAAAAAMPMPGT4UOVO2SA.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprLr3KBhprGvdKA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTU1LWY5MjgtNzA5MS04YTcwLThjZjgwYWNhN2IzMxkBOKEFoQJ4My9zczg2dHptaHgyL291dC92MS85NTUxNWNiMjJlZDE0YmRiYjJiYWNhYTQ5YzY0NTUyMFggyE75x3bHvChmp4mmp4vZosXWnkBj911eGp9QcPQdCUM/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/ss86tzmhx2/out/v1/95515cb22ed14bdbb2bacaa49c645520/78091be4-e7cf-4123-a94d-877810e77ab7-cenc.mpd"
       },
       "drm_key": "3836e630710705a6ef856756055f6af8:40849d288cd65336e4d8ef71d331867e"
+    },
+    {
+      "match_id": "B0HQPVZSVL",
+      "title": "CSU Pueblo at Western Colorado",
+      "synopsis": "CSU Pueblo at Western Colorado",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b9a823c4-44c4-43be-b130-6ff9d83f05d4/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQPVZSVL",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLydDBhprG2DDA2ZmYXN0bHkCeChmaWQ6MDFhMjYyZjEtZjlmYy03MTFiLWEwODktODcyMjVmMjg1NTU0GQE4oQWhAnghL3BsYXliYWNrL20vN3pzcXJsd2NpZS83enNxcmx3Y2llWCDts00oWc21g11OgqPtfDqSoxs0L4b786PnxHGv8VX70Q/PDX/9ce3558d3976442bb9a1cf6e9acbb273/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-west-2_pdx_dash_h264/playback/m/7zsqrlwcie/7zsqrlwcie/cenc.mpd?aws.sessionId=c739d958-17c2-457b-9f53-8b68199662c8"
+      },
+      "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
     }
   ]
 }
