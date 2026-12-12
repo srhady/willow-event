@@ -1,15 +1,46 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "04:32 AM 13-12-2026",
+    "LastUpdate": "05:02 AM 13-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 10,
+    "LiveCount": 12,
     "UpcomingCount": 0
   },
   "Matches": [
+    {
+      "match_id": "B0HSC3BX3B",
+      "title": "Utica Comets vs. Hartford Wolf Pack",
+      "synopsis": "Utica Comets vs. Hartford Wolf Pack",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6a51a67c-f297-4eda-b996-4e17920d0a10/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSC3BX3B",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprMZkIBhprHdKIA2ZmYXN0bHkCeChmaWQ6MDFhMjZjN2UtNjZlNC03MDg1LTgzOWEtZGJjMTg4MDM4ZjQ2GQE4oQWhAnghL3BsYXliYWNrL20vdmdjMWhpOXpvMC92Z2MxaGk5em8wWCBEYgVQGIp9amO7s8pxXFqo05L3rSp8z_pX6Kv-u9KPgQ/CMH/f0e11f989be048448185d55c8623a5ff/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-east-1_cmh_dash_h264/playback/m/vgc1hi9zo0/vgc1hi9zo0/cenc.mpd?aws.sessionId=9dbadccc-ee1b-4988-a94c-ba039484ffad"
+      },
+      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
+    },
+    {
+      "match_id": "B0HVFPS725",
+      "title": "NCAA Wrestling: National Duals Invitational presented by Paycom",
+      "synopsis": "NCAA Wrestling: National Duals Invitational presented by Paycom",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.865fd74c-b136-4880-ab3e-cf52f0de9a11/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HVFPS725",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd"
+      },
+      "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
+    },
     {
       "match_id": "B0HTPRDFGG",
       "title": "MLS Countdown",
@@ -25,18 +56,18 @@
       "drm_key": "ca5f13944e33b581df03cf8f8d95e0a5:6fdc832d0611e0e992cdd2004562b869"
     },
     {
-      "match_id": "B0HNXTPBPM",
-      "title": "MLS La Previa⁩",
-      "synopsis": "MLS La Previa⁩",
+      "match_id": "B0HSY17QGS",
+      "title": "WPT Prime Championship Final Table",
+      "synopsis": "WPT Prime Championship Final Table",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.7d65f378-604d-42e3-8024-2a219f79ad7e/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/appletvus/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1607,885,234,117_kv6e4ed7a60d36179896a92487d4bec652_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HNXTPBPM",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.5e04c92f-2438-448d-9efa-7feafd79b1f7/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSY17QGS",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://ABGRUUMAAAAAAAAMLMMZ5DJPGSV7L.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprMZH_BhprHct_A2pjbG91ZGZyb250AngoZmlkOjAxYTI2YzYyLWU4OWMtNzJlMi1hZTdmLWIzNWMxZjQ1MTRiZRkBOKEFoQJ4My93aXdraTZ2c3FrL291dC92MS81ZjAzMGJiNjI5ODM0YzM2OTAwYzNlYTlmNzc4ZjQwNVggar9o7RWQVJMPMiMy2Gs38EsxhPhwlTQM49dIRUVWAek/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/wiwki6vsqk/out/v1/5f030bb629834c36900c3ea9f778f405/e34a238b-44af-48d3-8c6b-70c5c2d25033-cenc.mpd"
+        "Original Server": "https://ABAGKOSAAAAAAAAMD5GMFWSNCX437.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprMZkLBhprHdKLA2pjbG91ZGZyb250AngoZmlkOjAxYTI2YzdlLTZmN2UtNzQzOS1hNTlkLWI0YTYxMmY2ZDE5NhkBOKEFoQJ4My9zc3l6aHFudm1zL291dC92MS9jNjZmMjM0NzE1NDE0MzQ0YTA1MmNmMjlmMzkwMTZjZFggsHWh5TuONSnaWABd50Ou8JCWsiuBmSI2pN8LHX3cX-k/CMH/f6038b88aa69447da4a3e793b671fb13/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-east-1_cmh_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/ssyzhqnvms/out/v1/c66f234715414344a052cf29f39016cd/969f0b2c-5dde-45fb-bee5-eef7358fe876-cenc.mpd?aws.sessionId=710d3ddf-a832-4204-86ec-8b2be245f97a"
       },
-      "drm_key": "a3b7a6833ed2d7a296934601ee9eb342:ce0385e6d533fc5ca6c0e59a7d3aff67"
+      "drm_key": "72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0"
     },
     {
       "match_id": "B0HV3MGF3N",
@@ -67,32 +98,18 @@
       "drm_key": "9e8c0305d766c3b85c31755d8683b5b7:eb4cd98d784d22ee6c88f9cf31c4303e"
     },
     {
-      "match_id": "B0HPNKD7YV",
-      "title": "FC Nantes vs. OL Lyonnes",
-      "synopsis": "FC Nantes vs. OL Lyonnes",
+      "match_id": "B0HNXTPBPM",
+      "title": "MLS La Previa⁩",
+      "synopsis": "MLS La Previa⁩",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3c8c1ac1-52bb-4de0-8017-965271462bb1/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HPNKD7YV",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.7d65f378-604d-42e3-8024-2a219f79ad7e/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/appletvus/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1607,885,234,117_kv6e4ed7a60d36179896a92487d4bec652_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HNXTPBPM",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://a79live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprMW7VBhprHahVA2Zha2FtYWkCeChmaWQ6MDFhMjZiZDktOGZhOC03MTQ0LWIzZTgtMjAyYjJhNDY5ZDZlGQE4oQWhAnghL3BsYXliYWNrL20veXFyNTB2cGJlYy95cXI1MHZwYmVjWCD3tgBKfKj5pwwRP8-B5NrajxUGCfMc94luGMUoscGtoQ/IAD/3412c29ab2ea4414adedab7c63bf9355/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6287c3b9-6b49-4395-94e9-616ba4fdca9c_us-east-1_iad_dash_h264/playback/m/yqr50vpbec/yqr50vpbec/cenc.mpd?aws.sessionId=1374ca04-4191-4e01-957d-1a4763160054"
+        "Original Server": "https://ABGRUUMAAAAAAAAMLMMZ5DJPGSV7L.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprMZH_BhprHct_A2pjbG91ZGZyb250AngoZmlkOjAxYTI2YzYyLWU4OWMtNzJlMi1hZTdmLWIzNWMxZjQ1MTRiZRkBOKEFoQJ4My93aXdraTZ2c3FrL291dC92MS81ZjAzMGJiNjI5ODM0YzM2OTAwYzNlYTlmNzc4ZjQwNVggar9o7RWQVJMPMiMy2Gs38EsxhPhwlTQM49dIRUVWAek/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/wiwki6vsqk/out/v1/5f030bb629834c36900c3ea9f778f405/e34a238b-44af-48d3-8c6b-70c5c2d25033-cenc.mpd"
       },
-      "drm_key": "9e8c0305d766c3b85c31755d8683b5b7:eb4cd98d784d22ee6c88f9cf31c4303e"
-    },
-    {
-      "match_id": "B0HSW6NZ34",
-      "title": "World Tour FINAL 26: Rio de Janeiro - D1, S2",
-      "synopsis": "World Tour FINAL 26: Rio de Janeiro - D1, S2",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.89cb1336-a659-49b8-b335-3038e66978db/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HSW6NZ34",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://a125live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprMVK5BhprHYw5A2Zha2FtYWkCeChmaWQ6MDFhMjZiNmItYzAxNi03MjQ2LWFhY2YtNWEyMTE3MDMwODY5GQE4oQWhAnghL3BsYXliYWNrL20vbTV6YWR0amIzZS9tNXphZHRqYjNlWCCHkREw8ZoyWL35nIwbgqZiokqXzJ0UdjB6DlWsAAR-uw/CMH/2386fc3229234e56b77d17303694bdd0/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-east-1_cmh_dash_h264/playback/m/m5zadtjb3e/m5zadtjb3e/cenc.mpd?aws.sessionId=3420c0e3-6eb3-40cd-afdc-a7efb6a0a825"
-      },
-      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
+      "drm_key": "a3b7a6833ed2d7a296934601ee9eb342:ce0385e6d533fc5ca6c0e59a7d3aff67"
     },
     {
       "match_id": "B0HQ5H26X3",
@@ -121,6 +138,20 @@
         "Original Server": "https://a138live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprMUuwBhprHYUwA2Zha2FtYWkCeChmaWQ6MDFhMjZiNTAtNDRjYy03NmFkLTg3NmItOWM3NzNiNDcyNzliGQE4oQWhAngzL3dieGk5dGFqMXMvb3V0L3YxLzJhMDhjZDA3YzgwNDQzZDI4NzFlZWZiMmY3ZWM3N2JkWCBlxkHFCFp2n7DFam2udX7DkTBC5765MWQuQaE0l8X42Q/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/wbxi9taj1s/out/v1/2a08cd07c80443d2871eefb2f7ec77bd/69fb5ed8-66c3-4bbf-bbe9-8a33f8b3fb65-cenc.mpd"
       },
       "drm_key": "a829fe1c1ad31a52975f2303accd02ed:24bedbca408459e76889c3914afac4d9"
+    },
+    {
+      "match_id": "B0HSW6NZ34",
+      "title": "World Tour FINAL 26: Rio de Janeiro - D1, S2",
+      "synopsis": "World Tour FINAL 26: Rio de Janeiro - D1, S2",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.89cb1336-a659-49b8-b335-3038e66978db/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSW6NZ34",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a125live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprMVK5BhprHYw5A2Zha2FtYWkCeChmaWQ6MDFhMjZiNmItYzAxNi03MjQ2LWFhY2YtNWEyMTE3MDMwODY5GQE4oQWhAnghL3BsYXliYWNrL20vbTV6YWR0amIzZS9tNXphZHRqYjNlWCCHkREw8ZoyWL35nIwbgqZiokqXzJ0UdjB6DlWsAAR-uw/CMH/2386fc3229234e56b77d17303694bdd0/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-east-1_cmh_dash_h264/playback/m/m5zadtjb3e/m5zadtjb3e/cenc.mpd?aws.sessionId=3420c0e3-6eb3-40cd-afdc-a7efb6a0a825"
+      },
+      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
     },
     {
       "match_id": "B0HVFNYCWD",
