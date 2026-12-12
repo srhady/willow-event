@@ -1,15 +1,77 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "10:32 PM 12-12-2026",
+    "LastUpdate": "11:02 PM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 13,
     "UpcomingCount": 0
   },
   "Matches": [
+    {
+      "match_id": "B0HSQRMWF8",
+      "title": "Sirens vs. Clutch",
+      "synopsis": "Sirens vs. Clutch",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a49ce7e4-25d0-4ca7-ac22-68c514d8b9a5/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSQRMWF8",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qoimhrlgrb/out/v1/182bce1f6b9b46b4aa3c1575aef5ff7a/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/qoimhrlgrb/out/v1/182bce1f6b9b46b4aa3c1575aef5ff7a/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/qoimhrlgrb/out/v1/182bce1f6b9b46b4aa3c1575aef5ff7a/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/qoimhrlgrb/out/v1/182bce1f6b9b46b4aa3c1575aef5ff7a/cenc.mpd"
+      },
+      "drm_key": "96b08d24b0fa4b65fee721844ee216e0:f22e996f6bd18b571e3f9d25167a0526"
+    },
+    {
+      "match_id": "B0HT44HMBC",
+      "title": "GLORY Collision 10: Kromah vs. Plazibat",
+      "synopsis": "GLORY Collision 10: Kromah vs. Plazibat",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.373b7877-b969-417d-b0b8-4c549115a8f2/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HT44HMBC",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABAGKU5AAAAAAAAMCA4RE4LN4OFPU.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMUSyBhprHX4yA2pjbG91ZGZyb250AngoZmlkOjAxYTI2YjM0LWY3MGUtNzRkOC04NDFlLWYzOGUzYmZkYmQxMhkBOKEFoQJ4IS9wbGF5YmFjay9tL2hjOG4xYnJ0ZmkvaGM4bjFicnRmaVggKOrm4vNZtv5_TcZG7iFD1rSP-vhG9O-z1SYG3S1wVws/CMH/6a5df9e85666470b80d8bb299c94a15e/v1/dash/791992545818/imdb_wurl_amzn1_dv_live_csid_084ed9eb-a065-4d9e-91df-612f63ca6094_us-east-1_cmh_dash_h264/playback/m/hc8n1brtfi/hc8n1brtfi/cenc.mpd?aws.sessionId=86c97985-d5f5-44f6-92a0-6269899835a5"
+      },
+      "drm_key": "f5342b0d8b4e84f3b05c3981f80e0a16:3ea6d0969dbef49cf9f9c42c2a928995"
+    },
+    {
+      "match_id": "B0HV7V4YZT",
+      "title": "GLORY COLLISION 10: Super Fight Series",
+      "synopsis": "GLORY COLLISION 10: Super Fight Series",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.631dee27-25bd-492b-a33a-4a9f73024b3d/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HV7V4YZT",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABAGKU5AAAAAAAAMLPWX427AGBO5U.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMUS0BhprHX40A2pjbG91ZGZyb250AngoZmlkOjAxYTI2YjM0LWZkMTgtNzIzYi1iZGU1LTk2MjZmYjU0ZGYwZRkBOKEFoQJ4IS9wbGF5YmFjay9tL3N3cnYyZmJiZjIvc3dydjJmYmJmMlggTkyjcivZ_ZH_BMDLgpvJkF9CDQgDwBT1oD3Lxm2acy4/CMH/642e7f5e6b864e1c8dcf54a91f31c49e/v1/dash/791992545818/imdb_wurl_amzn1_dv_live_csid_b6a0ceb4-be70-402a-8750-cea7ba2f708d_us-east-1_cmh_dash_h264/playback/m/swrv2fbbf2/swrv2fbbf2/cenc.mpd?aws.sessionId=e4db08c9-df64-4188-9745-6a7fe13c38f9"
+      },
+      "drm_key": "fce7f551504dfaecba9a455fb6709da2:ea8182f037cf60eb1845950fa6b094b8"
+    },
+    {
+      "match_id": "B0HV8CK9LR",
+      "title": "Brooks XC Championship",
+      "synopsis": "Brooks XC Championship",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.50078eb6-53bc-4ca0-b248-4947159eadad/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HV8CK9LR",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd"
+      },
+      "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
+    },
     {
       "match_id": "B0HRL1YW4J",
       "title": "Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh",
@@ -26,6 +88,23 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/r85fdkkbkh/out/v1/7292668717dd48b3ac6b5520d0cb5600/cenc.mpd"
       },
       "drm_key": "b13fa2de09feece6c415c454d5b44f89:efebca9091f605782b453527208599b2"
+    },
+    {
+      "match_id": "B0HR7FHM2S",
+      "title": "Lecce vs. Sassuolo",
+      "synopsis": "Lecce vs. Sassuolo",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.49755e85-5578-4a71-b7e7-4227d77c9c39/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HR7FHM2S",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
+      },
+      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
     },
     {
       "match_id": "B0HTY69DS9",
@@ -62,6 +141,20 @@
       "drm_key": "02d20c0add3f8dc8abdd08377a79396b:e363556baa45d1c898613bf498cee805"
     },
     {
+      "match_id": "B0HS8HMDZ1",
+      "title": "Bowling",
+      "synopsis": "Bowling",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.dda7cd4d-f36f-4443-ba4f-f823098e03c5/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HS8HMDZ1",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABAGKU5AAAAAAAAMGH3LKXKA7I6KV.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprMUS6BhprHX46A2pjbG91ZGZyb250AngoZmlkOjAxYTI2YjM1LTE1OTktNzEzZS1hY2I0LTIxMzAxNzFjZDNkNRkBOKEFoQJ4My96dW91d2FnbW00L291dC92MS9lODVhODI2MjYyMGM0OGEwYjdjNGIxODVhNTNjMjhlNVggZP_sCao_91z2f1EOlYskUaPbc0ZGr7VEaJ16X5A_U6g/CMH/c637e40a93cd4368ae24c85f12da7687/v1/dash/159325541587/imdb_ottera_amzn1_dv_live_csid_610ccc26-479b-4d79-8c18-5ac0e6ceff38_us-east-1_cmh_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/zuouwagmm4/out/v1/e85a8262620c48a0b7c4b185a53c28e5/ad2da83c-787f-4fe4-b72e-ab3708d14f6a-cenc.mpd?aws.sessionId=ace7d097-4410-4f57-adc6-177e3a0037e2"
+      },
+      "drm_key": "08c7d255bdb53b54f38735c2529492f9:7eafb46d7206f2cb19ef0751e3466a5a"
+    },
+    {
       "match_id": "B0HN2TPV9V",
       "title": "India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women",
       "synopsis": "India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women",
@@ -91,6 +184,20 @@
         "Original Server": "https://ABCQUIHAAAAAAAAMD3K7LXYBFH5J5.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMPBFBhprHSnFA2pjbG91ZGZyb250AngoZmlkOjAxYTI2OWViLTJkNGYtNzIzNy1iMGQ5LWMwMzA1YTIyMWI5MhkBOKEFoQJ4IS9wbGF5YmFjay9tL2cyZ25zbmdsZHQvZzJnbnNuZ2xkdFgg0XNhBKlF8A21ZCZ9JutFMkynz9ygOnSxnoYiL4tMrMM/PDX/0c07b114e7b6441fb6e895ef9e6f351f/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-west-2_pdx_dash_h264/playback/m/g2gnsngldt/g2gnsngldt/cenc.mpd?aws.sessionId=86d58960-680b-4a38-bfbf-85935970ef08"
       },
       "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
+    },
+    {
+      "match_id": "B0HVPYJWHD",
+      "title": "LIVE: GLORY: Collision 10 SuperFight Series",
+      "synopsis": "LIVE: GLORY: Collision 10 SuperFight Series",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d8c594d2-df59-4fc0-a20c-a784322e49af/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HVPYJWHD",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABAGKU5AAAAAAAAMBVIF4XHN4FZKZ.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMUS7BhprHX47A2pjbG91ZGZyb250AngoZmlkOjAxYTI2YjM1LTE5M2EtNzBmMS1hMjFhLTcwMzhmZWQ5NjdjYxkBOKEFoQJ4IS9wbGF5YmFjay9tL3l2a3BwMmh4YmYveXZrcHAyaHhiZlgg1OjasymR0EiSP1TWkJ6hbRI2DgU6jUm79bwCYZDdEiw/PDX/052f95059b624862a7804862351a5f05/v1/dash/791992545818/imdb_frequency_amzn1_dv_live_csid_7a489583-fef4-4144-9066-b9f4f8df0826_us-west-2_pdx_dash_h264_none_stereo/playback/m/yvkpp2hxbf/yvkpp2hxbf/cenc.mpd?aws.sessionId=1d5cbbbb-0637-4572-b0c9-ee30da068627"
+      },
+      "drm_key": "ca9432784558e1cc549020f1af6c970b:3979da266d8511e9873698e30c997d63"
     },
     {
       "match_id": "B0HTVJ8H6B",
