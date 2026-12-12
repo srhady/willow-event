@@ -1,15 +1,46 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "11:02 PM 12-12-2026",
+    "LastUpdate": "11:32 PM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 13,
+    "LiveCount": 12,
     "UpcomingCount": 0
   },
   "Matches": [
+    {
+      "match_id": "B0HR7FHM2S",
+      "title": "Lecce vs. Sassuolo",
+      "synopsis": "Lecce vs. Sassuolo",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.49755e85-5578-4a71-b7e7-4227d77c9c39/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HR7FHM2S",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
+      },
+      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+    },
+    {
+      "match_id": "B0HV7V4YZT",
+      "title": "GLORY COLLISION 10: Super Fight Series",
+      "synopsis": "GLORY COLLISION 10: Super Fight Series",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.631dee27-25bd-492b-a33a-4a9f73024b3d/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HV7V4YZT",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABAGKU5AAAAAAAAMLPWX427AGBO5U.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMUS0BhprHX40A2pjbG91ZGZyb250AngoZmlkOjAxYTI2YjM0LWZkMTgtNzIzYi1iZGU1LTk2MjZmYjU0ZGYwZRkBOKEFoQJ4IS9wbGF5YmFjay9tL3N3cnYyZmJiZjIvc3dydjJmYmJmMlggTkyjcivZ_ZH_BMDLgpvJkF9CDQgDwBT1oD3Lxm2acy4/CMH/642e7f5e6b864e1c8dcf54a91f31c49e/v1/dash/791992545818/imdb_wurl_amzn1_dv_live_csid_b6a0ceb4-be70-402a-8750-cea7ba2f708d_us-east-1_cmh_dash_h264/playback/m/swrv2fbbf2/swrv2fbbf2/cenc.mpd?aws.sessionId=e4db08c9-df64-4188-9745-6a7fe13c38f9"
+      },
+      "drm_key": "fce7f551504dfaecba9a455fb6709da2:ea8182f037cf60eb1845950fa6b094b8"
+    },
     {
       "match_id": "B0HSQRMWF8",
       "title": "Sirens vs. Clutch",
@@ -40,20 +71,6 @@
         "Original Server": "https://ABAGKU5AAAAAAAAMCA4RE4LN4OFPU.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMUSyBhprHX4yA2pjbG91ZGZyb250AngoZmlkOjAxYTI2YjM0LWY3MGUtNzRkOC04NDFlLWYzOGUzYmZkYmQxMhkBOKEFoQJ4IS9wbGF5YmFjay9tL2hjOG4xYnJ0ZmkvaGM4bjFicnRmaVggKOrm4vNZtv5_TcZG7iFD1rSP-vhG9O-z1SYG3S1wVws/CMH/6a5df9e85666470b80d8bb299c94a15e/v1/dash/791992545818/imdb_wurl_amzn1_dv_live_csid_084ed9eb-a065-4d9e-91df-612f63ca6094_us-east-1_cmh_dash_h264/playback/m/hc8n1brtfi/hc8n1brtfi/cenc.mpd?aws.sessionId=86c97985-d5f5-44f6-92a0-6269899835a5"
       },
       "drm_key": "f5342b0d8b4e84f3b05c3981f80e0a16:3ea6d0969dbef49cf9f9c42c2a928995"
-    },
-    {
-      "match_id": "B0HV7V4YZT",
-      "title": "GLORY COLLISION 10: Super Fight Series",
-      "synopsis": "GLORY COLLISION 10: Super Fight Series",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.631dee27-25bd-492b-a33a-4a9f73024b3d/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HV7V4YZT",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABAGKU5AAAAAAAAMLPWX427AGBO5U.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMUS0BhprHX40A2pjbG91ZGZyb250AngoZmlkOjAxYTI2YjM0LWZkMTgtNzIzYi1iZGU1LTk2MjZmYjU0ZGYwZRkBOKEFoQJ4IS9wbGF5YmFjay9tL3N3cnYyZmJiZjIvc3dydjJmYmJmMlggTkyjcivZ_ZH_BMDLgpvJkF9CDQgDwBT1oD3Lxm2acy4/CMH/642e7f5e6b864e1c8dcf54a91f31c49e/v1/dash/791992545818/imdb_wurl_amzn1_dv_live_csid_b6a0ceb4-be70-402a-8750-cea7ba2f708d_us-east-1_cmh_dash_h264/playback/m/swrv2fbbf2/swrv2fbbf2/cenc.mpd?aws.sessionId=e4db08c9-df64-4188-9745-6a7fe13c38f9"
-      },
-      "drm_key": "fce7f551504dfaecba9a455fb6709da2:ea8182f037cf60eb1845950fa6b094b8"
     },
     {
       "match_id": "B0HV8CK9LR",
@@ -90,40 +107,6 @@
       "drm_key": "b13fa2de09feece6c415c454d5b44f89:efebca9091f605782b453527208599b2"
     },
     {
-      "match_id": "B0HR7FHM2S",
-      "title": "Lecce vs. Sassuolo",
-      "synopsis": "Lecce vs. Sassuolo",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.49755e85-5578-4a71-b7e7-4227d77c9c39/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HR7FHM2S",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
-      },
-      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-    },
-    {
-      "match_id": "B0HTY69DS9",
-      "title": "Wolverhampton Wanderers vs. Millwall",
-      "synopsis": "Wolverhampton Wanderers vs. Millwall",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.4bff2b7f-f637-47f0-adf0-86e44909505d/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTY69DS9",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd"
-      },
-      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
-    },
-    {
       "match_id": "B0HQV2TGPS",
       "title": "International League T20 2026 - 27th Match - Abu Dhabi Knight Riders vs Desert Vipers",
       "synopsis": "International League T20 2026 - 27th Match - Abu Dhabi Knight Riders vs Desert Vipers",
@@ -139,6 +122,20 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ednjgeihx4/out/v1/0d8b57fc7359403694bb1c2d547c8e33/cenc.mpd"
       },
       "drm_key": "02d20c0add3f8dc8abdd08377a79396b:e363556baa45d1c898613bf498cee805"
+    },
+    {
+      "match_id": "B0HTS77L5H",
+      "title": "Dec 12 - UTR PTT Fort Worth",
+      "synopsis": "Dec 12 - UTR PTT Fort Worth",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2266e604-e180-4e24-ad4d-963f2fb3ae2a/10/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTS77L5H",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a138live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprMUuwBhprHYUwA2Zha2FtYWkCeChmaWQ6MDFhMjZiNTAtNDRjYy03NmFkLTg3NmItOWM3NzNiNDcyNzliGQE4oQWhAngzL3dieGk5dGFqMXMvb3V0L3YxLzJhMDhjZDA3YzgwNDQzZDI4NzFlZWZiMmY3ZWM3N2JkWCBlxkHFCFp2n7DFam2udX7DkTBC5765MWQuQaE0l8X42Q/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/wbxi9taj1s/out/v1/2a08cd07c80443d2871eefb2f7ec77bd/69fb5ed8-66c3-4bbf-bbe9-8a33f8b3fb65-cenc.mpd"
+      },
+      "drm_key": "a829fe1c1ad31a52975f2303accd02ed:24bedbca408459e76889c3914afac4d9"
     },
     {
       "match_id": "B0HS8HMDZ1",
@@ -170,20 +167,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tbubu2dfuy/out/v1/3115d2605f274450b57829b180049de3/cenc.mpd"
       },
       "drm_key": "7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d"
-    },
-    {
-      "match_id": "B0HT6BMCDG",
-      "title": "Day 5",
-      "synopsis": "Day 5",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.821666ea-c0e5-4e45-a2be-aaf82c00b4a4/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HT6BMCDG",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABCQUIHAAAAAAAAMD3K7LXYBFH5J5.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMPBFBhprHSnFA2pjbG91ZGZyb250AngoZmlkOjAxYTI2OWViLTJkNGYtNzIzNy1iMGQ5LWMwMzA1YTIyMWI5MhkBOKEFoQJ4IS9wbGF5YmFjay9tL2cyZ25zbmdsZHQvZzJnbnNuZ2xkdFgg0XNhBKlF8A21ZCZ9JutFMkynz9ygOnSxnoYiL4tMrMM/PDX/0c07b114e7b6441fb6e895ef9e6f351f/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-west-2_pdx_dash_h264/playback/m/g2gnsngldt/g2gnsngldt/cenc.mpd?aws.sessionId=86d58960-680b-4a38-bfbf-85935970ef08"
-      },
-      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
     },
     {
       "match_id": "B0HVPYJWHD",
