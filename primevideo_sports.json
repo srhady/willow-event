@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "06:32 AM 12-12-2026",
+    "LastUpdate": "07:02 AM 12-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 9,
+    "LiveCount": 10,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -25,20 +25,6 @@
       "drm_key": "f5342b0d8b4e84f3b05c3981f80e0a16:3ea6d0969dbef49cf9f9c42c2a928995"
     },
     {
-      "match_id": "B0HT8FZG7Q",
-      "title": "OHL Hockey: Saginaw Spirit vs Guelph Storm",
-      "synopsis": "OHL Hockey: Saginaw Spirit vs Guelph Storm",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6ce16c40-80ad-4364-a357-339090a918e4/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HT8FZG7Q",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://a14live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprMFWXBhprHI8XA2Zha2FtYWkCeChmaWQ6MDFhMjY3OGUtZjU1OS03NzAxLWFiZTktNDhlNTAwOTE1ZmI3GQE4oQWhAnghL3BsYXliYWNrL20vdmdjMWhpOXpvMC92Z2MxaGk5em8wWCB3H2ehuuQJWzSHKJj7i2v7TCoOfk2ycwcBIki-s8hNDw/IAD/3f971a96aefd45b99e818dc57078ce4b/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-east-1_iad_dash_h264/playback/m/vgc1hi9zo0/vgc1hi9zo0/cenc.mpd?aws.sessionId=54263b97-6979-460a-8cd4-a405fcebe52a"
-      },
-      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
-    },
-    {
       "match_id": "B0HTDSX89J",
       "title": "Army vs Hofstra - Men's Wrestling",
       "synopsis": "Army vs Hofstra - Men's Wrestling",
@@ -54,6 +40,37 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd"
       },
       "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
+    },
+    {
+      "match_id": "B0HT2678J6",
+      "title": "Match 2: Atlanta - The Greatest Show",
+      "synopsis": "Match 2: Atlanta - The Greatest Show",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f3be084f-231c-4b6c-9d5f-7fdea4a56c07/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HT2678J6",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd"
+      },
+      "drm_key": "ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503"
+    },
+    {
+      "match_id": "B0HT8FZG7Q",
+      "title": "OHL Hockey: Saginaw Spirit vs Guelph Storm",
+      "synopsis": "OHL Hockey: Saginaw Spirit vs Guelph Storm",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6ce16c40-80ad-4364-a357-339090a918e4/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HT8FZG7Q",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a14live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprMFWXBhprHI8XA2Zha2FtYWkCeChmaWQ6MDFhMjY3OGUtZjU1OS03NzAxLWFiZTktNDhlNTAwOTE1ZmI3GQE4oQWhAnghL3BsYXliYWNrL20vdmdjMWhpOXpvMC92Z2MxaGk5em8wWCB3H2ehuuQJWzSHKJj7i2v7TCoOfk2ycwcBIki-s8hNDw/IAD/3f971a96aefd45b99e818dc57078ce4b/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-east-1_iad_dash_h264/playback/m/vgc1hi9zo0/vgc1hi9zo0/cenc.mpd?aws.sessionId=54263b97-6979-460a-8cd4-a405fcebe52a"
+      },
+      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
     },
     {
       "match_id": "B0HV4TVDFZ",
@@ -87,18 +104,18 @@
       "drm_key": "08c7d255bdb53b54f38735c2529492f9:7eafb46d7206f2cb19ef0751e3466a5a"
     },
     {
-      "match_id": "B0HT3SJVWZ",
-      "title": "Dec 11 - UTR PTT Columbus",
-      "synopsis": "Dec 11 - UTR PTT Columbus",
+      "match_id": "B0HQB9JXFS",
+      "title": "LIVE: BKFC Hollywood Prelims",
+      "synopsis": "LIVE: BKFC Hollywood Prelims",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.0606a529-aff0-4a19-9fa3-7d76dfa75d97/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HT3SJVWZ",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.7402b636-ff11-4f5b-a730-875cdbdf8201/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQB9JXFS",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprL9cFBhprHBCFA2ZmYXN0bHkCeChmaWQ6MDFhMjY1YTAtOGFhYy03MmJmLTlmNTItYWQ2YjI0OGQ4YjdiGQE4oQWhAngzL2picGFhZGQ1cnYvb3V0L3YxL2RhY2I2YjAyMjEyMTQ1ZjdhYzE2MzliOWI0ZWVkZTgwWCC1LlnJHdpY_MtHv--t_o9mVM56bs31Z3N8KHx8doymOg/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/jbpaadd5rv/out/v1/dacb6b02212145f7ac1639b9b4eede80/2653c7e3-4632-4cfe-836f-a37480dca0a2-cenc.mpd"
+        "Original Server": "https://ABDJJKVAAAAAAAAMBD3DYPESRFQM5.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMFycBhprHJYcA2pjbG91ZGZyb250AngoZmlkOjAxYTI2N2FhLTVlMjItNzAzMS1iYWM2LTE3YjdjN2MzYTg2ZBkBOKEFoQJ4IS9wbGF5YmFjay9tLzR0bjJzcnJndHovNHRuMnNycmd0elgg6yWkD4p6bPQW6MqymFttebCoyg8oH7ZSrZSlQdSf3CQ/CMH/be0bf47b93d64bd797aba059b372f2bb/v1/dash/791992545818/imdb_frequency_amzn1_dv_live_csid_7a489583-fef4-4144-9066-b9f4f8df0826_us-east-1_cmh_dash_h264_none_stereo/playback/m/4tn2srrgtz/4tn2srrgtz/cenc.mpd?aws.sessionId=030b1a89-9170-40e3-a553-dca47a923fa5"
       },
-      "drm_key": "602345a4ea280bb5446083056f2e6170:2744f419b0a804c5844ec49ac31904b0"
+      "drm_key": "ca9432784558e1cc549020f1af6c970b:3979da266d8511e9873698e30c997d63"
     },
     {
       "match_id": "B0HSL3MSBW",
@@ -129,18 +146,18 @@
       "drm_key": "8752cc728c02e8daa4e342cc36147242:4adeb63eff812a1020b96e606132de50"
     },
     {
-      "match_id": "B0HQB9JXFS",
-      "title": "LIVE: BKFC Hollywood Prelims",
-      "synopsis": "LIVE: BKFC Hollywood Prelims",
+      "match_id": "B0HT3SJVWZ",
+      "title": "Dec 11 - UTR PTT Columbus",
+      "synopsis": "Dec 11 - UTR PTT Columbus",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.7402b636-ff11-4f5b-a730-875cdbdf8201/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQB9JXFS",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.0606a529-aff0-4a19-9fa3-7d76dfa75d97/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HT3SJVWZ",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://ABDJJKVAAAAAAAAMBD3DYPESRFQM5.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprMFycBhprHJYcA2pjbG91ZGZyb250AngoZmlkOjAxYTI2N2FhLTVlMjItNzAzMS1iYWM2LTE3YjdjN2MzYTg2ZBkBOKEFoQJ4IS9wbGF5YmFjay9tLzR0bjJzcnJndHovNHRuMnNycmd0elgg6yWkD4p6bPQW6MqymFttebCoyg8oH7ZSrZSlQdSf3CQ/CMH/be0bf47b93d64bd797aba059b372f2bb/v1/dash/791992545818/imdb_frequency_amzn1_dv_live_csid_7a489583-fef4-4144-9066-b9f4f8df0826_us-east-1_cmh_dash_h264_none_stereo/playback/m/4tn2srrgtz/4tn2srrgtz/cenc.mpd?aws.sessionId=030b1a89-9170-40e3-a553-dca47a923fa5"
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprL9cFBhprHBCFA2ZmYXN0bHkCeChmaWQ6MDFhMjY1YTAtOGFhYy03MmJmLTlmNTItYWQ2YjI0OGQ4YjdiGQE4oQWhAngzL2picGFhZGQ1cnYvb3V0L3YxL2RhY2I2YjAyMjEyMTQ1ZjdhYzE2MzliOWI0ZWVkZTgwWCC1LlnJHdpY_MtHv--t_o9mVM56bs31Z3N8KHx8doymOg/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/jbpaadd5rv/out/v1/dacb6b02212145f7ac1639b9b4eede80/2653c7e3-4632-4cfe-836f-a37480dca0a2-cenc.mpd"
       },
-      "drm_key": "ca9432784558e1cc549020f1af6c970b:3979da266d8511e9873698e30c997d63"
+      "drm_key": "602345a4ea280bb5446083056f2e6170:2744f419b0a804c5844ec49ac31904b0"
     }
   ]
 }
