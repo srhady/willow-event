@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Willow Cricket Event Info",
-    "LastUpdate": "01:32 PM 15-12-2026",
+    "LastUpdate": "02:02 PM 15-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 1,
-    "UpcomingCount": 19
+    "LiveCount": 2,
+    "UpcomingCount": 18
   },
   "Matches": [
     {
@@ -39,13 +39,19 @@
       "match_id": "B0HRTWH2G7",
       "title": "Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers",
       "synopsis": "Big Bash League 2026-27 - 2nd Match - Brisbane Heat vs Sydney Sixers",
-      "status": "UPCOMING",
-      "time": "Live at 1:45 PM BDT",
+      "status": "LIVE",
+      "time": "1:45 PM BDT",
       "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6a6bed42-36f9-430d-9300-4700db9d6b0b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.amazon.com/gp/video/detail/B0HRTWH2G7?jic=32%7CCgh3aWxsb3d0dhIMc3Vic2NyaXB0aW9u&ref_=atv_3p_amz_c_Gu0OSt_2_2",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yhzqmu3yn7/out/v1/69638095c464448a8dfa9ab707efdfed/cenc.mpd"
+      },
+      "drm_key": "a4f9e2beead42048d161b0866da9a760:3b825e261502127f578e651dace95e20"
     },
     {
       "match_id": "B0HSJWPMYH",
