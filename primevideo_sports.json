@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "04:32 AM 16-12-2026",
+    "LastUpdate": "05:02 AM 16-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 5,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -42,18 +42,18 @@
       "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
     },
     {
-      "match_id": "B0HBMRVK57",
-      "title": "Dec 15 - PTT Newport Beach",
-      "synopsis": "Dec 15 - PTT Newport Beach",
+      "match_id": "B0HLYWMVMJ",
+      "title": "WPT Bay 101 Shooting Star Championship Final Table",
+      "synopsis": "WPT Bay 101 Shooting Star Championship Final Table",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a5e8be40-da3d-40cd-9c43-7457c0466950/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HBMRVK57",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.336e2e9c-842b-499d-9ed4-379e9b7480c6/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HLYWMVMJ",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNYaGBhprIcAGA2ZmYXN0bHkCeChmaWQ6MDFhMjdiZDYtMTc1OC03MzY4LWJlYjktYWNiN2Y2Nzk4NTQ5GQE4oQWhAngzL2tldmp1b2lvcTQvb3V0L3YxLzM0ZGIxNGQ2OWIyYjQ4Y2FhZTViYmZlNDg4MDY4OTVhWCC559Pzk6Sn5FNbgkiR9MGrqWdwZ_kVySrYjAA9R88m_A/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/kevjuoioq4/out/v1/34db14d69b2b48caae5bbfe48806895a/52eb1c11-ffb5-410c-a351-111add4406ce-cenc.mpd"
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNY2DBhprIccDA2ZmYXN0bHkCeChmaWQ6MDFhMjdiZjEtNjY5Yy03NGEwLTkyMTAtYmYzYTQ4MmJkNTM2GQE4oQWhAngzL3psaHl2c3UxeGsvb3V0L3YxLzE5Yzg2MGJkMmQ0MjQ5OGQ4ODY5ZjBkMTQwNTlhMTI1WCDxeZO6aRydoFAcVP8IE9H9e3-gWaxhpIFg-3mxA_y0WA/PDX/ed2a58325e9f4caea32716de944a113a/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-west-2_pdx_dash_h264/startover/clients/dash/manipulated-manifest-pdx-prod/enc/zlhyvsu1xk/out/v1/19c860bd2d42498d8869f0d14059a125/8d260e58-a945-4516-b34e-2e3c3e314b99-cenc.mpd?aws.sessionId=e669a776-b1f5-494c-8d98-4803f2865647"
       },
-      "drm_key": "2ea1e1214290ffb973002635f611315b:c188feea5a8ddf74da9b20ac645d36d9"
+      "drm_key": "72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0"
     },
     {
       "match_id": "B0HVD2ZVQL",
@@ -68,6 +68,20 @@
         "Original Server": "https://ABBIUM7AAAAAAAAMMSWB2HUKLNQ6J.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprNYaGBhprIcAGA2pjbG91ZGZyb250AngoZmlkOjAxYTI3YmQ2LTE5ZGYtNzE5Yy1iMTcwLTM0ZmZjZGVlNmU5MhkBOKEFoQJ4My9zdmFydHRocWtmL291dC92MS8xODI5NWQzOWM4NmI0Y2Q1OGE0ZDJjZjFlMjU2OGFkM1ggJ7Y7YX-AfgocsA7ZIJPLHNUzTTIdf8Rd46s5Xn1jv4U/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/svartthqkf/out/v1/18295d39c86b4cd58a4d2cf1e2568ad3/59cf676a-8457-4d8a-910a-4cf2d26cc66c-cenc.mpd"
       },
       "drm_key": "bdc4ffdb3878e9104dd322a5cf0e4e81:89101174880c0c76f30443a7787a03ca"
+    },
+    {
+      "match_id": "B0HBMRVK57",
+      "title": "Dec 15 - PTT Newport Beach",
+      "synopsis": "Dec 15 - PTT Newport Beach",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a5e8be40-da3d-40cd-9c43-7457c0466950/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HBMRVK57",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNYaGBhprIcAGA2ZmYXN0bHkCeChmaWQ6MDFhMjdiZDYtMTc1OC03MzY4LWJlYjktYWNiN2Y2Nzk4NTQ5GQE4oQWhAngzL2tldmp1b2lvcTQvb3V0L3YxLzM0ZGIxNGQ2OWIyYjQ4Y2FhZTViYmZlNDg4MDY4OTVhWCC559Pzk6Sn5FNbgkiR9MGrqWdwZ_kVySrYjAA9R88m_A/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/kevjuoioq4/out/v1/34db14d69b2b48caae5bbfe48806895a/52eb1c11-ffb5-410c-a351-111add4406ce-cenc.mpd"
+      },
+      "drm_key": "2ea1e1214290ffb973002635f611315b:c188feea5a8ddf74da9b20ac645d36d9"
     }
   ]
 }
