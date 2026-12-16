@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Willow Cricket Event Info",
-    "LastUpdate": "11:02 AM 16-12-2026",
+    "LastUpdate": "11:32 AM 16-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
@@ -34,13 +34,17 @@
       "synopsis": "IPL 2027 Player Auction - IPL 2027 Auction",
       "status": "LIVE",
       "time": "11 AM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.amazon.com/gp/video/detail/B0HT8CPHTK?jic=32%7CCgh3aWxsb3d0dhIMc3Vic2NyaXB0aW9u&ref_=atv_3p_amz_c_Gu0OSt_2_2",
       "is_free": false,
       "stream_url_alpha": {
-        "Original Server": "https://a84live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprNeHjBhprIhtjA2Zha2FtYWkCeChmaWQ6MDFhMjdkM2EtZmU2Ny03N2FmLThiMjEtZmE1NjMyNDliNGNiGQE4oQWhAngzL3p1YWt3c3ltaG0vb3V0L3YxLzE5OWMxNDM5ZTAyMjQ1YjhhMjdjODBkOGI5NDgxNGE3WCB1JdwhJjIDVY6axPjuih7Ms8hyAl11gCu49Fp81n6xBQ/CMH/e49407ceb1344d4bb682677c160307ae/v1/dash/746463508834/willowtvus_live_amzn1_dv_live_csid_59049f5b-1402-4597-a249-a34eb9f809e7_us-east-1_cmh_dash_h264_none_stereo/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd?aws.sessionId=47389288-adb5-4d32-997f-ab84f76f8d1a"
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd"
       },
-      "drm_key": ""
+      "drm_key": "cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7"
     },
     {
       "match_id": "B0HTC3SWTT",
