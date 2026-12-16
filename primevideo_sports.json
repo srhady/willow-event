@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "02:02 PM 16-12-2026",
+    "LastUpdate": "02:32 PM 16-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 8,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -45,21 +45,69 @@
       "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
     },
     {
-      "match_id": "B0HVFVRZWV",
-      "title": "Bangladesh U19 vs. United Arab Emirates U19",
-      "synopsis": "Bangladesh U19 vs. United Arab Emirates U19",
+      "match_id": "B0HS8S7MKJ",
+      "title": "Big Bash League 2026-27 - 3rd Match - Sydney Thunder vs Adelaide Strikers",
+      "synopsis": "Big Bash League 2026-27 - 3rd Match - Sydney Thunder vs Adelaide Strikers",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c3ad3c40-dcbe-4790-80ca-8c9a42b15cff/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HVFVRZWV",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.9adf0435-4f9f-4799-bc92-03ce78e8fb18/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HS8S7MKJ",
       "is_free": false,
       "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hhvbitvptq/out/v1/6d897d4f03fd495e8b52f4f5c59c9efe/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hhvbitvptq/out/v1/6d897d4f03fd495e8b52f4f5c59c9efe/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hhvbitvptq/out/v1/6d897d4f03fd495e8b52f4f5c59c9efe/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/hhvbitvptq/out/v1/6d897d4f03fd495e8b52f4f5c59c9efe/cenc.mpd"
       },
-      "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+      "drm_key": "8284e47ee99a77ad231a54eca2ab7f76:96ee0304443450097c6f2dc9f2d8a356"
+    },
+    {
+      "match_id": "B0HV1LXJBL",
+      "title": "India vs. Sri Lanka",
+      "synopsis": "India vs. Sri Lanka",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.45e19891-5eee-4ed9-ad07-12d6f5021ffc/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HV1LXJBL",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd"
+      },
+      "drm_key": "9e8636fa3d960970cb645561ad0619ce:8f547fc07e4ecf4a20531ba44bb25d11"
+    },
+    {
+      "match_id": "B0HSFV6BPP",
+      "title": "ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19",
+      "synopsis": "ACC Women's U19 Asia Cup 2026 - 12th Match - Sri Lanka Women U19 vs Nepal Women U19",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.86b59a83-75cf-409f-a0ee-caeaa13d8791/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSFV6BPP",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd"
+      },
+      "drm_key": "f884ee8819dfda246b09f1b751ff1797:4f25a404d1dc78e8fd1d7c8ffe685996"
+    },
+    {
+      "match_id": "B0HVXLW1WQ",
+      "title": "World Squash Team Championships, Day 3",
+      "synopsis": "World Squash Team Championships, Day 3",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f629df4b-3730-485c-8d87-db925664165e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HVXLW1WQ",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a55live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprNbe3BhprIfE3A2Zha2FtYWkCeChmaWQ6MDFhMjdjOTYtNDFlZS03MTg5LWJhZmEtNDA5ZTAyOTg0NzdiGQE4oQWhAnghL3BsYXliYWNrL20vZzJnbnNuZ2xkdC9nMmduc25nbGR0WCBc1wlqS8AMefVrz5hsjkAR1py_v40TeZgQuopTcQqHUw/PDX/0c07b114e7b6441fb6e895ef9e6f351f/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-west-2_pdx_dash_h264/playback/m/g2gnsngldt/g2gnsngldt/cenc.mpd?aws.sessionId=7a826dbd-329f-4139-b9d2-2ee6bb9ac239"
+      },
+      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
     },
     {
       "match_id": "B0HTC3SWTT",
@@ -77,20 +125,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd"
       },
       "drm_key": "8aa1a32d572bc6b01d6c63ec5e6be0e5:b65ce3f2a8e1d0c0b888a3f0f1ea6329"
-    },
-    {
-      "match_id": "B0HVXLW1WQ",
-      "title": "World Squash Team Championships, Day 3",
-      "synopsis": "World Squash Team Championships, Day 3",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f629df4b-3730-485c-8d87-db925664165e/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HVXLW1WQ",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://a55live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprNbe3BhprIfE3A2Zha2FtYWkCeChmaWQ6MDFhMjdjOTYtNDFlZS03MTg5LWJhZmEtNDA5ZTAyOTg0NzdiGQE4oQWhAnghL3BsYXliYWNrL20vZzJnbnNuZ2xkdC9nMmduc25nbGR0WCBc1wlqS8AMefVrz5hsjkAR1py_v40TeZgQuopTcQqHUw/PDX/0c07b114e7b6441fb6e895ef9e6f351f/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-west-2_pdx_dash_h264/playback/m/g2gnsngldt/g2gnsngldt/cenc.mpd?aws.sessionId=7a826dbd-329f-4139-b9d2-2ee6bb9ac239"
-      },
-      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
     },
     {
       "match_id": "B0HT38VYLD",
