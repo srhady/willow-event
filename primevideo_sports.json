@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "03:32 AM 17-12-2026",
+    "LastUpdate": "04:02 AM 17-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 6,
+    "LiveCount": 4,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -25,21 +25,18 @@
       "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
     },
     {
-      "match_id": "B0HSLF49TM",
-      "title": "Panathinaikos Aktor vs. Crvena Zvezda Meridianbet",
-      "synopsis": "Panathinaikos Aktor vs. Crvena Zvezda Meridianbet",
+      "match_id": "B0HVCVPYRS",
+      "title": "Dec 16 - PTT Newport Beach",
+      "synopsis": "Dec 16 - PTT Newport Beach",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.d0218fed-e2dd-4eef-8024-64512a6509a5/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HSLF49TM",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7fbbdc30-c754-43d1-a04d-210546ccb1b0/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HVCVPYRS",
       "is_free": false,
       "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd"
+        "Original Server": "https://a198live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprNqbFBhprIuBFA2Zha2FtYWkCeChmaWQ6MDFhMjgwM2MtMTBlMi03MmYzLWEzNmMtZTE5ODc5NDBhZWY1GQE4oQWhAngzL3dzZXF2dGpkeXEvb3V0L3YxL2MyMzgxODMxY2NkODRlNTBhOTVhNGJiMDk1ZWJmOTljWCA_nficxmKmo3p40sG-TbAsS-rguuA8G2MpKAaQ8BJGAg/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/wseqvtjdyq/out/v1/c2381831ccd84e50a95a4bb095ebf99c/c6f6e3ab-cbed-493a-a5f7-0b5e76c8ae98-cenc.mpd"
       },
-      "drm_key": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20"
+      "drm_key": "56b6bc2211bf74d7afb0e9d842f33c29:59c04144a721f693017bf4bde0e61793"
     },
     {
       "match_id": "B0HTSZ7NWT",
@@ -56,20 +53,6 @@
       "drm_key": "ae84abe012b30db4929544498a18f544:bdb9d48417d28a7a7f7e69223f0c12e7"
     },
     {
-      "match_id": "B0HVCVPYRS",
-      "title": "Dec 16 - PTT Newport Beach",
-      "synopsis": "Dec 16 - PTT Newport Beach",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7fbbdc30-c754-43d1-a04d-210546ccb1b0/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HVCVPYRS",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://a198live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprNqbFBhprIuBFA2Zha2FtYWkCeChmaWQ6MDFhMjgwM2MtMTBlMi03MmYzLWEzNmMtZTE5ODc5NDBhZWY1GQE4oQWhAngzL3dzZXF2dGpkeXEvb3V0L3YxL2MyMzgxODMxY2NkODRlNTBhOTVhNGJiMDk1ZWJmOTljWCA_nficxmKmo3p40sG-TbAsS-rguuA8G2MpKAaQ8BJGAg/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/wseqvtjdyq/out/v1/c2381831ccd84e50a95a4bb095ebf99c/c6f6e3ab-cbed-493a-a5f7-0b5e76c8ae98-cenc.mpd"
-      },
-      "drm_key": "56b6bc2211bf74d7afb0e9d842f33c29:59c04144a721f693017bf4bde0e61793"
-    },
-    {
       "match_id": "B0HTJDRKZ3",
       "title": "Dec 16 - PTT Boca Raton Men",
       "synopsis": "Dec 16 - PTT Boca Raton Men",
@@ -82,23 +65,6 @@
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprNm6JBhprIqgJA2ZmYXN0bHkCeChmaWQ6MDFhMjdmNjAtNjUwNi03NzE3LTg4YmYtMGM4OGJkNWZjMjkzGQE4oQWhAngzLzBzbDd4eG9nMzMvb3V0L3YxLzlkYTk2ZTgwZjBlNDQ4NmRhMmY5NzQyZGRiNjk0Y2UxWCASVjIMlgrfAUFxnCc67OYSrdRwk9Cx8G-oAewotQpvCg/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/0sl7xxog33/out/v1/9da96e80f0e4486da2f9742ddb694ce1/ca118ddd-2afc-4ae3-aacf-98a09a483268-cenc.mpd"
       },
       "drm_key": "5465d9b8bc692d6de7e5779bce4c6a5f:ad3020bbbcba331e0ec0dcfc21bacefe"
-    },
-    {
-      "match_id": "B0HW4VNYT6",
-      "title": "Palace vs. Sunderland",
-      "synopsis": "Palace vs. Sunderland",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.020d0e23-5d4d-4a54-85b8-306ff6e76d5e/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HW4VNYT6",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd"
-      },
-      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
     }
   ]
 }
