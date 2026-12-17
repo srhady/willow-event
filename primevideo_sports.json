@@ -1,15 +1,46 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "10:02 AM 17-12-2026",
+    "LastUpdate": "10:32 AM 17-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 7,
+    "LiveCount": 5,
     "UpcomingCount": 0
   },
   "Matches": [
+    {
+      "match_id": "B0HPMK3QCS",
+      "title": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand",
+      "synopsis": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HPMK3QCS",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd"
+      },
+      "drm_key": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e"
+    },
+    {
+      "match_id": "B0HSWFY9CJ",
+      "title": "World Squash Team Championships, Quarter Final",
+      "synopsis": "World Squash Team Championships, Quarter Final",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.39ffbaa3-859a-4b82-b44b-7817547530b6/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSWFY9CJ",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprNwk5BhprI0K5A2ZmYXN0bHkCeChmaWQ6MDFhMjgxYmMtYTM2YS03NzY2LTg0YmYtNDk5ZmVhMjQ5MzdkGQE4oQWhAnghL3BsYXliYWNrL20vZzJnbnNuZ2xkdC9nMmduc25nbGR0WCAXHC8CcUK2cso2LZtPsXfawbZ5Z3Gfy7mNyX-y90eo_w/PDX/0c07b114e7b6441fb6e895ef9e6f351f/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-west-2_pdx_dash_h264/playback/m/g2gnsngldt/g2gnsngldt/cenc.mpd?aws.sessionId=a5704dd8-6960-4977-859e-c38e072cf414"
+      },
+      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
+    },
     {
       "match_id": "B0HFHYHNC6",
       "title": "Miami (FL) vs. USC",
@@ -43,65 +74,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
       },
       "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
-    },
-    {
-      "match_id": "B0HPMK3QCS",
-      "title": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand",
-      "synopsis": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HPMK3QCS",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd"
-      },
-      "drm_key": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e"
-    },
-    {
-      "match_id": "B0HSWFY9CJ",
-      "title": "World Squash Team Championships, Quarter Final",
-      "synopsis": "World Squash Team Championships, Quarter Final",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.39ffbaa3-859a-4b82-b44b-7817547530b6/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HSWFY9CJ",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprNwk5BhprI0K5A2ZmYXN0bHkCeChmaWQ6MDFhMjgxYmMtYTM2YS03NzY2LTg0YmYtNDk5ZmVhMjQ5MzdkGQE4oQWhAnghL3BsYXliYWNrL20vZzJnbnNuZ2xkdC9nMmduc25nbGR0WCAXHC8CcUK2cso2LZtPsXfawbZ5Z3Gfy7mNyX-y90eo_w/PDX/0c07b114e7b6441fb6e895ef9e6f351f/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-west-2_pdx_dash_h264/playback/m/g2gnsngldt/g2gnsngldt/cenc.mpd?aws.sessionId=a5704dd8-6960-4977-859e-c38e072cf414"
-      },
-      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
-    },
-    {
-      "match_id": "B0HS4MJRQM",
-      "title": "ECHL Hockey: Idaho Steelheads vs Kansas City Mavericks",
-      "synopsis": "ECHL Hockey: Idaho Steelheads vs Kansas City Mavericks",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b8760e6-1f63-40cd-97a9-c3685594cab4/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HS4MJRQM",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprNvstBhprIzStA2ZmYXN0bHkCeChmaWQ6MDFhMjgxODUtYzQ5NC03MTdlLTlkZjYtYzYwZTFmNGYyNWZmGQE4oQWhAnghL3BsYXliYWNrL20vd3hxYmlidGZoay93eHFiaWJ0ZmhrWCByXnqfAb42KhYrEsuOb-d7tg4uiiNbBdsGE3SOJxBY9w/PDX/5f176f7786784762b96e7aea921c3516/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-west-2_pdx_dash_h264/playback/m/wxqbibtfhk/wxqbibtfhk/cenc.mpd?aws.sessionId=a45b30b6-6439-4b6f-bf36-eeb100cbdfd9"
-      },
-      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
-    },
-    {
-      "match_id": "B0HTP768FX",
-      "title": "Pro Billiard Series: All Stars",
-      "synopsis": "Pro Billiard Series: All Stars",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5a00e3e-77db-4fe4-ba9c-55e3605de1de/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTP768FX",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://a124live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprNm6IBhprIqgIA2Zha2FtYWkCeChmaWQ6MDFhMjdmNjAtNWZjZS03MDFlLWE0NzItZjdmOGZjMjE1YTMxGQE4oQWhAnghL3BsYXliYWNrL20veWh3eHd5d3NpZC95aHd4d3l3c2lkWCAXm8xQzA2kTsgKvwi2XFWW69BXWOVpF7-FtHg7R8NGxg/IAD/c95cf5b3f4a44d3da66f4356ebd26838/v1/dash/791992545818/imdb_ottera_amzn1_dv_live_csid_5eedb251-2714-45a7-baf4-ff836e7170e2_us-east-1_iad_dash_h264_none_stereo/playback/m/yhwxwywsid/yhwxwywsid/cenc.mpd?aws.sessionId=0d53c7c6-9558-455b-b2a2-d1d8a6dadccb"
-      },
-      "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
     },
     {
       "match_id": "B0HVCVPYRS",
