@@ -1,46 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "12:32 AM 18-12-2026",
+    "LastUpdate": "01:02 AM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 5,
+    "LiveCount": 4,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HTGM5MSS",
-      "title": "SPHL Hockey: Quad City Storm vs Peoria Rivermen",
-      "synopsis": "SPHL Hockey: Quad City Storm vs Peoria Rivermen",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.18ffb698-8272-418a-bdbe-a38a3d614c48/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTGM5MSS",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://a55live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprN9UkBhprJA6kA2Zha2FtYWkCeChmaWQ6MDFhMjg0ZDktMzBmOS03Mzg3LWEyOWMtZGVkNjUzMWEyODFlGQE4oQWhAnghL3BsYXliYWNrL20vdmdjMWhpOXpvMC92Z2MxaGk5em8wWCDFhLtWLWT7xrxU3SnGZQumGDFPfRf1fF5VVBAeNSFTQA/CMH/f0e11f989be048448185d55c8623a5ff/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-east-1_cmh_dash_h264/playback/m/vgc1hi9zo0/vgc1hi9zo0/cenc.mpd?aws.sessionId=46b90e62-99f0-4297-994d-5d4f0da5a55e"
-      },
-      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
-    },
-    {
-      "match_id": "B0HQD59GW5",
-      "title": "Delaware vs. Stony Brook",
-      "synopsis": "Delaware vs. Stony Brook",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.26a13174-cbc2-422e-8faa-ad80fb0fe50f/1/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQD59GW5",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd"
-      },
-      "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
-    },
     {
       "match_id": "B0HTP768FX",
       "title": "Pro Billiard Series: All Stars",
@@ -56,21 +25,32 @@
       "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
     },
     {
-      "match_id": "B0HKFMFNVB",
-      "title": "International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals",
-      "synopsis": "International League T20 2026 - Eliminator - Mi Emirates vs Dubai Capitals",
+      "match_id": "B0HTGM5MSS",
+      "title": "SPHL Hockey: Quad City Storm vs Peoria Rivermen",
+      "synopsis": "SPHL Hockey: Quad City Storm vs Peoria Rivermen",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.a2970d7e-3761-4d85-a947-6174ad35f075/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HKFMFNVB",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.18ffb698-8272-418a-bdbe-a38a3d614c48/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTGM5MSS",
       "is_free": false,
       "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1xuppflgwg/out/v1/7fa866082b6d4ac6bede59f82793adae/cenc.mpd"
+        "Original Server": "https://a55live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprN9UkBhprJA6kA2Zha2FtYWkCeChmaWQ6MDFhMjg0ZDktMzBmOS03Mzg3LWEyOWMtZGVkNjUzMWEyODFlGQE4oQWhAnghL3BsYXliYWNrL20vdmdjMWhpOXpvMC92Z2MxaGk5em8wWCDFhLtWLWT7xrxU3SnGZQumGDFPfRf1fF5VVBAeNSFTQA/CMH/f0e11f989be048448185d55c8623a5ff/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-east-1_cmh_dash_h264/playback/m/vgc1hi9zo0/vgc1hi9zo0/cenc.mpd?aws.sessionId=46b90e62-99f0-4297-994d-5d4f0da5a55e"
       },
-      "drm_key": "f2ec30c810045b6b8246cc41c787049e:6a09a835e65f06799445568348785625"
+      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
+    },
+    {
+      "match_id": "B0HPGM6LPG",
+      "title": "Dec 17 - PTT Newport Beach",
+      "synopsis": "Dec 17 - PTT Newport Beach",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5c7ec911-b699-41c0-9d3f-837f757ab076/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HPGM6LPG",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a151live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprN_hPBhprJDHPA2Zha2FtYWkCeChmaWQ6MDFhMjg1NjItOTExMi03MmEyLWFjMjgtODc3YjViNzIyMmVjGQE4oQWhAngzL25sZHY2N3Zxb3Mvb3V0L3YxLzE5NjRmMjY3MGU0ZjQ3MWI5NGM1N2NkMjI4MGM3ZjY2WCCE52UWqJaSKZQySIZHvrhZvxGBXmBVQO9Jh2lTjO4miQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/nldv67vqos/out/v1/1964f2670e4f471b94c57cd2280c7f66/5523b461-53b9-477e-a5a2-e59bc1632c4c-cenc.mpd"
+      },
+      "drm_key": "d18793db418ba43605ed23cb65c6fbce:aa21373f573d2c9233bccc2cdc18b203"
     },
     {
       "match_id": "B0HH81SHQR",
