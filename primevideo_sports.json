@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "07:32 AM 17-12-2026",
+    "LastUpdate": "08:02 AM 17-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 9,
+    "LiveCount": 10,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -28,23 +28,6 @@
       "drm_key": "96b08d24b0fa4b65fee721844ee216e0:f22e996f6bd18b571e3f9d25167a0526"
     },
     {
-      "match_id": "B0HTYTZCNH",
-      "title": "Longwood vs. Elon",
-      "synopsis": "Longwood vs. Elon",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5cc56e77-e678-4b7c-a363-9d4d65accf6c/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTYTZCNH",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd"
-      },
-      "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
-    },
-    {
       "match_id": "B0HSYSGWL7",
       "title": "Australia vs. New Zealand",
       "synopsis": "Australia vs. New Zealand",
@@ -60,20 +43,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
       },
       "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
-    },
-    {
-      "match_id": "B0HS4MJRQM",
-      "title": "ECHL Hockey: Idaho Steelheads vs Kansas City Mavericks",
-      "synopsis": "ECHL Hockey: Idaho Steelheads vs Kansas City Mavericks",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b8760e6-1f63-40cd-97a9-c3685594cab4/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HS4MJRQM",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprNvstBhprIzStA2ZmYXN0bHkCeChmaWQ6MDFhMjgxODUtYzQ5NC03MTdlLTlkZjYtYzYwZTFmNGYyNWZmGQE4oQWhAnghL3BsYXliYWNrL20vd3hxYmlidGZoay93eHFiaWJ0ZmhrWCByXnqfAb42KhYrEsuOb-d7tg4uiiNbBdsGE3SOJxBY9w/PDX/5f176f7786784762b96e7aea921c3516/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-west-2_pdx_dash_h264/playback/m/wxqbibtfhk/wxqbibtfhk/cenc.mpd?aws.sessionId=a45b30b6-6439-4b6f-bf36-eeb100cbdfd9"
-      },
-      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
     },
     {
       "match_id": "B0HPMK3QCS",
@@ -93,6 +62,37 @@
       "drm_key": "25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e"
     },
     {
+      "match_id": "B0HTYTZCNH",
+      "title": "Longwood vs. Elon",
+      "synopsis": "Longwood vs. Elon",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5cc56e77-e678-4b7c-a363-9d4d65accf6c/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTYTZCNH",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/zjdnqq95oj/out/v1/fd5d4e3210f24d9e99d13c01dbe21e75/cenc.mpd"
+      },
+      "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
+    },
+    {
+      "match_id": "B0HS4MJRQM",
+      "title": "ECHL Hockey: Idaho Steelheads vs Kansas City Mavericks",
+      "synopsis": "ECHL Hockey: Idaho Steelheads vs Kansas City Mavericks",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b8760e6-1f63-40cd-97a9-c3685594cab4/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HS4MJRQM",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprNvstBhprIzStA2ZmYXN0bHkCeChmaWQ6MDFhMjgxODUtYzQ5NC03MTdlLTlkZjYtYzYwZTFmNGYyNWZmGQE4oQWhAnghL3BsYXliYWNrL20vd3hxYmlidGZoay93eHFiaWJ0ZmhrWCByXnqfAb42KhYrEsuOb-d7tg4uiiNbBdsGE3SOJxBY9w/PDX/5f176f7786784762b96e7aea921c3516/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-west-2_pdx_dash_h264/playback/m/wxqbibtfhk/wxqbibtfhk/cenc.mpd?aws.sessionId=a45b30b6-6439-4b6f-bf36-eeb100cbdfd9"
+      },
+      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
+    },
+    {
       "match_id": "B0HVBT2F9F",
       "title": "Emporia State at Missouri Western State",
       "synopsis": "Emporia State at Missouri Western State",
@@ -105,6 +105,20 @@
         "Original Server": "https://ABAGKU5AAAAAAAAMAG7OZODWROSAU.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprNvsuBhprIzSuA2pjbG91ZGZyb250AngoZmlkOjAxYTI4MTg1LWNhNDMtNzMxOS1hNGQ1LWE3NDQ4ZGE5ODkzZBkBOKEFoQJ4IS9wbGF5YmFjay9tL210ODhxMHRpcGEvbXQ4OHEwdGlwYVgghrR1GRqgWUYpbuVyARI4DxFeExEGIE4D_EW8tvX1Ag8/CMH/a683f8bab550429d99d3d74bbbfccf8b/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-east-1_cmh_dash_h264/playback/m/mt88q0tipa/mt88q0tipa/cenc.mpd?aws.sessionId=3a07e5cf-dc1b-4015-93d0-fd8304920f15"
       },
       "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
+    },
+    {
+      "match_id": "B0HSWFY9CJ",
+      "title": "World Squash Team Championships, Quarter Final",
+      "synopsis": "World Squash Team Championships, Quarter Final",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.39ffbaa3-859a-4b82-b44b-7817547530b6/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSWFY9CJ",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprNwk5BhprI0K5A2ZmYXN0bHkCeChmaWQ6MDFhMjgxYmMtYTM2YS03NzY2LTg0YmYtNDk5ZmVhMjQ5MzdkGQE4oQWhAnghL3BsYXliYWNrL20vZzJnbnNuZ2xkdC9nMmduc25nbGR0WCAXHC8CcUK2cso2LZtPsXfawbZ5Z3Gfy7mNyX-y90eo_w/PDX/0c07b114e7b6441fb6e895ef9e6f351f/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-west-2_pdx_dash_h264/playback/m/g2gnsngldt/g2gnsngldt/cenc.mpd?aws.sessionId=a5704dd8-6960-4977-859e-c38e072cf414"
+      },
+      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
     },
     {
       "match_id": "B0HTP768FX",
