@@ -1,13 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Willow Cricket Event Info",
-    "LastUpdate": "01:32 PM 18-12-2026",
+    "LastUpdate": "02:02 PM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 3,
-    "UpcomingCount": 17
+    "LiveCount": 4,
+    "UpcomingCount": 16
   },
   "Matches": [
     {
@@ -82,13 +82,19 @@
       "match_id": "B0HS7DZW7L",
       "title": "Big Bash League 2026-27 - 5th Match - Melbourne Stars vs Adelaide Strikers",
       "synopsis": "Big Bash League 2026-27 - 5th Match - Melbourne Stars vs Adelaide Strikers",
-      "status": "UPCOMING",
-      "time": "Live at 2:15 PM BDT",
-      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.220cb998-b3ed-4281-b99f-ea6bb5d897cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "status": "LIVE",
+      "time": "1:45 PM BDT",
+      "cover_image": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.220cb998-b3ed-4281-b99f-ea6bb5d897cb/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
       "match_url": "https://www.amazon.com/gp/video/detail/B0HS7DZW7L?jic=32%7CCgh3aWxsb3d0dhIMc3Vic2NyaXB0aW9u&ref_=atv_3p_amz_c_Gu0OSt_2_4",
       "is_free": false,
-      "stream_url_alpha": "",
-      "drm_key": ""
+      "stream_url_alpha": {
+        "Fistly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+        "Akamai Server": "https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+        "Cloudfront Server 1": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+        "Cloudfront Server 2": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd"
+      },
+      "drm_key": "c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74"
     },
     {
       "match_id": "B0HWGR1PDT",
