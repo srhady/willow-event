@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "05:32 AM 18-12-2026",
+    "LastUpdate": "06:02 AM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
@@ -25,6 +25,23 @@
       "drm_key": "e71786405b31dd701d9e5a846731b77b:bb863caf6acd20ba71de831f525ddbd0"
     },
     {
+      "match_id": "B0HSHZPFQB",
+      "title": "Goldeneyes vs. Frost",
+      "synopsis": "Goldeneyes vs. Frost",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.22a292e2-2fc8-4f6c-96df-b769f00d0c3e/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSHZPFQB",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/lcjfpbsdxg/out/v1/0a93294385c14668baeba1b60de9f791/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/lcjfpbsdxg/out/v1/0a93294385c14668baeba1b60de9f791/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/lcjfpbsdxg/out/v1/0a93294385c14668baeba1b60de9f791/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/lcjfpbsdxg/out/v1/0a93294385c14668baeba1b60de9f791/cenc.mpd"
+      },
+      "drm_key": "ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503"
+    },
+    {
       "match_id": "B0HVV9YPMF",
       "title": "Northeastern State vs. Washburn",
       "synopsis": "Northeastern State vs. Washburn",
@@ -37,20 +54,6 @@
         "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprODeTBhprJHETA2ZmYXN0bHkCeChmaWQ6MDFhMjg2NTktYjVmNy03MTU5LWFlYzMtMTFjMDAzMzQwOGU3GQE4oQWhAnghL3BsYXliYWNrL20vbXQ4OHEwdGlwYS9tdDg4cTB0aXBhWCD6wzgaVUSGUEyct2wMRZcLx-oSDhgw-DtEO7xQ-di8yQ/IAD/e370bd8637be4a7f9f17c342c5128e01/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-east-1_iad_dash_h264/playback/m/mt88q0tipa/mt88q0tipa/cenc.mpd?aws.sessionId=787f03fb-e300-4298-9f28-8edf071194f4"
       },
       "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
-    },
-    {
-      "match_id": "B0HTGQ8W34",
-      "title": "QMJHL Hockey: Halifax Mooseheads vs Moncton Wildcats",
-      "synopsis": "QMJHL Hockey: Halifax Mooseheads vs Moncton Wildcats",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5032ef9-da79-4278-b096-6d7140572fa7/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTGQ8W34",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprODCdBhprJGodA2ZmYXN0bHkCeChmaWQ6MDFhMjg2M2UtODNmMS03NDJjLWE1MjgtM2ZjZWJlY2M5NDVlGQE4oQWhAnghL3BsYXliYWNrL20vd3hxYmlidGZoay93eHFiaWJ0ZmhrWCA1Bng7Wuis-CSfTEHZlqntVwb2cHXJLWI6BoyF5mgknQ/PDX/5f176f7786784762b96e7aea921c3516/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-west-2_pdx_dash_h264/playback/m/wxqbibtfhk/wxqbibtfhk/cenc.mpd?aws.sessionId=c3f78389-a0d9-4bf2-ab34-6441076b86ac"
-      },
-      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
     },
     {
       "match_id": "B0HTP768FX",
@@ -67,6 +70,20 @@
       "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
     },
     {
+      "match_id": "B0HTGQ8W34",
+      "title": "QMJHL Hockey: Halifax Mooseheads vs Moncton Wildcats",
+      "synopsis": "QMJHL Hockey: Halifax Mooseheads vs Moncton Wildcats",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5032ef9-da79-4278-b096-6d7140572fa7/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTGQ8W34",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprODCdBhprJGodA2ZmYXN0bHkCeChmaWQ6MDFhMjg2M2UtODNmMS03NDJjLWE1MjgtM2ZjZWJlY2M5NDVlGQE4oQWhAnghL3BsYXliYWNrL20vd3hxYmlidGZoay93eHFiaWJ0ZmhrWCA1Bng7Wuis-CSfTEHZlqntVwb2cHXJLWI6BoyF5mgknQ/PDX/5f176f7786784762b96e7aea921c3516/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-west-2_pdx_dash_h264/playback/m/wxqbibtfhk/wxqbibtfhk/cenc.mpd?aws.sessionId=c3f78389-a0d9-4bf2-ab34-6441076b86ac"
+      },
+      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
+    },
+    {
       "match_id": "B0HPGM6LPG",
       "title": "Dec 17 - PTT Newport Beach",
       "synopsis": "Dec 17 - PTT Newport Beach",
@@ -79,20 +96,6 @@
         "Original Server": "https://a151live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprN_hPBhprJDHPA2Zha2FtYWkCeChmaWQ6MDFhMjg1NjItOTExMi03MmEyLWFjMjgtODc3YjViNzIyMmVjGQE4oQWhAngzL25sZHY2N3Zxb3Mvb3V0L3YxLzE5NjRmMjY3MGU0ZjQ3MWI5NGM1N2NkMjI4MGM3ZjY2WCCE52UWqJaSKZQySIZHvrhZvxGBXmBVQO9Jh2lTjO4miQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/nldv67vqos/out/v1/1964f2670e4f471b94c57cd2280c7f66/5523b461-53b9-477e-a5a2-e59bc1632c4c-cenc.mpd"
       },
       "drm_key": "d18793db418ba43605ed23cb65c6fbce:aa21373f573d2c9233bccc2cdc18b203"
-    },
-    {
-      "match_id": "B0HH81SHQR",
-      "title": "Dec 17 - PTT Nashville",
-      "synopsis": "Dec 17 - PTT Nashville",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a25ec7a-7233-4f6b-95ec-58c2587eeaf0/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HH81SHQR",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABGRV26AAAAAAAAMJRSIDCCVN36YD.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprN9wtBhprJBWtA2pjbG91ZGZyb250AngoZmlkOjAxYTI4NGY0LWFkMjAtNzY0YS04NmRhLTQyMjg3NTVhODEwZBkBOKEFoQJ4My9rbjNtaXZvYWo0L291dC92MS83ZWFiMjYxMmEyYzE0NTA2YTQyMDE1ZGRkNDU5MTY3MVggYcDS9fcXXvZz7XzImdE5i8CatKiWUVrLIx6AqxWmSxY/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/kn3mivoaj4/out/v1/7eab2612a2c14506a42015ddd4591671/b1677657-e5ed-44dc-9d40-0aec786e5fc7-cenc.mpd"
-      },
-      "drm_key": "8d1fc7ddb57933e40bc920ace7fbe63c:9dd9c01d13c91432b00ffe95561704cb"
     }
   ]
 }
