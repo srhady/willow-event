@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "10:32 AM 18-12-2026",
+    "LastUpdate": "11:02 AM 18-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
@@ -10,6 +10,37 @@
     "UpcomingCount": 0
   },
   "Matches": [
+    {
+      "match_id": "B0HRXG7QTJ",
+      "title": "World Squash Team Championships, Semi Final",
+      "synopsis": "World Squash Team Championships, Semi Final",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.cae2b55e-cc64-4a2b-a622-b47ab48cb7e5/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HRXG7QTJ",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABEV6KXAAAAAAAAMDJDOW6CTHHUQC.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprOFrEBhprJJREA2pjbG91ZGZyb250AngoZmlkOjAxYTI4NmUzLTJhZjQtNzQ0YS1hNmEzLWQwMDBhYjliNWZlYRkBOKEFoQJ4IS9wbGF5YmFjay9tL201emFkdGpiM2UvbTV6YWR0amIzZVggjBASzXRR36Ptjtt4sgIP_Wiisv4iGehF-_DDuWiM1aY/CMH/2386fc3229234e56b77d17303694bdd0/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-east-1_cmh_dash_h264/playback/m/m5zadtjb3e/m5zadtjb3e/cenc.mpd?aws.sessionId=4650a4b9-977c-4ae5-8f43-d3880f5af37b"
+      },
+      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
+    },
+    {
+      "match_id": "B0HPMK3QCS",
+      "title": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand",
+      "synopsis": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HPMK3QCS",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd"
+      },
+      "drm_key": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94"
+    },
     {
       "match_id": "B0HT5LWK9V",
       "title": "Utica City FC at Empire Strykers",
@@ -28,32 +59,38 @@
       "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
     },
     {
-      "match_id": "B0HRXG7QTJ",
-      "title": "World Squash Team Championships, Semi Final",
-      "synopsis": "World Squash Team Championships, Semi Final",
+      "match_id": "B0HTG6M2N6",
+      "title": "First Semifinal: Sri Lanka U19 vs. Pakistan U19",
+      "synopsis": "First Semifinal: Sri Lanka U19 vs. Pakistan U19",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.cae2b55e-cc64-4a2b-a622-b47ab48cb7e5/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HRXG7QTJ",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.57ead01b-006e-4941-a5d2-ad39608e0031/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTG6M2N6",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://ABEV6KXAAAAAAAAMDJDOW6CTHHUQC.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprOFrEBhprJJREA2pjbG91ZGZyb250AngoZmlkOjAxYTI4NmUzLTJhZjQtNzQ0YS1hNmEzLWQwMDBhYjliNWZlYRkBOKEFoQJ4IS9wbGF5YmFjay9tL201emFkdGpiM2UvbTV6YWR0amIzZVggjBASzXRR36Ptjtt4sgIP_Wiisv4iGehF-_DDuWiM1aY/CMH/2386fc3229234e56b77d17303694bdd0/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-east-1_cmh_dash_h264/playback/m/m5zadtjb3e/m5zadtjb3e/cenc.mpd?aws.sessionId=4650a4b9-977c-4ae5-8f43-d3880f5af37b"
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
       },
-      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
+      "drm_key": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
     },
     {
-      "match_id": "B0HTP768FX",
-      "title": "Pro Billiard Series: All Stars",
-      "synopsis": "Pro Billiard Series: All Stars",
+      "match_id": "B0HW8WDJ7W",
+      "title": "ACC Women's U19 Asia Cup 2026 - Semi Final 1 - Sri Lanka Women U19 vs Pakistan Women U19",
+      "synopsis": "ACC Women's U19 Asia Cup 2026 - Semi Final 1 - Sri Lanka Women U19 vs Pakistan Women U19",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5a00e3e-77db-4fe4-ba9c-55e3605de1de/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTP768FX",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c6063006-8262-4663-837a-1d26f821cf99/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HW8WDJ7W",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://ABGRVSIAAAAAAAAMLLAFAQ4STJQ3R.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprN8AiBhprI_miA2pjbG91ZGZyb250AngoZmlkOjAxYTI4NDg3LTIwY2ItNzc4OS05ZThjLTJkYjg1NWJhZmY4MhkBOKEFoQJ4IS9wbGF5YmFjay9tL3lod3h3eXdzaWQveWh3eHd5d3NpZFggmah_BEEUx4eQa8hPOdmmzhjQRqC5tSM87G09-qEEe4A/IAD/c95cf5b3f4a44d3da66f4356ebd26838/v1/dash/791992545818/imdb_ottera_amzn1_dv_live_csid_5eedb251-2714-45a7-baf4-ff836e7170e2_us-east-1_iad_dash_h264_none_stereo/playback/m/yhwxwywsid/yhwxwywsid/cenc.mpd?aws.sessionId=f114067c-91e2-4fc9-921d-394f3dddab0e"
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd"
       },
-      "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
+      "drm_key": "cb9a18b0dba2a871afd861b42f03e7f4:b4d3623359b55b3d16800490da97d8da"
     },
     {
       "match_id": "B0HPGM6LPG",
@@ -68,40 +105,6 @@
         "Original Server": "https://a151live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprN_hPBhprJDHPA2Zha2FtYWkCeChmaWQ6MDFhMjg1NjItOTExMi03MmEyLWFjMjgtODc3YjViNzIyMmVjGQE4oQWhAngzL25sZHY2N3Zxb3Mvb3V0L3YxLzE5NjRmMjY3MGU0ZjQ3MWI5NGM1N2NkMjI4MGM3ZjY2WCCE52UWqJaSKZQySIZHvrhZvxGBXmBVQO9Jh2lTjO4miQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/nldv67vqos/out/v1/1964f2670e4f471b94c57cd2280c7f66/5523b461-53b9-477e-a5a2-e59bc1632c4c-cenc.mpd"
       },
       "drm_key": "d18793db418ba43605ed23cb65c6fbce:aa21373f573d2c9233bccc2cdc18b203"
-    },
-    {
-      "match_id": "B0HW8WDJ7W",
-      "title": "ACC Women's U19 Asia Cup 2026 - Semi Final 1 - Sri Lanka Women U19 vs Pakistan Women U19",
-      "synopsis": "ACC Women's U19 Asia Cup 2026 - Semi Final 1 - Sri Lanka Women U19 vs Pakistan Women U19",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.c6063006-8262-4663-837a-1d26f821cf99/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HW8WDJ7W",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd"
-      },
-      "drm_key": "cb9a18b0dba2a871afd861b42f03e7f4:b4d3623359b55b3d16800490da97d8da"
-    },
-    {
-      "match_id": "B0HPMK3QCS",
-      "title": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand",
-      "synopsis": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HPMK3QCS",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd"
-      },
-      "drm_key": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94"
     }
   ]
 }
