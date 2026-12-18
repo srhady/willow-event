@@ -1,43 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "04:32 AM 19-12-2026",
+    "LastUpdate": "05:02 AM 19-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 8,
+    "LiveCount": 7,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HTP768FX",
-      "title": "Pro Billiard Series: All Stars",
-      "synopsis": "Pro Billiard Series: All Stars",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5a00e3e-77db-4fe4-ba9c-55e3605de1de/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTP768FX",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprORiUBhprJVIUA2ZmYXN0bHkCeChmaWQ6MDFhMjg5YzgtYTFjMi03MDg5LWI0NWEtNDQ4ODBkOTk2MmU5GQE4oQWhAnghL3BsYXliYWNrL20veWh3eHd5d3NpZC95aHd4d3l3c2lkWCA9TTpe1B2kl-fW6XWGN-aVekj2NykjGhdzfLAyafn03Q/CMH/e0367548f6e543da90650e91e95f0980/v1/dash/791992545818/imdb_ottera_amzn1_dv_live_csid_5eedb251-2714-45a7-baf4-ff836e7170e2_us-east-1_cmh_dash_h264_none_stereo/playback/m/yhwxwywsid/yhwxwywsid/cenc.mpd?aws.sessionId=9dffeeb1-817d-4406-bb4e-ca5c0c6d2722"
-      },
-      "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
-    },
-    {
-      "match_id": "B0HV4B63V2",
-      "title": "PPA Malibu, Calif. Quarterfinals",
-      "synopsis": "PPA Malibu, Calif. Quarterfinals",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2f9a6f31-01df-4717-bf78-d654143a34e9/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HV4B63V2",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABAGKU5AAAAAAAAMOQZ3C3YG7QNWC.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprOVffBhprJZFfA2pjbG91ZGZyb250AngoZmlkOjAxYTI4YWJmLWRiYzAtNzZiZC05NjU0LTU0MjEzMDJlYWVhNBkBOKEFoQJ4IS9wbGF5YmFjay9tL3g1eG5pdWpkbDcveDV4bml1amRsN1ggiE3J63smR_t3LYtvM4Zb5snAzmOuklaviPaDUdNIRHo/PDX/9e6d5291c45a4c8e83fdac93fc78e0b8/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_3295c03d-b490-4b9e-8a82-c662b3757372_us-west-2_pdx_dash_h264/playback/m/x5xniujdl7/x5xniujdl7/cenc.mpd?aws.sessionId=1f47ba3d-0671-4f10-b40c-ccd6095e77ed"
-      },
-      "drm_key": "e71786405b31dd701d9e5a846731b77b:bb863caf6acd20ba71de831f525ddbd0"
-    },
     {
       "match_id": "B0HSWCGQVS",
       "title": "Illinois Springfield vs MSU Billings - Men's Basketball",
@@ -56,35 +28,46 @@
       "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
     },
     {
-      "match_id": "B0HCSPQXN2",
-      "title": "Lecce vs. Inter",
-      "synopsis": "Lecce vs. Inter",
+      "match_id": "B0HW1R6FBP",
+      "title": "MidAmerica Nazarene Pioneers at Dordt",
+      "synopsis": "MidAmerica Nazarene Pioneers at Dordt",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7179074e-d6c4-4d02-856e-3dc2bd5c09e4/6/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HCSPQXN2",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.af3a9d85-ff6b-403a-85b1-afcedf569b6a/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HW1R6FBP",
       "is_free": false,
       "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
+        "Original Server": "https://a35live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprOYIGBhprJbuGA2Zha2FtYWkCeChmaWQ6MDFhMjhiNjQtODZhMS03Nzk2LWIxYTAtOTgzODA5ZWJiOWMyGQE4oQWhAnghL3BsYXliYWNrL20vbXQ4OHEwdGlwYS9tdDg4cTB0aXBhWCAM3rTym8pvEHIkGXXYJTqJKf_3-QPMQu50u2DbGmUY3g/IAD/e370bd8637be4a7f9f17c342c5128e01/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-east-1_iad_dash_h264/playback/m/mt88q0tipa/mt88q0tipa/cenc.mpd?aws.sessionId=0e1f2bae-9722-49c0-8e1b-935a0f586669"
       },
-      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+      "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
     },
     {
-      "match_id": "B0HPKSD5G9",
-      "title": "Dec 18 - PTT Newport Beach",
-      "synopsis": "Dec 18 - PTT Newport Beach",
+      "match_id": "B0HV4B63V2",
+      "title": "PPA Malibu, Calif. Quarterfinals",
+      "synopsis": "PPA Malibu, Calif. Quarterfinals",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6c3b1ce8-3ad3-42a4-9b8f-28cb8b8f35d9/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HPKSD5G9",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.2f9a6f31-01df-4717-bf78-d654143a34e9/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HV4B63V2",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://ABAGKU5AAAAAAAAMEZM7RSLYZSKLM.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprOUngBhprJYNgA2pjbG91ZGZyb250AngoZmlkOjAxYTI4YTg5LTMyNmYtNzFlYS04OWI1LTM3NDc0NGVkNzU3YhkBOKEFoQJ4My9nZWdrb2c0N2syL291dC92MS83YzUxNjllZGE5ZGY0MDdmOTE3OWNjMzcxMGI1MWZjM1gg701I4RogQZP48WhaLjWGpjUu8_8ZMzPGkiK6yIB3S28/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/gegkog47k2/out/v1/7c5169eda9df407f9179cc3710b51fc3/5fa0c152-bbd6-4fd2-bf2c-bbad147fc190-cenc.mpd"
+        "Original Server": "https://ABAGKU5AAAAAAAAMOQZ3C3YG7QNWC.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprOVffBhprJZFfA2pjbG91ZGZyb250AngoZmlkOjAxYTI4YWJmLWRiYzAtNzZiZC05NjU0LTU0MjEzMDJlYWVhNBkBOKEFoQJ4IS9wbGF5YmFjay9tL3g1eG5pdWpkbDcveDV4bml1amRsN1ggiE3J63smR_t3LYtvM4Zb5snAzmOuklaviPaDUdNIRHo/PDX/9e6d5291c45a4c8e83fdac93fc78e0b8/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_3295c03d-b490-4b9e-8a82-c662b3757372_us-west-2_pdx_dash_h264/playback/m/x5xniujdl7/x5xniujdl7/cenc.mpd?aws.sessionId=1f47ba3d-0671-4f10-b40c-ccd6095e77ed"
       },
-      "drm_key": "dba68e2af9aa2c6cce99b55f1eb3e8b8:9e1baf48f06fec45dcf959aea9e0b359"
+      "drm_key": "e71786405b31dd701d9e5a846731b77b:bb863caf6acd20ba71de831f525ddbd0"
+    },
+    {
+      "match_id": "B0HTP768FX",
+      "title": "Pro Billiard Series: All Stars",
+      "synopsis": "Pro Billiard Series: All Stars",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5a00e3e-77db-4fe4-ba9c-55e3605de1de/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTP768FX",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprORiUBhprJVIUA2ZmYXN0bHkCeChmaWQ6MDFhMjg5YzgtYTFjMi03MDg5LWI0NWEtNDQ4ODBkOTk2MmU5GQE4oQWhAnghL3BsYXliYWNrL20veWh3eHd5d3NpZC95aHd4d3l3c2lkWCA9TTpe1B2kl-fW6XWGN-aVekj2NykjGhdzfLAyafn03Q/CMH/e0367548f6e543da90650e91e95f0980/v1/dash/791992545818/imdb_ottera_amzn1_dv_live_csid_5eedb251-2714-45a7-baf4-ff836e7170e2_us-east-1_cmh_dash_h264_none_stereo/playback/m/yhwxwywsid/yhwxwywsid/cenc.mpd?aws.sessionId=9dffeeb1-817d-4406-bb4e-ca5c0c6d2722"
+      },
+      "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
     },
     {
       "match_id": "B0HVBZ9DQ3",
@@ -101,18 +84,18 @@
       "drm_key": "be2c56af3a6bc64ce885ba2be81b2c0d:15ed1fc2ae12b3329e72f0562c272bc5"
     },
     {
-      "match_id": "B0HTKLF7CQ",
-      "title": "Dec 18 - PTT Nashville",
-      "synopsis": "Dec 18 - PTT Nashville",
+      "match_id": "B0HPKSD5G9",
+      "title": "Dec 18 - PTT Newport Beach",
+      "synopsis": "Dec 18 - PTT Newport Beach",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b4c56f70-57a3-415e-a9d2-61b0b3fc2c93/4/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTKLF7CQ",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6c3b1ce8-3ad3-42a4-9b8f-28cb8b8f35d9/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HPKSD5G9",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOS3BBhprJWdBA2ZmYXN0bHkCeChmaWQ6MDFhMjhhMWItNTdmOC03NzQ4LWIzM2ItZWZkMjdlOTI5NDFlGQE4oQWhAngzL3ZqZmFhY3Jtdmwvb3V0L3YxLzc4ZmVjMzQ4NTg5MDQyMjM5N2FhNmExMTlkMDM4OGE0WCByg5OZ1iH0KCs1Qu3X5R5tKvZ17tSwy86k3PvudDGEsg/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/vjfaacrmvl/out/v1/78fec3485890422397aa6a119d0388a4/14e4f392-7d99-4480-8b53-2c6b9dc0b564-cenc.mpd"
+        "Original Server": "https://ABAGKU5AAAAAAAAMEZM7RSLYZSKLM.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprOUngBhprJYNgA2pjbG91ZGZyb250AngoZmlkOjAxYTI4YTg5LTMyNmYtNzFlYS04OWI1LTM3NDc0NGVkNzU3YhkBOKEFoQJ4My9nZWdrb2c0N2syL291dC92MS83YzUxNjllZGE5ZGY0MDdmOTE3OWNjMzcxMGI1MWZjM1gg701I4RogQZP48WhaLjWGpjUu8_8ZMzPGkiK6yIB3S28/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/gegkog47k2/out/v1/7c5169eda9df407f9179cc3710b51fc3/5fa0c152-bbd6-4fd2-bf2c-bbad147fc190-cenc.mpd"
       },
-      "drm_key": "d0270dc7d6c72bf162205b4fe9295096:b8b7fbc37f6c59c5fa3dc3bf05d32df9"
+      "drm_key": "dba68e2af9aa2c6cce99b55f1eb3e8b8:9e1baf48f06fec45dcf959aea9e0b359"
     },
     {
       "match_id": "B0HWJJZDR7",
