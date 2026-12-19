@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "04:32 AM 20-12-2026",
+    "LastUpdate": "05:02 AM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 13,
+    "LiveCount": 12,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -56,20 +56,6 @@
       "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
     },
     {
-      "match_id": "B0HTVF1K2H",
-      "title": "Northeastern State vs. Central Missouri",
-      "synopsis": "Northeastern State vs. Central Missouri",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.1692d0d0-a87a-49b2-a421-7f844aff9d99/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTVF1K2H",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprOrdmBhprJvDmA2ZmYXN0bHkCeChmaWQ6MDFhMjkwMWQtMDQzNS03MjU1LTg3YTUtMzNlYTNmMWYxNjgxGQE4oQWhAnghL3BsYXliYWNrL20vbXQ4OHEwdGlwYS9tdDg4cTB0aXBhWCDSFVZCX2wroRWFiAs6hOuU2qKffRwj-QZg472_cvGuCA/IAD/e370bd8637be4a7f9f17c342c5128e01/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-east-1_iad_dash_h264/playback/m/mt88q0tipa/mt88q0tipa/cenc.mpd?aws.sessionId=87fd3c41-82b8-4163-873b-8f080c62fabb"
-      },
-      "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
-    },
-    {
       "match_id": "B0HTP768FX",
       "title": "Pro Billiard Series: All Stars",
       "synopsis": "Pro Billiard Series: All Stars",
@@ -101,12 +87,26 @@
       "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
     },
     {
+      "match_id": "B0HTVF1K2H",
+      "title": "Northeastern State vs. Central Missouri",
+      "synopsis": "Northeastern State vs. Central Missouri",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.1692d0d0-a87a-49b2-a421-7f844aff9d99/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTVF1K2H",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprOrdmBhprJvDmA2ZmYXN0bHkCeChmaWQ6MDFhMjkwMWQtMDQzNS03MjU1LTg3YTUtMzNlYTNmMWYxNjgxGQE4oQWhAnghL3BsYXliYWNrL20vbXQ4OHEwdGlwYS9tdDg4cTB0aXBhWCDSFVZCX2wroRWFiAs6hOuU2qKffRwj-QZg472_cvGuCA/IAD/e370bd8637be4a7f9f17c342c5128e01/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-east-1_iad_dash_h264/playback/m/mt88q0tipa/mt88q0tipa/cenc.mpd?aws.sessionId=87fd3c41-82b8-4163-873b-8f080c62fabb"
+      },
+      "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
+    },
+    {
       "match_id": "B0HT6KB89Y",
       "title": "Northeastern at Central Missouri",
       "synopsis": "Northeastern at Central Missouri",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.73203bd0-6857-4050-9624-b1f1b718da57/6/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.73203bd0-6857-4050-9624-b1f1b718da57/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
       "match_url": "https://www.amazon.com/gp/video/detail/B0HT6KB89Y",
       "is_free": false,
       "stream_url": {
@@ -115,21 +115,18 @@
       "drm_key": "b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e"
     },
     {
-      "match_id": "B0HV1H9M35",
-      "title": "Rockstar Energy Open-Breckenridge, Day 2",
-      "synopsis": "Rockstar Energy Open-Breckenridge, Day 2",
+      "match_id": "B0HVKZJVJY",
+      "title": "Empire Strykers at Baltimore Blast",
+      "synopsis": "Empire Strykers at Baltimore Blast",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.4f2ec3cc-e949-4d5d-b85e-5376ee383979/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HV1H9M35",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.64dd9968-8d6e-4360-9576-5f435ca29e06/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HVKZJVJY",
       "is_free": false,
       "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd"
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprOtOKBhprJw0KA2ZmYXN0bHkCeChmaWQ6MDFhMjkwOGEtZjJhOC03NTYxLWJjZDEtZDZjOWRkZTZkMTQ5GQE4oQWhAnghL3BsYXliYWNrL20vbTV6YWR0amIzZS9tNXphZHRqYjNlWCDN4blhYhJvOb2RKx67Nk3opngc3tAsgiI8u5NWDL1X4g/CMH/2386fc3229234e56b77d17303694bdd0/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-east-1_cmh_dash_h264/playback/m/m5zadtjb3e/m5zadtjb3e/cenc.mpd?aws.sessionId=ec71ed48-93d2-4fe9-a3b3-8d4d07d41af4"
       },
-      "drm_key": "b53ca5be81c34f510be1995a09a91f4d:21f595066124ffc97e2e29c232243b16"
+      "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
     },
     {
       "match_id": "B0HVCWHCPF",
@@ -184,20 +181,6 @@
       "is_free": false,
       "stream_url": {
         "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOsyEBhprJwYEA2ZmYXN0bHkCeChmaWQ6MDFhMjkwNmYtODI1NC03NzBkLTlhNGEtOTE1NzE4NTU1MmNjGQE4oQWhAngzLzNpbHkyc2NtaDUvb3V0L3YxLzlkYmQ3ZTUxOWNmMzRmZTJhNTNhODVlZTg1YmM0MDdmWCAtR9VQm4p4m-upzCzOKX3Se41VgDUEXc8ph3YZ9Tj_uQ/CMH/86211cccbd094a57806470786035627e/v1/dash/487368008139/imdbtv_amzn1_dv_live_csid_e651883d-0750-447f-a030-e1edfc2e264a_us-east-1_cmh_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/3ily2scmh5/out/v1/9dbd7e519cf34fe2a53a85ee85bc407f/8685d6d0-8a5b-4071-a3c6-5422a066a8ae-cenc.mpd?aws.sessionId=3fdcad8e-6cef-440e-9f80-7ece05733de2"
-      },
-      "drm_key": "4ee9b41e5053ef434c13dbb783df9e32:a275236600bfaedf230286f7b71b0a99"
-    },
-    {
-      "match_id": "B0HVWPYWY6",
-      "title": "Winter Showcase: Osceola Magic vs. Maine Celtics",
-      "synopsis": "Winter Showcase: Osceola Magic vs. Maine Celtics",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.542dcb96-c356-454a-ac6f-dfb53d35849a/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HVWPYWY6",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOqlgBhprJuLgA2ZmYXN0bHkCeChmaWQ6MDFhMjhmZTYtM2NkNy03N2I0LTlkYzMtZGRkNTU0NDhjYjgzGQE4oQWhAngzL2tkZ2xld2xqbHkvb3V0L3YxLzlkYmQ3ZTUxOWNmMzRmZTJhNTNhODVlZTg1YmM0MDdmWCCR75k-GxKdnhoTWX9N_KG-58MV9tHqrIYkKQe6WZ9tKg/IAD/eca36ed77d48423598032b063e0426c5/v1/dash/487368008139/imdbtv_amzn1_dv_live_csid_e651883d-0750-447f-a030-e1edfc2e264a_us-east-1_iad_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/kdglewljly/out/v1/9dbd7e519cf34fe2a53a85ee85bc407f/59d127ad-6e94-44e6-8bd8-3f10fe066279-cenc.mpd?aws.sessionId=bf28b8d2-e007-43d8-a349-7e5b047b8b8b"
       },
       "drm_key": "4ee9b41e5053ef434c13dbb783df9e32:a275236600bfaedf230286f7b71b0a99"
     }
