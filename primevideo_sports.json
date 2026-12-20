@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "11:02 AM 20-12-2026",
+    "LastUpdate": "11:32 AM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
@@ -26,6 +26,20 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/shiswkbmz9/out/v1/3264ef4fe89d4869bcc1c4dc1e13c4ef/cenc.mpd"
       },
       "drm_key": "ae1b2c3172ac7dd1fe99b3381bcdf896:f968eb2cfc31f2479903e466ad2748f8"
+    },
+    {
+      "match_id": "B0HVCWHCPF",
+      "title": "Dec 19 - PTT Newport Beach",
+      "synopsis": "Dec 19 - PTT Newport Beach",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e495f5f8-4cb2-4fa9-9231-7009c50bb694/4/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HVCWHCPF",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOsyDBhprJwYDA2ZmYXN0bHkCeChmaWQ6MDFhMjkwNmYtN2VmMi03MDk0LWE5ZjYtOGU3NDlmOGE1OWYwGQE4oQWhAngzL2NldjZ5c2c2cXkvb3V0L3YxLzMzYjI3MzE0ZDlkMzQ2NWE4MDlkODMyNTc4MTEzMDU4WCDAptQrM-9fJ6ZVGGz9prZFz9sVr7_tzxqY8uJftZE9TA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cev6ysg6qy/out/v1/33b27314d9d3465a809d832578113058/b0e38b65-05c7-4724-b461-04e3b03e6632-cenc.mpd"
+      },
+      "drm_key": "f2513d190222c9f0edbd8828dace4500:54a6839069dcaaf4a24e384ebf90016f"
     },
     {
       "match_id": "B0HRP7PKVJ",
@@ -57,20 +71,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd"
       },
       "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
-    },
-    {
-      "match_id": "B0HVCWHCPF",
-      "title": "Dec 19 - PTT Newport Beach",
-      "synopsis": "Dec 19 - PTT Newport Beach",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e495f5f8-4cb2-4fa9-9231-7009c50bb694/4/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HVCWHCPF",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOsyDBhprJwYDA2ZmYXN0bHkCeChmaWQ6MDFhMjkwNmYtN2VmMi03MDk0LWE5ZjYtOGU3NDlmOGE1OWYwGQE4oQWhAngzL2NldjZ5c2c2cXkvb3V0L3YxLzMzYjI3MzE0ZDlkMzQ2NWE4MDlkODMyNTc4MTEzMDU4WCDAptQrM-9fJ6ZVGGz9prZFz9sVr7_tzxqY8uJftZE9TA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cev6ysg6qy/out/v1/33b27314d9d3465a809d832578113058/b0e38b65-05c7-4724-b461-04e3b03e6632-cenc.mpd"
-      },
-      "drm_key": "f2513d190222c9f0edbd8828dace4500:54a6839069dcaaf4a24e384ebf90016f"
     }
   ]
 }
