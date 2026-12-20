@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "07:36 PM 20-12-2026",
+    "LastUpdate": "08:02 PM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 5,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -57,6 +57,23 @@
         "Original Server": "https://ABDJGZQAAAAAAAAMIQJPFZMMXYMOF.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprO248BhprJ6e8A2pjbG91ZGZyb250AngoZmlkOjAxYTI5MmU3LTM5Y2MtNzMxNS1hNmNhLTMwYTUxMDhkOGEyMRkBOKEFoQJ4My9vejY1cGt0eWZ2L291dC92MS83Yzg4ZmRmNGQxYmY0MTE4YjAwY2ZkZmE4YjE5ZTA1Ylgg4aUYpIoyt-HuNl-wI3BcvMHfJPu2xu1Glu3T8cqzmv0/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/oz65pktyfv/out/v1/7c88fdf4d1bf4118b00cfdfa8b19e05b/971fa413-4ad2-40ab-8e54-0d064969a6e9-cenc.mpd"
       },
       "drm_key": "e46aa0378cb89f910e7e4c1183eb20af:01d059b2d4fc135f79847119cb678942"
+    },
+    {
+      "match_id": "B0HWZRF5LT",
+      "title": "International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants",
+      "synopsis": "International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f1b20d6e-cb60-4b7d-8877-ca223fc1f4ce/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HWZRF5LT",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd"
+      },
+      "drm_key": "6f321a3b081ee22fcf0a99f876aa00fc:20a39ac17e72a85c8a14808c0a77cb04"
     },
     {
       "match_id": "B0HRV7713G",
