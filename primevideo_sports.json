@@ -1,29 +1,15 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "06:02 AM 20-12-2026",
+    "LastUpdate": "06:32 AM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 13,
+    "LiveCount": 12,
     "UpcomingCount": 0
   },
   "Matches": [
-    {
-      "match_id": "B0HP168L7N",
-      "title": "Unknown Match",
-      "synopsis": "Unknown Match",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f922e861-762f-418a-b663-3d0cb9051f8e/3/CAROUSEL-BACKGROUND-8X3/en-US/3840x1440._UR3840,1440_SX2160_FMjpg_.jpg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HP168L7N",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://a135live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprOtqjBhprJxQjA2Zha2FtYWkCeChmaWQ6MDFhMjkwYTYtYWJhZC03MTFhLWE0YzUtZWM2NjQ0YjI5Y2FlGQE4oQWhAngzL3F1M2x5dWNoeWsvb3V0L3YxLzI3OTBjNmI3OTIwNTRjYWNhZDI4YTZlNDgxMTkzOTY3WCBL9MXstVoIh2CgPZn1lKh2Bnro1ocgl4sCkTw_pPqSWA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/qu3lyuchyk/out/v1/2790c6b792054cacad28a6e481193967/b6441578-27da-4684-a0a0-7f495e09478e-cenc.mpd"
-      },
-      "drm_key": "422211cd6b13e489f4bccb5693eb271e:a98cfe8623b7b7da2c2c6723b71c31ad"
-    },
     {
       "match_id": "B0HVJZLWVD",
       "title": "PPA Malibu, Calif. Semifinals",
@@ -70,23 +56,6 @@
       "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
     },
     {
-      "match_id": "B0HV1TZBVR",
-      "title": "Kansas City Comets vs. Lehigh Valley Spirits",
-      "synopsis": "Kansas City Comets vs. Lehigh Valley Spirits",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.68434aed-7307-4c03-aefe-cab95eb7ef7c/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HV1TZBVR",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd"
-      },
-      "drm_key": "d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20"
-    },
-    {
       "match_id": "B0HTZL9KCK",
       "title": "Season 2026",
       "synopsis": "Season 2026",
@@ -113,20 +82,6 @@
         "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprOtOKBhprJw0KA2ZmYXN0bHkCeChmaWQ6MDFhMjkwOGEtZjJhOC03NTYxLWJjZDEtZDZjOWRkZTZkMTQ5GQE4oQWhAnghL3BsYXliYWNrL20vbTV6YWR0amIzZS9tNXphZHRqYjNlWCDN4blhYhJvOb2RKx67Nk3opngc3tAsgiI8u5NWDL1X4g/CMH/2386fc3229234e56b77d17303694bdd0/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_a0ebfaae-d881-4d8e-9ba1-4e699ba79f4f_us-east-1_cmh_dash_h264/playback/m/m5zadtjb3e/m5zadtjb3e/cenc.mpd?aws.sessionId=ec71ed48-93d2-4fe9-a3b3-8d4d07d41af4"
       },
       "drm_key": "e11400060df25f2c3d3ca1488c801793:fb179676ff9680ca717df89e0fe06c47"
-    },
-    {
-      "match_id": "B0HV16D5JV",
-      "title": "USHL Hockey: Sioux City Musketeers vs Chicago Steel",
-      "synopsis": "USHL Hockey: Sioux City Musketeers vs Chicago Steel",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.0908d3b8-b2e4-4873-8206-f92dbd1df464/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HV16D5JV",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABBJIJ6AAAAAAAAMFTOSO6HMC36LB.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprOrdlBhprJvDlA2pjbG91ZGZyb250AngoZmlkOjAxYTI5MDFjLWZlYzEtNzdmNS1hMDg5LTNiYzRmMDM4MWNjNhkBOKEFoQJ4IS9wbGF5YmFjay9tL3ZnYzFoaTl6bzAvdmdjMWhpOXpvMFggk4qFPPjNRcxDoWhFwxnWQ2Yd43LjJQLd_zp8AyPaQWk/IAD/3f971a96aefd45b99e818dc57078ce4b/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-east-1_iad_dash_h264/playback/m/vgc1hi9zo0/vgc1hi9zo0/cenc.mpd?aws.sessionId=d90e5a02-5e22-4970-954a-557b0e16e9bb"
-      },
-      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
     },
     {
       "match_id": "B0HQV8GYY4",
@@ -171,18 +126,18 @@
       "drm_key": "f2513d190222c9f0edbd8828dace4500:54a6839069dcaaf4a24e384ebf90016f"
     },
     {
-      "match_id": "B0HTTV7SJZ",
-      "title": "Dec 19 - PTT Nashville",
-      "synopsis": "Dec 19 - PTT Nashville",
+      "match_id": "B0HP168L7N",
+      "title": "Worlds End Buy In",
+      "synopsis": "Worlds End Buy In",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.89fc2976-715e-4eef-8749-2ac223927384/6/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTTV7SJZ",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f922e861-762f-418a-b663-3d0cb9051f8e/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMjpg_.jpg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HP168L7N",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOnEiBhprJqqiA2ZmYXN0bHkCeChmaWQ6MDFhMjhmMGEtODkxYy03MWIyLTkzYzMtMDA1ZWVmN2VjMWY2GQE4oQWhAngzLzlpdzNqdWZ1d2Ivb3V0L3YxLzAzYjNiYzU4ODZiZDRkNmQ5ZmY0YzBhNzY4YmVkNDE5WCD1L_mBLvdijzEDd882XcfTYEhwFC6YQVp2jqz_1bHx5g/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/9iw3jufuwb/out/v1/03b3bc5886bd4d6d9ff4c0a768bed419/06614432-5ad3-4f53-9d6d-d34089a3fa08-cenc.mpd"
+        "Original Server": "https://a135live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprOtqjBhprJxQjA2Zha2FtYWkCeChmaWQ6MDFhMjkwYTYtYWJhZC03MTFhLWE0YzUtZWM2NjQ0YjI5Y2FlGQE4oQWhAngzL3F1M2x5dWNoeWsvb3V0L3YxLzI3OTBjNmI3OTIwNTRjYWNhZDI4YTZlNDgxMTkzOTY3WCBL9MXstVoIh2CgPZn1lKh2Bnro1ocgl4sCkTw_pPqSWA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/qu3lyuchyk/out/v1/2790c6b792054cacad28a6e481193967/b6441578-27da-4684-a0a0-7f495e09478e-cenc.mpd"
       },
-      "drm_key": "93e43f8abf0ed1f488b048aa718d8afe:ae9ca6afef538fadd20cc8300a44986e"
+      "drm_key": "422211cd6b13e489f4bccb5693eb271e:a98cfe8623b7b7da2c2c6723b71c31ad"
     },
     {
       "match_id": "B0HNW77J7J",
@@ -200,6 +155,34 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/qoimhrlgrb/out/v1/182bce1f6b9b46b4aa3c1575aef5ff7a/cenc.mpd"
       },
       "drm_key": "96b08d24b0fa4b65fee721844ee216e0:f22e996f6bd18b571e3f9d25167a0526"
+    },
+    {
+      "match_id": "B0HTTV7SJZ",
+      "title": "Dec 19 - PTT Nashville",
+      "synopsis": "Dec 19 - PTT Nashville",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.89fc2976-715e-4eef-8749-2ac223927384/6/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTTV7SJZ",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOnEiBhprJqqiA2ZmYXN0bHkCeChmaWQ6MDFhMjhmMGEtODkxYy03MWIyLTkzYzMtMDA1ZWVmN2VjMWY2GQE4oQWhAngzLzlpdzNqdWZ1d2Ivb3V0L3YxLzAzYjNiYzU4ODZiZDRkNmQ5ZmY0YzBhNzY4YmVkNDE5WCD1L_mBLvdijzEDd882XcfTYEhwFC6YQVp2jqz_1bHx5g/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/9iw3jufuwb/out/v1/03b3bc5886bd4d6d9ff4c0a768bed419/06614432-5ad3-4f53-9d6d-d34089a3fa08-cenc.mpd"
+      },
+      "drm_key": "93e43f8abf0ed1f488b048aa718d8afe:ae9ca6afef538fadd20cc8300a44986e"
+    },
+    {
+      "match_id": "B0HW7PVM46",
+      "title": "Winter Showcase: Delaware Blue Coats vs. Memphis Hustle",
+      "synopsis": "Winter Showcase: Delaware Blue Coats vs. Memphis Hustle",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.688a6d0f-88e6-4581-81ef-d92546e0b470/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HW7PVM46",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://a204live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprOuipBhprJyIpA2Zha2FtYWkCeChmaWQ6MDFhMjkwZGQtNzBiOS03MDM5LWE4N2EtNGQ5YmExZjNmNTkxGQE4oQWhAngzLzNpbHkyc2NtaDUvb3V0L3YxLzlkYmQ3ZTUxOWNmMzRmZTJhNTNhODVlZTg1YmM0MDdmWCA8GA0xbCQJk-NuslMoEqf30YRH1M-ybBVPBMWM3JMZ0g/CMH/86211cccbd094a57806470786035627e/v1/dash/487368008139/imdbtv_amzn1_dv_live_csid_e651883d-0750-447f-a030-e1edfc2e264a_us-east-1_cmh_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/3ily2scmh5/out/v1/9dbd7e519cf34fe2a53a85ee85bc407f/8685d6d0-8a5b-4071-a3c6-5422a066a8ae-cenc.mpd?aws.sessionId=f0541cce-0a57-42c4-942b-274508e4d5dc"
+      },
+      "drm_key": "4ee9b41e5053ef434c13dbb783df9e32:a275236600bfaedf230286f7b71b0a99"
     }
   ]
 }
