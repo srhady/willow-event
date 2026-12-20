@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "12:02 PM 20-12-2026",
+    "LastUpdate": "12:32 PM 20-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 3,
+    "LiveCount": 2,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -40,20 +40,6 @@
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprOsyDBhprJwYDA2ZmYXN0bHkCeChmaWQ6MDFhMjkwNmYtN2VmMi03MDk0LWE5ZjYtOGU3NDlmOGE1OWYwGQE4oQWhAngzL2NldjZ5c2c2cXkvb3V0L3YxLzMzYjI3MzE0ZDlkMzQ2NWE4MDlkODMyNTc4MTEzMDU4WCDAptQrM-9fJ6ZVGGz9prZFz9sVr7_tzxqY8uJftZE9TA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cev6ysg6qy/out/v1/33b27314d9d3465a809d832578113058/b0e38b65-05c7-4724-b461-04e3b03e6632-cenc.mpd"
       },
       "drm_key": "f2513d190222c9f0edbd8828dace4500:54a6839069dcaaf4a24e384ebf90016f"
-    },
-    {
-      "match_id": "B0HRP7PKVJ",
-      "title": "ECHL Hockey: Wichita Thunder vs Tahoe Knight Monsters",
-      "synopsis": "ECHL Hockey: Wichita Thunder vs Tahoe Knight Monsters",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f79b681a-3e15-404e-bbb5-e78a3a5e6c23/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HRP7PKVJ",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprOwvEBhprJ0VEA2ZmYXN0bHkCeChmaWQ6MDFhMjkxNjYtOTFmYi03NGU2LTljN2QtODU5MjQ1MGZjZWY0GQE4oQWhAnghL3BsYXliYWNrL20vdmdjMWhpOXpvMC92Z2MxaGk5em8wWCCxP5cNXN2j71rcpTr_8GAA2ooREsbH-rUrtNaH9vYQVQ/IAD/3f971a96aefd45b99e818dc57078ce4b/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-east-1_iad_dash_h264/playback/m/vgc1hi9zo0/vgc1hi9zo0/cenc.mpd?aws.sessionId=61d50118-30e0-458c-a9d4-1b4708e08050"
-      },
-      "drm_key": "73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063"
     }
   ]
 }
