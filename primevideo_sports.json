@@ -1,31 +1,62 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "12:32 AM 21-12-2026",
+    "LastUpdate": "01:02 AM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 10,
+    "LiveCount": 9,
     "UpcomingCount": 0
   },
   "Matches": [
     {
-      "match_id": "B0HQ422QKX",
-      "title": "Genoa vs. Udinese",
-      "synopsis": "Genoa vs. Udinese",
+      "match_id": "B0HT74KQJJ",
+      "title": "PPA Malibu, Calif. Championship Sunday",
+      "synopsis": "PPA Malibu, Calif. Championship Sunday",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c4c5f0a6-0247-4708-9be2-2f568e64a518/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HQ422QKX",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.02077249-e866-4810-83f6-9eba1330be44/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HT74KQJJ",
       "is_free": false,
       "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
+        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprO966BhprKBg6A2ZmYXN0bHkCeChmaWQ6MDFhMjk0OWUtYTVhNS03Mjk4LTkwNzQtZWEwMTE0M2EwMjI2GQE4oQWhAnghL3BsYXliYWNrL20vbGpteTdsOXl3bS9sam15N2w5eXdtWCCwPuasI0Bmqc9zaNRoifQKZ3zIGOdPGnlUGNB7fDFmZg/IAD/e1c98828f1e04620b17028c5cb4d2985/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_3295c03d-b490-4b9e-8a82-c662b3757372_us-east-1_iad_dash_h264/playback/m/ljmy7l9ywm/ljmy7l9ywm/cenc.mpd?aws.sessionId=3b474234-4469-4a39-8847-c27b0f516c4e"
       },
-      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
+      "drm_key": "e71786405b31dd701d9e5a846731b77b:bb863caf6acd20ba71de831f525ddbd0"
+    },
+    {
+      "match_id": "B0HWJJZDR7",
+      "title": "Rockstar Energy Open",
+      "synopsis": "Rockstar Energy Open",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a6572694-4ce6-40b3-8088-9f59ba188ba5/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HWJJZDR7",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd"
+      },
+      "drm_key": "b53ca5be81c34f510be1995a09a91f4d:21f595066124ffc97e2e29c232243b16"
+    },
+    {
+      "match_id": "B0HS172JPX",
+      "title": "Grand Valley State vs Ashland - Women's Basketball",
+      "synopsis": "Grand Valley State vs Ashland - Women's Basketball",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.bcdb1a50-3b44-42c0-9015-c87aff24a7b6/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HS172JPX",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd"
+      },
+      "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
     },
     {
       "match_id": "B0HTP768FX",
@@ -59,35 +90,21 @@
       "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
     },
     {
-      "match_id": "B0HT74KQJJ",
-      "title": "PPA Malibu, Calif. Championship Sunday",
-      "synopsis": "PPA Malibu, Calif. Championship Sunday",
+      "match_id": "B0HQ422QKX",
+      "title": "Genoa vs. Udinese",
+      "synopsis": "Genoa vs. Udinese",
       "status": "LIVE",
       "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.02077249-e866-4810-83f6-9eba1330be44/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HT74KQJJ",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c4c5f0a6-0247-4708-9be2-2f568e64a518/4/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HQ422QKX",
       "is_free": false,
       "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprO966BhprKBg6A2ZmYXN0bHkCeChmaWQ6MDFhMjk0OWUtYTVhNS03Mjk4LTkwNzQtZWEwMTE0M2EwMjI2GQE4oQWhAnghL3BsYXliYWNrL20vbGpteTdsOXl3bS9sam15N2w5eXdtWCCwPuasI0Bmqc9zaNRoifQKZ3zIGOdPGnlUGNB7fDFmZg/IAD/e1c98828f1e04620b17028c5cb4d2985/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_3295c03d-b490-4b9e-8a82-c662b3757372_us-east-1_iad_dash_h264/playback/m/ljmy7l9ywm/ljmy7l9ywm/cenc.mpd?aws.sessionId=3b474234-4469-4a39-8847-c27b0f516c4e"
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
       },
-      "drm_key": "e71786405b31dd701d9e5a846731b77b:bb863caf6acd20ba71de831f525ddbd0"
-    },
-    {
-      "match_id": "B0HWJJZDR7",
-      "title": "Rockstar Energy Open",
-      "synopsis": "Rockstar Energy Open",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a6572694-4ce6-40b3-8088-9f59ba188ba5/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HWJJZDR7",
-      "is_free": false,
-      "stream_url": {
-        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd",
-        "Amazon Server": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd",
-        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd",
-        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/gtmg6uplro/out/v1/6d4b1ce1834f4eb886955044e1c094e7/cenc.mpd"
-      },
-      "drm_key": "b53ca5be81c34f510be1995a09a91f4d:21f595066124ffc97e2e29c232243b16"
+      "drm_key": "d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861"
     },
     {
       "match_id": "B0HRV7713G",
@@ -104,20 +121,6 @@
       "drm_key": "2c9dafe3a4f92ddf8435b53d76ec6d69:7bd868c7aa0054a9429bc6efba583bfd"
     },
     {
-      "match_id": "B0HV3ZF911",
-      "title": "Dec 20 - PTT Nashville",
-      "synopsis": "Dec 20 - PTT Nashville",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3d184e2e-b87d-4b73-964e-9da29bc7c4f9/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HV3ZF911",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABCQ7HZAAAAAAAAMFFZLHFXZ5FDOK.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprO7SVBhprJ-4VA2pjbG91ZGZyb250AngoZmlkOjAxYTI5M2ZhLTAyMDAtNzU0NC04NThlLWY4OTIwZmFiNzA0NxkBOKEFoQJ4My80dWl6d3l1eHV3L291dC92MS9jYTdjNmRkYzk4M2Q0MGYyYjA1OTM5ZWM2N2Y5MWU5ZVggUHiW2UriCmKQnKdpykif_SbgmKR3WQL6ZrxqWQjofa8/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/4uizwyuxuw/out/v1/ca7c6ddc983d40f2b05939ec67f91e9e/a4fa8ce3-aa42-4d20-a84a-67cfbde37ebb-cenc.mpd"
-      },
-      "drm_key": "75e8135d87d90b41272bb8e9fa85b770:97f2ffe74951b571501a4a45dafb0137"
-    },
-    {
       "match_id": "B0HVD24R4P",
       "title": "Dec 20 - PTT Newport Beach",
       "synopsis": "Dec 20 - PTT Newport Beach",
@@ -130,20 +133,6 @@
         "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprO967BhprKBg7A2ZmYXN0bHkCeChmaWQ6MDFhMjk0OWUtYTkyMC03MmIzLWI3MGItMDY2NThhZjcwMWQyGQE4oQWhAngzL2xhMHJnczV6aGMvb3V0L3YxL2YwZGRlYTMzOGRmNTQ1YzRiMjBmYzMzYjk1N2Y4NzNhWCC8ilIGORWPnnHYzl8wKfk3K8PFkMjeAPG07jVsxOEXuw/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/la0rgs5zhc/out/v1/f0ddea338df545c4b20fc33b957f873a/30d0a93b-dd36-4af9-8e56-51c04bf243ea-cenc.mpd"
       },
       "drm_key": "8da0e95c87d451a76271ff84471321b3:45b1bd7ce4d1dc0d854fa0cde3435d66"
-    },
-    {
-      "match_id": "B0HVJZ585L",
-      "title": "Dec 20 - PTT Loughborough",
-      "synopsis": "Dec 20 - PTT Loughborough",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.69c6c912-8381-479b-abe7-252807c9298e/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HVJZ585L",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABDJGZQAAAAAAAAMIQJPFZMMXYMOF.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprO248BhprJ6e8A2pjbG91ZGZyb250AngoZmlkOjAxYTI5MmU3LTM5Y2MtNzMxNS1hNmNhLTMwYTUxMDhkOGEyMRkBOKEFoQJ4My9vejY1cGt0eWZ2L291dC92MS83Yzg4ZmRmNGQxYmY0MTE4YjAwY2ZkZmE4YjE5ZTA1Ylgg4aUYpIoyt-HuNl-wI3BcvMHfJPu2xu1Glu3T8cqzmv0/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/oz65pktyfv/out/v1/7c88fdf4d1bf4118b00cfdfa8b19e05b/971fa413-4ad2-40ab-8e54-0d064969a6e9-cenc.mpd"
-      },
-      "drm_key": "e46aa0378cb89f910e7e4c1183eb20af:01d059b2d4fc135f79847119cb678942"
     },
     {
       "match_id": "B0HWZRF5LT",
