@@ -1,42 +1,13 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "02:02 AM 22-12-2026",
+    "LastUpdate": "02:32 AM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 2,
+    "LiveCount": 0,
     "UpcomingCount": 0
   },
-  "Matches": [
-    {
-      "match_id": "B0HTVR9FWB",
-      "title": "Windy City Bulls vs. San Diego Clippers",
-      "synopsis": "Windy City Bulls vs. San Diego Clippers",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5d692df8-2c10-42d8-8c4a-f3f09e0858cd/6/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTVR9FWB",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprPT5IBhprKXfIA2ZmYXN0bHkCeChmaWQ6MDFhMjk5ZmItZTgyNC03NDBhLWE2MjAtNWQ2ZDE1Y2E0MzMxGQE4oQWhAngzL2JzeHh3a2x5MnIvb3V0L3YxLzlkYmQ3ZTUxOWNmMzRmZTJhNTNhODVlZTg1YmM0MDdmWCAbem7t3cREuj9xNz_KiIV45K3XOMIfA3gq2NfPU62Imw/IAD/eca36ed77d48423598032b063e0426c5/v1/dash/487368008139/imdbtv_amzn1_dv_live_csid_e651883d-0750-447f-a030-e1edfc2e264a_us-east-1_iad_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/bsxxwkly2r/out/v1/9dbd7e519cf34fe2a53a85ee85bc407f/905b62f4-3878-4f69-8725-03ac3a9ac170-cenc.mpd?aws.sessionId=3a35f104-ac1c-431b-b25c-b3a803c10db3"
-      },
-      "drm_key": "4ee9b41e5053ef434c13dbb783df9e32:a275236600bfaedf230286f7b71b0a99"
-    },
-    {
-      "match_id": "B0HS8HMDZ1",
-      "title": "Bowling",
-      "synopsis": "Bowling",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.dda7cd4d-f36f-4443-ba4f-f823098e03c5/8/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HS8HMDZ1",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABIO53OAAAAAAAAMGLSLG6EDLNQXP.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprPSIsBhprKVusA2pjbG91ZGZyb250AngoZmlkOjAxYTI5OThlLTFhYjMtNzZiYS04MzlhLTQzMTQ5MzU4ODM3YxkBOKEFoQJ4My9xcmlkZ3dtbXRkL291dC92MS9lODVhODI2MjYyMGM0OGEwYjdjNGIxODVhNTNjMjhlNVggIUAhzbM0twhfEjKupJSknNS_4SCMnIqzxMwCti9W1dQ/CMH/c637e40a93cd4368ae24c85f12da7687/v1/dash/159325541587/imdb_ottera_amzn1_dv_live_csid_610ccc26-479b-4d79-8c18-5ac0e6ceff38_us-east-1_cmh_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/qridgwmmtd/out/v1/e85a8262620c48a0b7c4b185a53c28e5/2900b762-5aef-4da2-b535-791a1d7a4a8c-cenc.mpd?aws.sessionId=c4204070-09cd-4718-a337-17f20160b6a8"
-      },
-      "drm_key": "08c7d255bdb53b54f38735c2529492f9:7eafb46d7206f2cb19ef0751e3466a5a"
-    }
-  ]
+  "Matches": []
 }
