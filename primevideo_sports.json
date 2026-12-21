@@ -1,7 +1,7 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "10:32 AM 21-12-2026",
+    "LastUpdate": "11:02 AM 21-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
@@ -10,6 +10,20 @@
     "UpcomingCount": 0
   },
   "Matches": [
+    {
+      "match_id": "B0HPBXKDF8",
+      "title": "Dec 21 - PTT Hyogo",
+      "synopsis": "Dec 21 - PTT Hyogo",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.83b384bd-4517-4da4-a64c-fdbc9bf67fb5/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HPBXKDF8",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprPEEpBhprKHqpA2ZmYXN0bHkCeChmaWQ6MDFhMjk2MWYtMjZhZS03N2VhLWFkNjEtYjg0YWJmNWFkM2QxGQE4oQWhAngzL2N5dGh1enp4ODAvb3V0L3YxL2ViYzlmY2I1M2VkZDRmMTM5ZGEyNzNlNjU0ZTZmYjljWCACGgS9_LXVHHgVfyyH8mMq-mngo2WL0kS5IqFJLIdLgA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cythuzzx80/out/v1/ebc9fcb53edd4f139da273e654e6fb9c/54dbcd2a-8e71-4fac-bdc4-749f6e768dc0-cenc.mpd"
+      },
+      "drm_key": "2be94cb96587809a170058db64ee6705:d4fae8c487fe0970c11195c243c8dcd4"
+    },
     {
       "match_id": "B0HSY17QGS",
       "title": "WPT Prime Championship Final Table",
@@ -40,20 +54,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd"
       },
       "drm_key": "804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71"
-    },
-    {
-      "match_id": "B0HPBXKDF8",
-      "title": "Dec 21 - PTT Hyogo",
-      "synopsis": "Dec 21 - PTT Hyogo",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.83b384bd-4517-4da4-a64c-fdbc9bf67fb5/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HPBXKDF8",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprPEEpBhprKHqpA2ZmYXN0bHkCeChmaWQ6MDFhMjk2MWYtMjZhZS03N2VhLWFkNjEtYjg0YWJmNWFkM2QxGQE4oQWhAngzL2N5dGh1enp4ODAvb3V0L3YxL2ViYzlmY2I1M2VkZDRmMTM5ZGEyNzNlNjU0ZTZmYjljWCACGgS9_LXVHHgVfyyH8mMq-mngo2WL0kS5IqFJLIdLgA/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/cythuzzx80/out/v1/ebc9fcb53edd4f139da273e654e6fb9c/54dbcd2a-8e71-4fac-bdc4-749f6e768dc0-cenc.mpd"
-      },
-      "drm_key": "2be94cb96587809a170058db64ee6705:d4fae8c487fe0970c11195c243c8dcd4"
     }
   ]
 }
