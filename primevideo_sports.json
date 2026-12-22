@@ -1,15 +1,29 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "06:32 AM 22-12-2026",
+    "LastUpdate": "07:02 AM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 4,
+    "LiveCount": 6,
     "UpcomingCount": 0
   },
   "Matches": [
+    {
+      "match_id": "B0HTP768FX",
+      "title": "Pro Billiard Series: All Stars",
+      "synopsis": "Pro Billiard Series: All Stars",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5a00e3e-77db-4fe4-ba9c-55e3605de1de/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HTP768FX",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://ABAGKOSAAAAAAAAMAGCVDOUOTEUUR.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprPWiCBhprKaICA2pjbG91ZGZyb250AngoZmlkOjAxYTI5YWEwLWQ5YTUtNzY5My05NTEzLTE5ODU2MzZlMjcyZRkBOKEFoQJ4IS9wbGF5YmFjay9tL3lod3h3eXdzaWQveWh3eHd5d3NpZFggYb_FF1iECNTTVN7YA-GWFB5v14rt87kxu9AXLoJZwII/IAD/c95cf5b3f4a44d3da66f4356ebd26838/v1/dash/791992545818/imdb_ottera_amzn1_dv_live_csid_5eedb251-2714-45a7-baf4-ff836e7170e2_us-east-1_iad_dash_h264_none_stereo/playback/m/yhwxwywsid/yhwxwywsid/cenc.mpd?aws.sessionId=3993bd9a-e76d-4eb5-86ee-12890e5125f7"
+      },
+      "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
+    },
     {
       "match_id": "B0HTVR9FWB",
       "title": "Windy City Bulls vs. San Diego Clippers",
@@ -42,20 +56,6 @@
       "drm_key": "7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc"
     },
     {
-      "match_id": "B0HTP768FX",
-      "title": "Pro Billiard Series: All Stars",
-      "synopsis": "Pro Billiard Series: All Stars",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5a00e3e-77db-4fe4-ba9c-55e3605de1de/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HTP768FX",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABAGKOSAAAAAAAAMAGCVDOUOTEUUR.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprPWiCBhprKaICA2pjbG91ZGZyb250AngoZmlkOjAxYTI5YWEwLWQ5YTUtNzY5My05NTEzLTE5ODU2MzZlMjcyZRkBOKEFoQJ4IS9wbGF5YmFjay9tL3lod3h3eXdzaWQveWh3eHd5d3NpZFggYb_FF1iECNTTVN7YA-GWFB5v14rt87kxu9AXLoJZwII/IAD/c95cf5b3f4a44d3da66f4356ebd26838/v1/dash/791992545818/imdb_ottera_amzn1_dv_live_csid_5eedb251-2714-45a7-baf4-ff836e7170e2_us-east-1_iad_dash_h264_none_stereo/playback/m/yhwxwywsid/yhwxwywsid/cenc.mpd?aws.sessionId=3993bd9a-e76d-4eb5-86ee-12890e5125f7"
-      },
-      "drm_key": "4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980"
-    },
-    {
       "match_id": "B0HVKZ8P6X",
       "title": "College Park Skyhawks vs. Motor City Cruise",
       "synopsis": "College Park Skyhawks vs. Motor City Cruise",
@@ -68,6 +68,37 @@
         "Original Server": "https://a94live-emt-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WIimAWpwcmltZXZpZGVvBBprPYSdBhprKb4dA2Zha2FtYWkCeChmaWQ6MDFhMjliMGUtYTNjZC03NDA0LTkyNTgtM2M4NjU0NzIyYzE0GQE4oQWhAngzL2FlZ2hwNWlscXcvb3V0L3YxLzlkYmQ3ZTUxOWNmMzRmZTJhNTNhODVlZTg1YmM0MDdmWCCxgrf13tFCV8OULKI3V-UagfNue4sLIUpJDVxJKIjwKQ/CMH/86211cccbd094a57806470786035627e/v1/dash/487368008139/imdbtv_amzn1_dv_live_csid_e651883d-0750-447f-a030-e1edfc2e264a_us-east-1_cmh_dash_h264_none_stereo/startover/clients/dash/manipulated-manifest-iad-prod/enc/aeghp5ilqw/out/v1/9dbd7e519cf34fe2a53a85ee85bc407f/2adc9044-c98a-42a4-879a-58f55cb51b2e-cenc.mpd?aws.sessionId=321351ba-64cc-489a-9665-bcca0c10a6b7"
       },
       "drm_key": "4ee9b41e5053ef434c13dbb783df9e32:a275236600bfaedf230286f7b71b0a99"
+    },
+    {
+      "match_id": "B0HSC2YPHW",
+      "title": "Second Semifinal: Los Angeles Golf Club vs. Motor City Golf Club",
+      "synopsis": "Second Semifinal: Los Angeles Golf Club vs. Motor City Golf Club",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.eee88e10-0cfe-4b9c-b2cc-e12d161285df/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HSC2YPHW",
+      "is_free": false,
+      "stream_url": {
+        "Fastly Server": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc.mpd",
+        "Amazon Server": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc.mpd",
+        "Cloudfront Server 1": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc.mpd",
+        "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/evewsh19eb/out/v1/5ff67c8e84a148ac8407bbf1269b2049/cenc.mpd"
+      },
+      "drm_key": "96b08d24b0fa4b65fee721844ee216e0:f22e996f6bd18b571e3f9d25167a0526"
+    },
+    {
+      "match_id": "B0HT3XWK4N",
+      "title": "Dec 22 - PTT Hyogo",
+      "synopsis": "Dec 22 - PTT Hyogo",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c1620978-c076-40c6-9f6e-5e6e45f34253/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HT3XWK4N",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprPZKrBhprKcwrA2ZmYXN0bHkCeChmaWQ6MDFhMjliNDUtOGFkZi03MzlmLThhOTMtNjQ2NmI1Yzg2NGExGQE4oQWhAngzL3hiNHVodDd0c2kvb3V0L3YxL2ViZTQwZDgxMjk3YjRiYWFhMzY5OGY2ZjllZGEzZWMxWCBOLY5c_ko2TLgv_FskLE8FEw4OSJDDLM_WtIu_M81oqQ/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/xb4uht7tsi/out/v1/ebe40d81297b4baaa3698f6f9eda3ec1/4f7babb5-15b4-4c4e-9d78-1df84fda65b0-cenc.mpd"
+      },
+      "drm_key": "9325cd4200ba186ff91015bc38ee66da:7b987b05763fa9dcdd0ed580b567ca52"
     }
   ]
 }
