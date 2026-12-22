@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "03:32 PM 22-12-2026",
+    "LastUpdate": "04:02 PM 22-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 1,
+    "LiveCount": 2,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -26,6 +26,20 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd"
       },
       "drm_key": "0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb"
+    },
+    {
+      "match_id": "B0HWFD2WRQ",
+      "title": "Dec 22 - PTT Loughborough",
+      "synopsis": "Dec 22 - PTT Loughborough",
+      "status": "LIVE",
+      "time": "LIVE NOW",
+      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d6325a76-6110-4c46-ae12-e8627fafcde8/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
+      "match_url": "https://www.amazon.com/gp/video/detail/B0HWFD2WRQ",
+      "is_free": false,
+      "stream_url": {
+        "Original Server": "https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprPhE1BhprKkq1A2ZmYXN0bHkCeChmaWQ6MDFhMjlkMzMtZDUwNC03NTdkLWFlYTAtZTI1ZmEwYTI3NGQ0GQE4oQWhAngzL3V0N3h1cDV5dWQvb3V0L3YxLzMxMDFjMDdlYzI2MjRlNjA5YTE4ODA2NTNmYzkyOWVlWCArBO2kdqoCI4flc85Dyzl-EDkKLbqpQIddGMh7UmJJ0g/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/ut7xup5yud/out/v1/3101c07ec2624e609a1880653fc929ee/18cf3e53-471e-4e73-ae58-972447b08830-cenc.mpd"
+      },
+      "drm_key": "cef546fdabd357d292404c497a197bbc:24a03fcb9eebe34fb7ab4c3b14a83151"
     }
   ]
 }
