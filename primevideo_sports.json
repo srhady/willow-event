@@ -1,12 +1,12 @@
 {
   "HeaderInfo": {
     "PlaylistName": "Prime Video Free Sports",
-    "LastUpdate": "02:02 PM 24-12-2026",
+    "LastUpdate": "02:32 PM 24-12-2026",
     "Telegram": "https://t.me/livesportsplay",
     "Owner": "Md Sohanur Rahman Hady"
   },
   "Stats": {
-    "LiveCount": 2,
+    "LiveCount": 1,
     "UpcomingCount": 0
   },
   "Matches": [
@@ -26,20 +26,6 @@
         "Cloudfront Server 2": "https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ciznaqmhb9/out/v1/09e1ae2f5773493c9f45524f518317a6/cenc.mpd"
       },
       "drm_key": "2717c045e3e42c1b729fdb1cdf7e374d:621d1c57998329407ed3579751ff20d6"
-    },
-    {
-      "match_id": "B0HLYWDNRZ",
-      "title": "Dec 24 - PTT Hyogo",
-      "synopsis": "Dec 24 - PTT Hyogo",
-      "status": "LIVE",
-      "time": "LIVE NOW",
-      "cover_image": "https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.00219ab0-1b24-4572-bc97-828c51ce4fad/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png",
-      "match_url": "https://www.amazon.com/gp/video/detail/B0HLYWDNRZ",
-      "is_free": false,
-      "stream_url": {
-        "Original Server": "https://ABINCR4AAAAAAAAMPEU7BTJWBSHRM.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprQDWqBhprLG8qA2pjbG91ZGZyb250AngoZmlkOjAxYTJhNTkyLTNjMGItNzY3Yi1hZWJmLWU3NTc1YmQ1NzEzZhkBOKEFoQJ4My93ZXMzb2M5MWd3L291dC92MS9lMGFhZWE3ODNiMjI0NjljYTU4MGUyZDJiNGI4OGRjMVggW2S_QGBiSm_YUmM_xr3VZUnugGPvb62l2XU6DTgBOHk/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/wes3oc91gw/out/v1/e0aaea783b22469ca580e2d2b4b88dc1/860766e3-30e7-416f-8202-5f4a6c0cf627-cenc.mpd"
-      },
-      "drm_key": "b67026cbd781c918c76165fef49dffe7:e021e76f11046eb623595c466d40dda7"
     }
   ]
 }
